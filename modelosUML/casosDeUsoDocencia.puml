@@ -1,0 +1,46 @@
+@startuml casos_uso_docencia
+title Casos de Uso - Docencia
+
+left to right direction
+
+actor "Docente" as Docente
+actor "Tiempo" as Tiempo
+
+rectangle "Docencia" {
+  usecase "crearAsignatura ()" as UC_CrearAsignatura
+  usecase "accederAsignatura ()" as UC_AccederAsignatura
+  usecase "editarAsignatura ()" as UC_EditarAsignatura
+  usecase "borrarAsignatura ()" as UC_BorrarAsignatura
+
+  usecase "iniciarSesión ()" as UC_IniciarSesion
+  usecase "consultarSesión ()" as UC_ConsultarSesion
+  usecase "modificarSesión ()" as UC_ModificarSesion
+  usecase "cancelarSesión ()" as UC_CancelarSesion
+  usecase "finalizarSesión ()" as UC_FinalizarSesion
+
+  usecase "crearTareaDocente ()" as UC_CrearTareaDocente
+  usecase "abrirTareaDocente ()" as UC_AbrirTareaDocente
+  usecase "editarTareaDocente ()" as UC_EditarTareaDocente
+  usecase "archivarTareaDocente ()" as UC_ArchivarTareaDocente
+
+  UC_IniciarSesion ..> UC_FinalizarSesion : <<include>>
+}
+
+' --- Docente ---
+Docente --> UC_CrearAsignatura
+Docente --> UC_AccederAsignatura
+Docente --> UC_EditarAsignatura
+Docente --> UC_BorrarAsignatura
+Docente --> UC_ConsultarSesion
+Docente --> UC_ModificarSesion
+Docente --> UC_CancelarSesion
+Docente --> UC_FinalizarSesion
+Docente --> UC_CrearTareaDocente
+Docente --> UC_AbrirTareaDocente
+Docente --> UC_EditarTareaDocente
+Docente --> UC_ArchivarTareaDocente
+
+' --- Tiempo ---
+Tiempo --> UC_IniciarSesion
+
+@enduml
