@@ -286,23 +286,21 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 
 ## 8. Glosario: términos nuevos o corregidos
 
-| Término | Significado |
-|-|-|
-| **Profesor** | La persona que usa el sistema. Tiene dos perfiles: docente e investigador. |
-| **Docente** *(corregido)* | Perfil del profesor para todo lo de docencia: asignaturas, clases y sus tareas. |
-| **Investigador** *(corregido)* | Perfil del profesor para la investigación. Lleva los proyectos, las investigaciones y las publicaciones. |
-| **Proyecto** | Trabajo del investigador con tareas dentro. Puede ser pequeño o grande. |
-| **Investigación** | Trabajo del investigador por interés propio, sin obligación de publicar. |
-| **Publicación** | Trabajo del investigador para publicar resultados. |
-| **Etiqueta de ámbito** | Marca (color o etiqueta) que dice si una tarea es de docencia o de investigación. |
-| **Tareas secuenciales** | Tareas que van en orden porque una necesita que acabe la otra. |
-| **Tareas en paralelo** | Tareas que se pueden hacer a la vez porque no dependen entre sí. |
-| **Agente** | Quien hace una tarea: el profesor, un colaborador o un agente artificial. *(Pendiente de confirmar.)* |
-| **Tiempo de ejecución** | Lo que el profesor calcula que le llevará una tarea. |
-| **Hora de comienzo** | Cuándo se empieza una tarea. Junto al tiempo de ejecución, da la hora de fin prevista. |
-| **Tarea no realizada** | Tarea que se empezó pero se cortó. Cuenta como no hecha y hay que volver a planificarla. |
-| **Seminario** | Clase extra al final del cuatrimestre para repasar. Funciona como una clase normal. |
-| **Tarea general** | Tarea sin fecha límite (p. ej., mejorar un recurso didáctico). |
+| Término | Definición |
+| :--- | :--- |
+| **Agenda** | Herramienta consultada por el docente para visualizar los huecos por día o semana. |
+| **Asignatura** | Materia impartida en un cuatrimestre que se divide en sesiones y conlleva tareas docentes. |
+| **Calendario Acad.** | Planificación del curso académico que sigue el docente y se compone de días. |
+| **Día** | Fecha del calendario catalogada como lectiva, no lectiva o festiva. |
+| **Docente** | Profesor que imparte asignaturas, cumple una jornada y consulta su agenda. |
+| **Hueco** | Franja horaria libre u ocupada dentro de una jornada para ubicar sesiones o tareas. |
+| **Investigador** | Perfil de docente que realiza tareas de investigación y cuenta con sexenios e investigaciones en curso. |
+| **Jornada** | Franja de horario laboral (inicio y fin) ubicada dentro de un día. |
+| **Recurso** | Documento, material o software asociado a una tarea. |
+| **Sesión** | Clase teórica, práctica o examen con horario definido dentro de una asignatura. |
+| **Tarea** | Actividad a realizar con título, importancia, tiempos y fechas límite o de creación. |
+| **Tarea Docente** | Tarea vinculada a una asignatura (tutoría o examen) que ocurre antes, durante o después. |
+| **Tarea Invest.** | Tarea realizada por un investigador sobre investigación, proyecto o publicación. |
 
 
 ## 9. Acuerdos y tareas del grupo
