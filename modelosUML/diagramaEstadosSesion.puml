@@ -6,11 +6,11 @@ state "EN CURSO" as EnCurso
 state "CANCELADA" as Cancelada
 state "IMPARTIDA" as Impartida
 
-[*] --> Programada : CARGAR HORARIO()
-Programada --> EnCurso : DAR CLASE
-Programada --> Cancelada : [DIA NO LECTIVO]
-Programada --> Cancelada : AUSENCIA DEL DOCENTE
-EnCurso --> Impartida : FINALIZADO
+[*] --> Programada : ConsultarDia()
+Programada --> EnCurso : IniciarSesion()
+Programada --> Cancelada : ConsultarDia[dia.tipo = no lectivo]()
+Programada --> Cancelada : CancelarSesion()
+EnCurso --> Impartida : FinalizarSesion()
 Impartida --> [*]
 Cancelada --> [*]
 @enduml

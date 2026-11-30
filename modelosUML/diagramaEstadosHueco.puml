@@ -11,12 +11,12 @@ state "Ocupado" as Ocupado {
   PorSesion -[hidden]right-> PorTarea
 }
 
-[*] -down-> Libre : CrearHueco [día.tipo ≠ festivo] ()
+[*] -down-> Libre : AsignarHueco[día.tipo ≠ festivo] ()
 
 Libre -down-> PorSesion : AsignarSesión [día.tipo = lectivo] ()
 PorSesion -up-> Libre : CancelarSesión()
 
-Libre -down-> PorTarea : AsignarTarea()
+Libre -down-> PorTarea : CrearTarea()
 PorTarea -up-> Libre : DesasignarTarea()
 PorTarea -up-> Libre : CompletarTarea [horaActual < horaFin] ()
 
