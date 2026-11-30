@@ -1,0 +1,41 @@
+@startuml casos_uso_tareas
+title Casos de Usos - Tareas
+
+left to right direction
+
+actor "Investigador" as Investigador
+actor "Docente" as Docente
+actor "Tiempo" as Tiempo
+
+Investigador --|> Docente
+
+rectangle "Tareas" {
+  usecase "crearTarea ()" as UC_CrearTarea
+  usecase "abrirTarea ()" as UC_AbrirTarea
+  usecase "editarTarea ()" as UC_EditarTarea
+  usecase "archivarTarea ()" as UC_ArchivarTarea
+  usecase "asignarRecurso ()" as UC_AsignarRecurso
+  usecase "editarRecurso ()" as UC_EditarRecurso
+  usecase "consultarRecurso ()" as UC_ConsultarRecurso
+  usecase "borrarRecurso ()" as UC_BorrarRecurso
+  usecase "completarTarea ()" as UC_CompletarTarea
+  usecase "planificarTarea ()" as UC_PlanificarTarea
+  usecase "alertarTarea ()" as UC_AlertarTarea
+}
+
+' --- Docente ---
+Docente --> UC_CrearTarea
+Docente --> UC_AbrirTarea
+Docente --> UC_EditarTarea
+Docente --> UC_ArchivarTarea
+Docente --> UC_AsignarRecurso
+Docente --> UC_EditarRecurso
+Docente --> UC_ConsultarRecurso
+Docente --> UC_BorrarRecurso
+Docente --> UC_CompletarTarea
+Docente --> UC_PlanificarTarea
+
+' --- Tiempo ---
+Tiempo --> UC_AlertarTarea
+
+@enduml
