@@ -51,12 +51,12 @@ El cliente quiere una herramienta para **organizar su propio trabajo diario**, n
 | Integrante | GitHub |
 |-|-|
 | Alejandra Cuesta · *coordinadora* | [@Alejandracuesta](https://github.com/Alejandracuesta) |
-| Ismael Cobo | — |
-| Alejandro de la Peña | — |
-| Juan Carlos Quintana | — |
-| José Luis de la Asunción | — |
-| Emilio Muciño | — |
-| Daniel Cotarelo | — |
+| Ismael Cobo | [@ismaelcobo](https://github.com/ismaelcobo)|
+| Alejandro de la Peña | [@alejandrodelapena](https://github.com/alejandrodelapena) |
+| Juan Carlos Quintana | [@juanquintanaing](https://github.com/juanquintanaing) |
+| José Luis de la Asunción | [@UNE-Jose](https://github.com/UNE-Jose) |
+| Emilio Muciño | [@Emiliomuci](https://github.com/Emiliomuci) |
+| Daniel Cotarelo | [@Daniel-Cotarelo](https://github.com/Daniel-Cotarelo) |
 
 </td>
 </tr>
