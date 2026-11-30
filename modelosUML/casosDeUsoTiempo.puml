@@ -1,0 +1,56 @@
+@startuml casos_uso_tiempo
+title Casos de Uso - Tiempo
+
+left to right direction
+
+actor "Investigador" as Investigador
+actor "Docente" as Docente
+actor "Tiempo" as Tiempo
+
+Investigador --|> Docente
+
+rectangle "Tiempo" as SistemaTiempo {
+  usecase "definirCalendarioAcadémico ()" as UC_DefCalendario
+  usecase "consultarCalendarioAcadémico ()" as UC_ConsCalendario
+  usecase "actualizarCalendarioAcadémico ()" as UC_ActCalendario
+
+  usecase "consultarDía ()" as UC_ConsDia
+  usecase "actualizarDía ()" as UC_ActDia
+  usecase "definirDía ()" as UC_DefDia
+
+  usecase "crearAgenda ()" as UC_CrearAgenda
+  usecase "consultarAgenda ()" as UC_ConsAgenda
+  usecase "modificarAgenda ()" as UC_ModAgenda
+
+  usecase "asignarHueco ()" as UC_AsigHueco
+  usecase "actualizarHueco ()" as UC_ActHueco
+  usecase "consultarHueco ()" as UC_ConsHueco
+
+  usecase "iniciarJornada ()" as UC_IniJornada
+  usecase "actualizarJornada ()" as UC_ActJornada
+  usecase "terminarJornada ()" as UC_TermJornada
+  usecase "consultarJornada ()" as UC_ConsJornada
+}
+
+' --- Docente ---
+Docente --> UC_DefCalendario
+Docente --> UC_ConsCalendario
+Docente --> UC_ActCalendario
+Docente --> UC_ConsDia
+Docente --> UC_ActDia
+Docente --> UC_CrearAgenda
+Docente --> UC_ConsAgenda
+Docente --> UC_ModAgenda
+Docente --> UC_ConsHueco
+Docente --> UC_ActJornada
+Docente --> UC_ConsJornada
+
+' --- Tiempo ---
+Tiempo --> UC_ActDia
+Tiempo --> UC_DefDia
+Tiempo --> UC_AsigHueco
+Tiempo --> UC_ActHueco
+Tiempo --> UC_IniJornada
+Tiempo --> UC_TermJornada
+
+@enduml
