@@ -1,0 +1,123 @@
+@startuml modeloDominioV5
+title Modelo del dominio · v5
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+hide empty methods
+hide circle
+left to right direction
+
+' =========================================================
+'  PERFIL Y TIEMPO
+' =========================================================
+package "Perfil y Tiempo" as P_Perfil {
+
+  class Docente {
+    nombre
+    edad
+    correo
+    perfilInvestigador : sí, no
+    sexenio
+    investigacionesEnCurso
+  }
+
+  class Agenda {
+    vista : día, semana
+  }
+
+  class Hueco {
+    horaInicio
+    horaFin
+    estado : libre, ocupado
+  }
+
+  class "Calendario Acad." as CalendarioAcad {
+    curso
+  }
+
+  class "Día" as Dia {
+    fecha
+    tipo : festivo, no lectivo, lectivo
+  }
+
+  class Jornada {
+    horaInicio
+    horaFin
+  }
+}
+
+' =========================================================
+'  DOCENCIA
+' =========================================================
+package "Docencia" as P_Docencia {
+
+  class Asignatura {
+    nombreAsignatura
+    cuatrimestre
+  }
+
+  class "Sesión" as Sesion {
+    horaInicio
+    horaFin
+    tipo : teórica, práctica, examen
+    tipoAula : proyector, ordenadores, laboratorio
+  }
+}
+
+' =========================================================
+'  TAREA
+' =========================================================
+package "Tarea" as P_Tarea {
+
+  class Tarea {
+    titulo
+    descriptorCorto
+    tiempoEjecucion
+    importancia
+    fechaLimite
+    fechaCreacion
+    tiempoRestante
+    modalidad : docencia, investigación
+    tipo : general, tutoría, investigación,
+    proyecto, publicación
+    momento : antes, durante, después
+  }
+
+  class Recurso {
+    descripcion
+    tipo : documento, material, software
+  }
+}
+
+' =========================================================
+'  RELACIONES
+' =========================================================
+
+' --- Perfil y Tiempo ---
+Docente -- Agenda : consulta
+Docente -- CalendarioAcad : sigue
+Docente -- Jornada : cumple
+Agenda -- Hueco : tiene
+CalendarioAcad -- Dia : tiene
+Jornada --> Dia : está
+Hueco --> Jornada : está
+
+' --- Docencia ---
+Docente -- Asignatura : imparte
+Asignatura -- Sesion : se divide
+Asignatura -- Tarea : conlleva
+
+' --- Tarea ---
+Docente -- Tarea : realiza
+Hueco -- Tarea : contiene
+Hueco -- Sesion : contiene
+Tarea -- Recurso : tiene
+Sesion -- Recurso : necesita
+Tarea -- Tarea : sub
+Tarea --> Tarea : prec.
+
+note left of Tarea
+  <b>momento</b> y la relación con
+  <b>Asignatura</b> solo si
+  modalidad = docencia
+end note
+@enduml
