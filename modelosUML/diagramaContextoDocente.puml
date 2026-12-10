@@ -1,58 +1,116 @@
-@startuml contexto_docente
-title Diagrama Contexto - Docente
-
-hide empty description
+@startuml
 left to right direction
+
+[*] --> SESION_CERRADA
 
 state SESION_CERRADA
 state SESION_INICIADA
 state AGENDA_ABIERTA
-state HUECO_ABIERTO
+state JORNADA_ABIERTA
+state DIA_ABIERTO
+state CALENDARIO_ACADEMICO_ABIERTO
+state ASIGNATURA_ABIERTA
+state DOCENTE_ABIERTO
+state SESION_ABIERTA
 state TAREA_ABIERTA
 state RECURSO_ABIERTO
-state CALENDARIO_ACADEMICO_ABIERTO
-state DIA_ABIERTO
-state JORNADA_ABIERTA
 
-[*] --> SESION_CERRADA
+' =========================
+' SESIONES
+' =========================
 
-' --- Sesión ---
 SESION_CERRADA --> SESION_CERRADA : iniciarSesion()
 SESION_CERRADA --> SESION_INICIADA : iniciarSesion()
 SESION_INICIADA --> SESION_CERRADA : cerrarSesion()
 
-' --- Agenda ---
+' =========================
+' AGENDA
+' =========================
+
 SESION_INICIADA --> AGENDA_ABIERTA : consultarAgenda()\ncrearAgenda()
+AGENDA_ABIERTA --> AGENDA_ABIERTA : editarAgenda()
 AGENDA_ABIERTA --> SESION_INICIADA : cerrarAgenda()\neliminarAgenda()
-AGENDA_ABIERTA --> AGENDA_ABIERTA : actualizarAgenda()
 
-' --- Hueco ---
-AGENDA_ABIERTA --> HUECO_ABIERTO : consultarHueco()\nasignarHueco()
-HUECO_ABIERTO --> HUECO_ABIERTO : actualizarHueco()
+' =========================
+' JORNADA
+' =========================
 
-' --- Tarea ---
-HUECO_ABIERTO --> TAREA_ABIERTA : crearTarea()\nabrirTarea()
-TAREA_ABIERTA --> HUECO_ABIERTO : archivarTarea()\ncerrarTarea()
-TAREA_ABIERTA --> TAREA_ABIERTA : planificarTarea()
-TAREA_ABIERTA --> TAREA_ABIERTA : completarTarea()
-TAREA_ABIERTA --> TAREA_ABIERTA : editarTarea()
+SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()
+JORNADA_ABIERTA --> JORNADA_ABIERTA : actualizarJornada()
+JORNADA_ABIERTA --> SESION_INICIADA : cerrarJornada()
 
-' --- Recurso ---
-TAREA_ABIERTA --> RECURSO_ABIERTO : asignarRecurso()\nconsultarRecurso()
-RECURSO_ABIERTO --> TAREA_ABIERTA : cerrarRecurso()\nborrarRecurso()
-RECURSO_ABIERTO --> RECURSO_ABIERTO : editarRecurso()
+' =========================
+' DIA
+' =========================
 
-' --- Calendario Académico ---
-SESION_INICIADA --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendarioAc()
-CALENDARIO_ACADEMICO_ABIERTO --> SESION_INICIADA : cerrarCalendarioAc()
+AGENDA_ABIERTA --> DIA_ABIERTO : consultarDia()
+DIA_ABIERTO --> AGENDA_ABIERTA : cerrarDia()
 
-' --- Día ---
 CALENDARIO_ACADEMICO_ABIERTO --> DIA_ABIERTO : consultarDia()
 DIA_ABIERTO --> CALENDARIO_ACADEMICO_ABIERTO : cerrarDia()
 
-' --- Jornada ---
-SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()
-JORNADA_ABIERTA --> SESION_INICIADA : cerrarJornada()
-JORNADA_ABIERTA --> JORNADA_ABIERTA : actualizarJornada()
+DIA_ABIERTO --> TAREA_ABIERTA : abrirTarea()
+TAREA_ABIERTA --> DIA_ABIERTO : cerrarTarea()
+
+DIA_ABIERTO --> SESION_ABIERTA : consultarSesion()
+
+' =========================
+' CALENDARIO ACADEMICO
+' =========================
+
+SESION_INICIADA --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendario()
+CALENDARIO_ACADEMICO_ABIERTO --> SESION_INICIADA : cerrarCalendario()
+
+' =========================
+' ASIGNATURAS
+' =========================
+
+SESION_INICIADA --> ASIGNATURA_ABIERTA : crearAsignatura()\naccederAsignatura()
+ASIGNATURA_ABIERTA --> ASIGNATURA_ABIERTA : editarAsignatura()
+ASIGNATURA_ABIERTA --> SESION_INICIADA : borrarAsignatura()\ncerrarAsignatura()
+
+' =========================
+' DOCENTE
+' =========================
+
+SESION_INICIADA --> DOCENTE_ABIERTO : abrirPerfilDocente()
+DOCENTE_ABIERTO --> DOCENTE_ABIERTO : actualizarDocente()
+DOCENTE_ABIERTO --> SESION_INICIADA : cerrarPerfilDocente()
+DOCENTE_ABIERTO --> SESION_CERRADA : eliminarDocente()
+
+' =========================
+' SESIONES DE DOCENCIA
+' =========================
+
+ASIGNATURA_ABIERTA --> SESION_ABIERTA : crearSesion()\nconsultarSesion()
+SESION_ABIERTA --> ASIGNATURA_ABIERTA : salirSesion()
+
+SESION_ABIERTA --> SESION_ABIERTA : consultarSesion()
+SESION_ABIERTA --> SESION_ABIERTA : finalizarSesion()
+SESION_ABIERTA --> SESION_ABIERTA : modificarSesion()
+
+DIA_ABIERTO --> SESION_ABIERTA : salirSesion()
+
+' =========================
+' TAREAS
+' =========================
+
+SESION_INICIADA --> TAREA_ABIERTA : crearTarea()
+TAREA_ABIERTA --> SESION_INICIADA : cerrarTarea()
+
+TAREA_ABIERTA --> TAREA_ABIERTA : archivarTarea()
+TAREA_ABIERTA --> TAREA_ABIERTA : editarTarea()
+TAREA_ABIERTA --> TAREA_ABIERTA : completarTarea()
+TAREA_ABIERTA --> TAREA_ABIERTA : dividirTarea()
+TAREA_ABIERTA --> TAREA_ABIERTA : planificarTarea()
+
+' =========================
+' RECURSOS
+' =========================
+
+TAREA_ABIERTA --> RECURSO_ABIERTO : asignarRecurso()\nconsultarRecurso()
+RECURSO_ABIERTO --> TAREA_ABIERTA : borrarRecurso()\ncerrarRecurso()
+
+RECURSO_ABIERTO --> RECURSO_ABIERTO : editarRecurso()
 
 @enduml
