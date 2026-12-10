@@ -11,6 +11,8 @@ rectangle "Docencia" {
     usecase "accederAsignatura()" as UC2
     usecase "editarAsignatura()" as UC3
     usecase "borrarAsignatura()" as UC4
+    usecase "cerrarAsignatura()" as UC11
+    
 
     usecase "crearSesion()" as UC5
     usecase "finalizarSesion()" as UC6
@@ -18,6 +20,7 @@ rectangle "Docencia" {
     usecase "cancelarSesion()" as UC8
     usecase "consultarSesion()" as UC9
     usecase "comenzarSesion()" as UC10
+    usecase "salirSesion()" as UC12
 }
 
 D --> UC1
@@ -29,6 +32,8 @@ D --> UC6
 D --> UC7
 D --> UC8
 D --> UC9
+D --> UC11
+D --> UC12
 
 T --> UC6
 T --> UC10

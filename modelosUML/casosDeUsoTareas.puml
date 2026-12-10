@@ -10,12 +10,14 @@ rectangle "Tareas" {
     usecase "crearTarea()" as UC1
     usecase "abrirTarea()" as UC2
     usecase "editarTarea()" as UC3
+    usecase "cerrarTarea()" as UC13
     usecase "archivarTarea()" as UC4
 
     usecase "asignarRecurso()" as UC5
     usecase "editarRecurso()" as UC6
     usecase "consultarRecurso()" as UC7
     usecase "borrarRecurso()" as UC8
+    usecase "cerrarRecurso()" as UC14
 
     usecase "completarTarea()" as UC9
     usecase "planificarTarea()" as UC10
@@ -36,6 +38,8 @@ D --> UC8
 D --> UC9
 D --> UC10
 D --> UC11
+D --> UC13
+D --> UC14
 
 ' Generalización del Administrador
 A --|> D

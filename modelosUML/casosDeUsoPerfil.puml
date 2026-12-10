@@ -10,18 +10,21 @@ rectangle "Perfil" {
     usecase "registrarDocente()" as UC1
     usecase "iniciarSesion()" as UC2
     usecase "cerrarSesion()" as UC3
-    usecase "leerDocente()" as UC4
+    usecase "abrirPerfilDocente()" as UC4
     usecase "actualizarDocente()" as UC5
     usecase "eliminarDocente()" as UC7
+    usecase "cerrarPerfilDocente()" as UC8
 }
 
 NR --> UC1
 NR --> UC2
 
+D -->UC2
 D --> UC3
 D --> UC4
 D --> UC5
 D --> UC7
+D --> UC8
 
 
 

@@ -8,16 +8,21 @@ actor Tiempo as T
 rectangle "Tiempo" {
 
     usecase "consultarAgenda()" as UC1
-    usecase "modificarAgenda()" as UC2
+    usecase "editarAgenda()" as UC2
     usecase "actualizarJornada()" as UC3
     usecase "consultarJornada()" as UC4
+    usecase "cerrarJornada()" as UC17
+    
 
     usecase "definirCalendarioAcademico()" as UC5
     usecase "consultarCalendarioAcademico()" as UC6
     usecase "actualizarCalendarioAcademico()" as UC7
+    usecase "cerrarCalendarioAcademico()" as UC16
 
     usecase "consultarDia()" as UC8
+    usecase "cerrarDia()" as UC15
     usecase "crearAgenda()" as UC9
+    usecase "cerrarAgenda()" as UC14
     usecase "actualizarDia()" as UC10
     
 
@@ -35,6 +40,10 @@ D --> UC6
 D --> UC8
 D --> UC9
 D --> UC11
+D --> UC14
+D --> UC15
+D --> UC16
+D --> UC17
 
 ' Relaciones del Administrador
 A --|> D
