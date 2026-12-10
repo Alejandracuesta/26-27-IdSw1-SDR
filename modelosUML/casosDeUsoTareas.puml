@@ -1,41 +1,46 @@
-@startuml casos_uso_tareas
-title Casos de Usos - Tareas
-
+@startuml
 left to right direction
 
-actor "Investigador" as Investigador
-actor "Docente" as Docente
-actor "Tiempo" as Tiempo
-
-Investigador --|> Docente
+actor Docente as D
+actor "Admin." as A
+actor Tiempo as T
 
 rectangle "Tareas" {
-  usecase "crearTarea ()" as UC_CrearTarea
-  usecase "abrirTarea ()" as UC_AbrirTarea
-  usecase "editarTarea ()" as UC_EditarTarea
-  usecase "archivarTarea ()" as UC_ArchivarTarea
-  usecase "asignarRecurso ()" as UC_AsignarRecurso
-  usecase "editarRecurso ()" as UC_EditarRecurso
-  usecase "consultarRecurso ()" as UC_ConsultarRecurso
-  usecase "borrarRecurso ()" as UC_BorrarRecurso
-  usecase "completarTarea ()" as UC_CompletarTarea
-  usecase "planificarTarea ()" as UC_PlanificarTarea
-  usecase "alertarTarea ()" as UC_AlertarTarea
+
+    usecase "crearTarea()" as UC1
+    usecase "abrirTarea()" as UC2
+    usecase "editarTarea()" as UC3
+    usecase "archivarTarea()" as UC4
+
+    usecase "asignarRecurso()" as UC5
+    usecase "editarRecurso()" as UC6
+    usecase "consultarRecurso()" as UC7
+    usecase "borrarRecurso()" as UC8
+
+    usecase "completarTarea()" as UC9
+    usecase "planificarTarea()" as UC10
+    usecase "dividirTarea()" as UC11
+
+    usecase "alertarTarea()" as UC12
 }
 
-' --- Docente ---
-Docente --> UC_CrearTarea
-Docente --> UC_AbrirTarea
-Docente --> UC_EditarTarea
-Docente --> UC_ArchivarTarea
-Docente --> UC_AsignarRecurso
-Docente --> UC_EditarRecurso
-Docente --> UC_ConsultarRecurso
-Docente --> UC_BorrarRecurso
-Docente --> UC_CompletarTarea
-Docente --> UC_PlanificarTarea
+' Relaciones del Docente
+D --> UC1
+D --> UC2
+D --> UC3
+D --> UC4
+D --> UC5
+D --> UC6
+D --> UC7
+D --> UC8
+D --> UC9
+D --> UC10
+D --> UC11
 
-' --- Tiempo ---
-Tiempo --> UC_AlertarTarea
+' Generalización del Administrador
+A --|> D
+
+' Relaciones del Tiempo
+T --> UC12
 
 @enduml
