@@ -1,56 +1,50 @@
-@startuml casos_uso_tiempo
-title Casos de Uso - Tiempo
-
+@startuml
 left to right direction
 
-actor "Investigador" as Investigador
-actor "Docente" as Docente
-actor "Tiempo" as Tiempo
+actor Docente as D
+actor Admin as A
+actor Tiempo as T
 
-Investigador --|> Docente
+rectangle "Tiempo" {
 
-rectangle "Tiempo" as SistemaTiempo {
-  usecase "definirCalendarioAcadémico ()" as UC_DefCalendario
-  usecase "consultarCalendarioAcadémico ()" as UC_ConsCalendario
-  usecase "actualizarCalendarioAcadémico ()" as UC_ActCalendario
+    usecase "consultarAgenda()" as UC1
+    usecase "modificarAgenda()" as UC2
+    usecase "actualizarJornada()" as UC3
+    usecase "consultarJornada()" as UC4
 
-  usecase "consultarDía ()" as UC_ConsDia
-  usecase "actualizarDía ()" as UC_ActDia
-  usecase "definirDía ()" as UC_DefDia
+    usecase "definirCalendarioAcademico()" as UC5
+    usecase "consultarCalendarioAcademico()" as UC6
+    usecase "actualizarCalendarioAcademico()" as UC7
 
-  usecase "crearAgenda ()" as UC_CrearAgenda
-  usecase "consultarAgenda ()" as UC_ConsAgenda
-  usecase "modificarAgenda ()" as UC_ModAgenda
+    usecase "consultarDia()" as UC8
+    usecase "crearAgenda()" as UC9
+    usecase "actualizarDia()" as UC10
+    
 
-  usecase "asignarHueco ()" as UC_AsigHueco
-  usecase "actualizarHueco ()" as UC_ActHueco
-  usecase "consultarHueco ()" as UC_ConsHueco
-
-  usecase "iniciarJornada ()" as UC_IniJornada
-  usecase "actualizarJornada ()" as UC_ActJornada
-  usecase "terminarJornada ()" as UC_TermJornada
-  usecase "consultarJornada ()" as UC_ConsJornada
+    usecase "terminarJornada()" as UC11
+    usecase "iniciarJornada()" as UC12
+    usecase "definirDia()" as UC13
 }
 
-' --- Docente ---
-Docente --> UC_DefCalendario
-Docente --> UC_ConsCalendario
-Docente --> UC_ActCalendario
-Docente --> UC_ConsDia
-Docente --> UC_ActDia
-Docente --> UC_CrearAgenda
-Docente --> UC_ConsAgenda
-Docente --> UC_ModAgenda
-Docente --> UC_ConsHueco
-Docente --> UC_ActJornada
-Docente --> UC_ConsJornada
+' Relaciones del Docente
+D --> UC1
+D --> UC2
+D --> UC3
+D --> UC4
+D --> UC6
+D --> UC8
+D --> UC9
+D --> UC11
 
-' --- Tiempo ---
-Tiempo --> UC_ActDia
-Tiempo --> UC_DefDia
-Tiempo --> UC_AsigHueco
-Tiempo --> UC_ActHueco
-Tiempo --> UC_IniJornada
-Tiempo --> UC_TermJornada
+' Relaciones del Administrador
+A --|> D
+A --> UC5
+A --> UC7
+A --> UC10
+
+' Relaciones del Tiempo
+T --> UC11
+T --> UC12
+T --> UC13
 
 @enduml
