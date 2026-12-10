@@ -1,46 +1,38 @@
-@startuml casos_uso_docencia
-title Casos de Uso - Docencia
-
+@startuml
 left to right direction
 
-actor "Docente" as Docente
-actor "Tiempo" as Tiempo
+actor Docente as D
+actor Admin as A
+actor Tiempo as T
 
 rectangle "Docencia" {
-  usecase "crearAsignatura ()" as UC_CrearAsignatura
-  usecase "accederAsignatura ()" as UC_AccederAsignatura
-  usecase "editarAsignatura ()" as UC_EditarAsignatura
-  usecase "borrarAsignatura ()" as UC_BorrarAsignatura
 
-  usecase "iniciarSesión ()" as UC_IniciarSesion
-  usecase "consultarSesión ()" as UC_ConsultarSesion
-  usecase "modificarSesión ()" as UC_ModificarSesion
-  usecase "cancelarSesión ()" as UC_CancelarSesion
-  usecase "finalizarSesión ()" as UC_FinalizarSesion
+    usecase "crearAsignatura()" as UC1
+    usecase "accederAsignatura()" as UC2
+    usecase "editarAsignatura()" as UC3
+    usecase "borrarAsignatura()" as UC4
 
-  usecase "crearTareaDocente ()" as UC_CrearTareaDocente
-  usecase "abrirTareaDocente ()" as UC_AbrirTareaDocente
-  usecase "editarTareaDocente ()" as UC_EditarTareaDocente
-  usecase "archivarTareaDocente ()" as UC_ArchivarTareaDocente
-
-  UC_IniciarSesion ..> UC_FinalizarSesion : <<include>>
+    usecase "crearSesion()" as UC5
+    usecase "finalizarSesion()" as UC6
+    usecase "modificarSesion()" as UC7
+    usecase "cancelarSesion()" as UC8
+    usecase "consultarSesion()" as UC9
+    usecase "comenzarSesion()" as UC10
 }
 
-' --- Docente ---
-Docente --> UC_CrearAsignatura
-Docente --> UC_AccederAsignatura
-Docente --> UC_EditarAsignatura
-Docente --> UC_BorrarAsignatura
-Docente --> UC_ConsultarSesion
-Docente --> UC_ModificarSesion
-Docente --> UC_CancelarSesion
-Docente --> UC_FinalizarSesion
-Docente --> UC_CrearTareaDocente
-Docente --> UC_AbrirTareaDocente
-Docente --> UC_EditarTareaDocente
-Docente --> UC_ArchivarTareaDocente
+D --> UC1
+D --> UC2
+D --> UC3
+D --> UC4
+D --> UC5
+D --> UC6
+D --> UC7
+D --> UC8
+D --> UC9
 
-' --- Tiempo ---
-Tiempo --> UC_IniciarSesion
+T --> UC6
+T --> UC10
+
+A --|> D
 
 @enduml

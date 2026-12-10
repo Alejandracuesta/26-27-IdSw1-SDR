@@ -1,38 +1,30 @@
-@startuml casos_uso_perfil
-title Casos de Uso - Perfil
-
+@startuml
 left to right direction
 
-actor "No Registrado" as NoRegistrado
-actor "Investigador" as Investigador
-actor "Docente" as Docente
-
-Investigador --|> Docente
+actor "No Registrado" as NR
+actor Docente as D
+actor "Admin." as A
 
 rectangle "Perfil" {
-  usecase "crearDocente ()" as UC_CrearDocente
-  usecase "crearInvestigador ()" as UC_CrearInvestigador
-  usecase "inicioSesionPerfil ()" as UC_InicioSesion
 
-  usecase "actualizarInvestigador ()" as UC_ActInvestigador
-  usecase "eliminarInvestigador ()" as UC_ElimInvestigador
-  usecase "leerInvestigador ()" as UC_LeerInvestigador
-
-  usecase "leerDocente ()" as UC_LeerDocente
-  usecase "actualizarDocente ()" as UC_ActDocente
-  usecase "eliminarDocente ()" as UC_ElimDocente
+    usecase "registrarDocente()" as UC1
+    usecase "iniciarSesion()" as UC2
+    usecase "cerrarSesion()" as UC3
+    usecase "leerDocente()" as UC4
+    usecase "actualizarDocente()" as UC5
+    usecase "eliminarDocente()" as UC7
 }
 
-NoRegistrado --> UC_CrearDocente
-NoRegistrado --> UC_CrearInvestigador
-NoRegistrado --> UC_InicioSesion
+NR --> UC1
+NR --> UC2
 
-Investigador --> UC_ActInvestigador
-Investigador --> UC_ElimInvestigador
-Investigador --> UC_LeerInvestigador
+D --> UC3
+D --> UC4
+D --> UC5
+D --> UC7
 
-Docente --> UC_LeerDocente
-Docente --> UC_ActDocente
-Docente --> UC_ElimDocente
+
+
+A --|> D
 
 @enduml
