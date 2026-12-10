@@ -1,5 +1,5 @@
-@startuml modeloDominioV5
-title Modelo del dominio · v5
+@startuml modeloDominioV6
+title Modelo del dominio · v6
 skinparam classAttributeIconSize 0
 skinparam packageStyle rectangle
 hide empty methods
@@ -18,17 +18,13 @@ package "Perfil y Tiempo" as P_Perfil {
     perfilInvestigador : sí, no
     sexenio
     investigacionesEnCurso
+    administrador : sí, no
   }
 
   class Agenda {
     vista : día, semana
   }
 
-  class Hueco {
-    horaInicio
-    horaFin
-    estado : libre, ocupado
-  }
 
   class "Calendario Acad." as CalendarioAcad {
     curso
@@ -76,6 +72,7 @@ package "Tarea" as P_Tarea {
     fechaLimite
     fechaCreacion
     tiempoRestante
+    horaComienzo
     modalidad : docencia, investigación
     tipo : general, tutoría, investigación,
     proyecto, publicación
@@ -96,10 +93,9 @@ package "Tarea" as P_Tarea {
 Docente -- Agenda : consulta
 Docente -- CalendarioAcad : sigue
 Docente -- Jornada : cumple
-Agenda -- Hueco : tiene
+Agenda -- Dia : muestra
 CalendarioAcad -- Dia : tiene
 Jornada --> Dia : está
-Hueco --> Jornada : está
 
 ' --- Docencia ---
 Docente -- Asignatura : imparte
@@ -108,8 +104,8 @@ Asignatura -- Tarea : conlleva
 
 ' --- Tarea ---
 Docente -- Tarea : realiza
-Hueco -- Tarea : contiene
-Hueco -- Sesion : contiene
+Dia -- Tarea : se planifica en
+Dia -- Sesion : tiene
 Tarea -- Recurso : tiene
 Sesion -- Recurso : necesita
 Tarea -- Tarea : sub
