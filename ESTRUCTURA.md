@@ -17,7 +17,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 ## Principios de organización
 
 | | Regla estructural | Por qué se organiza así |
-|:-:|-|
+|:-:|-|-|
 | 🧭 | **Separación entre `RUP/` y `docs/`** | `RUP/` aloja exclusivamente artefactos de ingeniería (modelos, casos de uso, diagramas de contexto, especificaciones y prototipos). `docs/` guarda la documentación de trabajo con el cliente (actas y transcripciones). |
 | 🪞 | **Espejo 1:1 entre fuentes `.puml` y `.svg`** | Los códigos fuente PlantUML viven dentro de `RUP/`; sus diagramas exportados en `.svg` viven en `images/RUP/` replicando exactamente las mismas subcarpetas. Así los fuentes no se mezclan con binarios ni salidas generadas. |
 | 📑 | **Un `README.md` por nivel** | Cada carpeta relevante tiene su propio `README.md` que indexa su contenido, enlaza los diagramas y documenta las decisiones tomadas en ese nivel, manteniendo ligera la portada principal. |
