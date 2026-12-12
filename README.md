@@ -11,7 +11,7 @@
 
 <div align="center">
 
-**[Por dónde empezar](#por-dónde-empezar)** &nbsp;·&nbsp; **[La idea](#la-idea-en-un-día)** &nbsp;·&nbsp; **[Modelo del dominio](#modelo-del-dominio)** &nbsp;·&nbsp; **[Casos de uso](#casos-de-uso)** &nbsp;·&nbsp; **[Sesiones](#sesiones-con-el-cliente)** &nbsp;·&nbsp; **[Estado](#estado-del-trabajo)** &nbsp;·&nbsp; **[Equipo](#el-proyecto-y-el-equipo)**
+**[Por dónde empezar](#por-dónde-empezar)** &nbsp;·&nbsp; **[La idea](#la-idea-en-un-día)** &nbsp;·&nbsp; **[Sesiones](#sesiones-con-el-cliente)** &nbsp;·&nbsp; **[Estado](#estado-del-trabajo)** &nbsp;·&nbsp; **[Equipo](#el-proyecto-y-el-equipo)**
 
 </div>
 
