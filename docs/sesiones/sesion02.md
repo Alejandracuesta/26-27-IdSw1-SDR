@@ -29,7 +29,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta y Alejandro de la Peña|
 | **Duración** | 12:15 – 12:40 |
-| **Grabación** | Sí  · [transcript](../sesiones/transcripts/sesion02.md) |
+| **Grabación** | Sí  · [transcript](transcripts/sesion02.md) |
 
 </div>
 
@@ -261,7 +261,7 @@ Quiere ver la agenda **por día y por semana** (11:05).
 
 En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos sesiones hemos hecho la **versión 2**. 
 
-- [Versión 2](../../images/v2.png)
+- [Versión 2.1](../../images/pizarras/v2.1.png) · [Versión 2.2](../../images/pizarras/v2.2.png) · [Versión 2.3](../../images/pizarras/v2.3.png)
 
 ### 7.2. Cambios respecto a la versión anterior
 
@@ -312,4 +312,4 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 
 ---
 
-**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](../sesiones/transcripts/sesion02.md)) · acta de la ([transcript sesión 01](../sesiones/transcripts/sesion01.md)).
+**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](transcripts/sesion01.md)).

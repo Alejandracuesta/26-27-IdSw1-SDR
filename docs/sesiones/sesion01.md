@@ -29,7 +29,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta |
 | **Duración** | 12:15 – 13:30 |
-| **Grabación** | Sí  · [transcript](../sesiones/transcripts/sesion01.md) |
+| **Grabación** | Sí  · [transcript](transcripts/sesion01.md) |
 
 </div>
 
@@ -326,7 +326,7 @@ No aplica: es la primera sesión.
 
 ### 7.1. Diagramas actualizados
 
-- [Versión 1](../../images/v1.png)
+- [Versión 1](../../images/pizarras/v1.png)
 
 ### 7.2. Decisiones de modelado del grupo
 
@@ -403,4 +403,4 @@ No aplica: es la primera sesión.
 
 ---
 
-**Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](../sesiones/transcripts/sesion01.md)
+**Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](transcripts/sesion01.md)

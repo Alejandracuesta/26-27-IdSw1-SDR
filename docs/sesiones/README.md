@@ -13,7 +13,7 @@
   - Etiquetas de origen:  C = confirmado · P = propuesto · Q = pendiente · X = descartado
   - Evidencia: minuto de la grabación (mm:ss–mm:ss) o cita literal del cliente.
   - Lo que decide el grupo (D-xx) nunca se presenta como si lo hubiera pedido el cliente.
-  - Diagramas: fuente en `modelosUML/sesionNN-nombre.puml` y SVG en `imagenes/sesionNN-nombre.svg`.
+  - Diagramas: fuente en `RUP/<fase>/<actividad>/<nombre>.puml` y SVG espejo en `images/RUP/<fase>/<actividad>/<nombre>.svg`. Fotos de pizarra en `images/pizarras/`.
 -->
 
 # SESIÓN <NN>:
@@ -150,9 +150,9 @@
 
 <div align=center>
 
-|![](../../imagenes/sesion<NN>-<nombre>.svg)
+|![](../../images/RUP/<fase>/<actividad>/<nombre>.svg)
 |-
-|Código fuente: [sesion<NN>-<nombre>.puml](../../modelosUML/sesion<NN>-<nombre>.puml)
+|Código fuente: [<nombre>.puml](../../RUP/<fase>/<actividad>/<nombre>.puml)
 
 </div>
 
