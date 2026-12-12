@@ -1,3 +1,9 @@
+<div align="right">
+
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) · [Sesion 02](../sesion02.md) [ **Transcript** ] ]</sub>
+
+</div>
+
 # Sesión 2: Resolver dudas — Planificador Docente
 
 ## 1. Metadatos de la Sesión
@@ -176,3 +182,7 @@ Primero de todo, te enseñamos más o menos lo que hemos comenzado nosotros. Y m
 `[00:18:52]` **Alejandra:** Por si acaso.
 
 `[00:18:55]` **Cliente:** Tenéis mi consentimiento.
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>

@@ -1,3 +1,9 @@
+<div align="right">
+
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) [ **Transcript** ]  · [Sesion 02](../sesion02.md) ]</sub>
+
+</div>
+
 # Sesión 1: Toma de Requisitos — Planificador Docente
 
 ## 1. Metadatos de la Sesión
@@ -217,3 +223,7 @@
 `[00:24:22]` **Juan Carlos:** Has mencionado antes la integración con recursos del entorno de Google.
 
 `[00:24:26]` **Cliente:** Sí: enlaces a carpetas de Google Drive, aulas y recursos físicos. `[00:24:40]` Uno de los aspectos más complejos suele ser la asignación de aulas durante época de exámenes, aunque de la reserva formal se encarga el centro. `[00:24:55]` El problema práctico es que el sistema indica una capacidad teórica por aula y luego el aforo real es distinto. `[00:25:05]` Ayer mismo estuve media hora revisando aula por aula cuántas filas y puestos reales había para cuadrar un examen parcial que está al límite de matriculados. `[00:25:28]` Es difícil de parametrizar porque se mueven mesas entre aulas por mantenimiento, pero refleja el tipo de contingencias que un docente debe gestionar en su día a día.
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>
