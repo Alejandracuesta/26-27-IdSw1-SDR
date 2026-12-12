@@ -16,6 +16,12 @@
   - Diagramas: fuente en `modelosUML/sesionNN-nombre.puml` y SVG en `imagenes/sesionNN-nombre.svg`.
 -->
 
+<div align="right">
+
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** ] </sub>
+
+</div>
+
 # SESIÓN 02:
 ### 12/11/2026
 

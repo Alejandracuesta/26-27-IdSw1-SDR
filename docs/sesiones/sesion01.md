@@ -16,6 +16,12 @@
   - Diagramas: fuente en `modelosUML/sesionNN-nombre.puml` y SVG en `imagenes/sesionNN-nombre.svg`.
 -->
 
+<div align="right">
+
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ **Sesion 01** · [Sesion 02](sesion02.md) ]</sub>
+
+</div>
+
 # SESIÓN 01:
 ### 27/10/2026
 
@@ -404,3 +410,7 @@ No aplica: es la primera sesión.
 ---
 
 **Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](transcripts/sesion01.md)
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>

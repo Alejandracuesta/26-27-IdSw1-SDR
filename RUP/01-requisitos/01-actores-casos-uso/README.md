@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../README.md) · [Modelo del dominio](../../00-modelo-del-dominio/README.md) · **Actores y casos de uso** · [Detalle](../03-detalle-casos-uso/README.md) · [Documentación](../../docs/README.md)</sub>
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../README.md) [ [Modelo del dominio](../../00-modelo-del-dominio/README.md) · **Actores y casos de uso** · [Detalle](../03-detalle-casos-uso/README.md) ] · [Documentación](../../../docs/README.md)</sub>
 
 </div>
 

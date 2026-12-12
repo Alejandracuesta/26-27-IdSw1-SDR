@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** · [Uso de IA](../AI-uso.md)</sub>
+<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** [ [Sesion 01](sesiones/sesion01.md) · [Sesion 02](sesiones/sesion02.md) ] </sub>
 
 </div>
 

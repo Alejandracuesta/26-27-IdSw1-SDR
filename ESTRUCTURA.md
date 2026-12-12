@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](README.md) · **Estructura del repositorio** · [RUP](RUP/README.md) · [Documentación](docs/README.md) · [Uso de IA](AI-uso.md)</sub>
+<sub>[Inicio](README.md) · **Estructura del repositorio** · [RUP](RUP/README.md) · [Documentación](docs/README.md)</sub>
 
 </div>
 
