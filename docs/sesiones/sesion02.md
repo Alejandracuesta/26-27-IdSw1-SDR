@@ -319,3 +319,7 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 ---
 
 **Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](transcripts/sesion01.md)).
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>

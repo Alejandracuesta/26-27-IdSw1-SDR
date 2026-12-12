@@ -112,7 +112,7 @@ Estados presentes en el diagrama: `SESION_CERRADA` · `SESION_INICIADA` · `AGEN
 | Tiempo | [Ver](../../../images/pizarras/casosdeUsoTiempo.png) | [Ver](../../../images/pizarras/casosDeUsoTiempoV2.png) |
 | Docencia | [Ver](../../../images/pizarras/casosDeUsoDocencia.png) | [Ver](../../../images/pizarras/casosDeUsoDocenciaV2.png) |
 | Tareas | [Ver](../../../images/pizarras/casosDeUsoTareas.png) | [Ver](../../../images/pizarras/casosDeUsoTareasV2.png) |
-| Contexto del Docente | [Ver](../../../images/pizarras/diagramaContextoDocente.png) | — |
+| Contexto del Docente | [Ver](../../../images/pizarras/diagramaContextoDocenteV1.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV2.png) |
 
 </details>
 
