@@ -38,7 +38,7 @@ La siguiente tabla recoge la clasificación de los casos de uso en los cuatro lo
 | `planificarTarea()` | `consultarCalendarioAcademico()` | `crearAgenda()` | `editarRecurso()` |
 | `crearTarea()` | `consultarJornada()` | `consultarAgenda()` | `cancelarSesion()` |
 |   | `abrirPerfilDocente()` | `eliminarAgenda()` | `borrarRecurso()` |
-|   | `abrirTareas()` | `abrirTarea()` | `terminarJornada()` |
+|   | `abrirTareas()` | `abrirTarea()` |  |
 |   | `iniciarSesion()` | `actualizarJornada()` |   |
 |   | `crearJornada()` | `terminarJornada()` |   |
 |   | `definirCalendarioAcademico()` | `actualizarPerfil()` |   |
@@ -59,7 +59,8 @@ La siguiente tabla recoge la clasificación de los casos de uso en los cuatro lo
 |   |   | `actualizarDia()` |   |
 |   |   | `alertarTarea()` |   |
 |   |   | `iniciarJornada()` |   |
-|   |   | `comenzarSesion()` |   |
+|   |   | `comenzarSesion()`
+|   |   | `modificarSesion()` |  |
 
 | Lote | Anotaciones |
 |:-:|-:|
