@@ -69,7 +69,7 @@ SESION_ABIERTA --> SESIONES_ABIERTA : consultarSesiones()
 DIA_ABIERTO --> SESION_ABIERTA : consultarSesion()
 SESION_ABIERTA --> DIA_ABIERTO : consultarDia()
 
-SESION_ABIERTA --> SESION_ABIERTA : finalizarTarea()\nconsultarSesion()\nmodificarSesion()
+SESION_ABIERTA --> SESION_ABIERTA : finalizarTarea()\ncancelarSesion()\nmodificarSesion()
 
 ' === Flujo de tareas y recursos ===
 SESION_INICIADA --> TAREAS_ABIERTA : abrirTareas()
