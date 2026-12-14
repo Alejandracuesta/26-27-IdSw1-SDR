@@ -36,8 +36,8 @@ La siguiente tabla recoge la clasificación de los casos de uso en los cuatro lo
 | `borrarAsignatura()` | `accederAsignaturas()` | `crearAsignatura()` | `consultarRecurso()` |
 | `abrirInicio()` | `consultarAgendas()` | `accederAsignatura()` | `asignarRecurso()` |
 | `planificarTarea()` | `consultarCalendarioAcademico()` | `crearAgenda()` | `editarRecurso()` |
-| `crearTarea()` | `consultarJornada()` | `consultarAgenda()` | `cancelarSesion()` |
-|   | `abrirPerfilDocente()` | `eliminarAgenda()` | `borrarRecurso()` |
+| `crearTarea()` | `consultarJornada()` | `consultarAgenda()` | `borrarRecurso()`  |
+|   | `abrirPerfilDocente()` | `eliminarAgenda()` |  |
 |   | `abrirTareas()` | `abrirTarea()` |  |
 |   | `iniciarSesion()` | `actualizarJornada()` |   |
 |   | `crearJornada()` | `terminarJornada()` |   |
@@ -61,6 +61,7 @@ La siguiente tabla recoge la clasificación de los casos de uso en los cuatro lo
 |   |   | `iniciarJornada()` |   |
 |   |   | `comenzarSesion()`
 |   |   | `modificarSesion()` |  |
+|   |   | `cerrarSesion()` |  |
 
 | Lote | Anotaciones |
 |:-:|-:|
