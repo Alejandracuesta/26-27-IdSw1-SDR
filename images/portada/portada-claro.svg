@@ -1,63 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-label="Planificador docente · Grupo 4">
-  <rect x="1" y="1" width="1278" height="378" rx="18" fill="#F5F7FA" stroke="#D9DFE7" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="484" viewBox="0 0 1280 484" role="img" aria-label="Planificador docente · Grupo 4">
+  <defs><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9F0FA"/><stop offset="0.55" stop-color="#F6F7FA"/></linearGradient></defs>
+  <rect x="1" y="1" width="1278" height="482" rx="20" fill="url(#f)" stroke="#DCE0E7" stroke-width="1.5"/>
   <g font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif">
-    <!-- Left column -->
-    <text x="56" y="68" font-size="14" font-weight="700" letter-spacing="2.2" fill="#1F4E8C">INGENIERÍA DEL SOFTWARE I · GRUPO 4</text>
-    <text x="54" y="134" font-size="56" font-weight="700" fill="#17202E">Planificador</text>
-    <text x="54" y="196" font-size="56" font-weight="700" fill="#17202E">docente</text>
-    <text x="56" y="240" font-size="20" fill="#5A6577">El día a día de un profesor-investigador, organizado.</text>
-
-    <!-- Status pills -->
-    <rect x="56" y="266" width="104" height="28" rx="14" fill="#DCEAF9" stroke="#1F4E8C" stroke-opacity="0.35"/>
-    <text x="108" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#1F4E8C">Modelo v6</text>
-
-    <rect x="170" y="266" width="146" height="28" rx="14" fill="#E1F3E4" stroke="#2E6B34" stroke-opacity="0.35"/>
-    <text x="243" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#2E6B34">50 casos de uso</text>
-
-    <rect x="326" y="266" width="108" height="28" rx="14" fill="#FFEFD2" stroke="#8A5A00" stroke-opacity="0.35"/>
-    <text x="380" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#8A5A00">2 sesiones</text>
-
-    <rect x="444" y="266" width="106" height="28" rx="14" fill="#EBEEF2" stroke="#5A6577" stroke-opacity="0.35"/>
-    <text x="497" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#3A4453">Contextos</text>
-
-    <text x="56" y="334" font-size="14" fill="#5A6577">UNEATLANTICO · Curso 2026–2027 · Estructura basada en pyCelda</text>
-
-    <!-- Right agenda card -->
-    <rect x="680" y="28" width="544" height="324" rx="14" fill="#FFFFFF" stroke="#D9DFE7" stroke-width="1.2"/>
-    <text x="708" y="62" font-size="17" font-weight="700" fill="#17202E">Hoy</text>
-    <text x="748" y="62" font-size="14" fill="#5A6577">· agenda propuesta</text>
-    <rect x="1084" y="43" width="112" height="26" rx="13" fill="#DCEAF9"/>
-    <text x="1140" y="60" font-size="12" font-weight="600" text-anchor="middle" fill="#1F4E8C">Día lectivo</text>
-    <line x1="708" y1="78" x2="1196" y2="78" stroke="#D9DFE7"/>
-
-    <text x="708" y="115" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">08:30</text>
-    <rect x="762" y="94" width="434" height="32" rx="8" fill="#F1F3F6" stroke="#3A4453" stroke-opacity="0.35"/>
-    <text x="776" y="115" font-size="14" font-weight="600" fill="#3A4453">Leer email</text>
-    <text x="1182" y="115" font-size="12" text-anchor="end" fill="#3A4453" opacity="0.85">tarea</text>
-
-    <text x="708" y="155" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">09:30</text>
-    <rect x="762" y="134" width="434" height="32" rx="8" fill="#FFEFD2" stroke="#8A5A00" stroke-opacity="0.35"/>
-    <text x="776" y="155" font-size="14" font-weight="600" fill="#8A5A00">Preparar clase de mañana</text>
-    <text x="1182" y="155" font-size="12" text-anchor="end" fill="#8A5A00" opacity="0.85">docencia</text>
-
-    <text x="708" y="195" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">11:00</text>
-    <rect x="762" y="174" width="434" height="32" rx="8" fill="#DCEAF9" stroke="#1F4E8C" stroke-opacity="0.35"/>
-    <text x="776" y="195" font-size="14" font-weight="600" fill="#1F4E8C">Sesión · Ingeniería del Software</text>
-    <text x="1182" y="195" font-size="12" text-anchor="end" fill="#1F4E8C" opacity="0.85">fija</text>
-
-    <text x="708" y="235" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">13:00</text>
-    <rect x="762" y="214" width="434" height="32" rx="8" fill="#F1F3F6" stroke="#3A4453" stroke-opacity="0.4" stroke-dasharray="5 4"/>
-    <text x="776" y="235" font-size="14" font-weight="600" fill="#3A4453">Reunión de coordinación</text>
-    <text x="1182" y="235" font-size="12" text-anchor="end" fill="#3A4453" opacity="0.85">imprevisto</text>
-
-    <text x="708" y="275" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">16:00</text>
-    <rect x="762" y="254" width="434" height="32" rx="8" fill="#FFEFD2" stroke="#8A5A00" stroke-opacity="0.35"/>
-    <text x="776" y="275" font-size="14" font-weight="600" fill="#8A5A00">Tutoría con un alumno</text>
-    <text x="1182" y="275" font-size="12" text-anchor="end" fill="#8A5A00" opacity="0.85">docencia</text>
-
-    <text x="708" y="315" font-size="14" fill="#5A6577" style="font-variant-numeric:tabular-nums">17:00</text>
-    <rect x="762" y="294" width="434" height="32" rx="8" fill="#E1F3E4" stroke="#2E6B34" stroke-opacity="0.35"/>
-    <text x="776" y="315" font-size="14" font-weight="600" fill="#2E6B34">Revisar publicación</text>
-    <text x="1182" y="315" font-size="12" text-anchor="end" fill="#2E6B34" opacity="0.85">investigación</text>
+    <text x="56" y="76" font-size="17" font-weight="600" fill="#1F4E8C">Ingeniería del Software I · Grupo 4</text>
+    <text x="52" y="156" font-size="76" font-weight="800" fill="#18212F" letter-spacing="-2">Planificador</text>
+    <text x="52" y="232" font-size="76" font-weight="800" fill="#18212F" letter-spacing="-2">docente</text>
+    <text x="56" y="282" font-size="21" font-weight="400" fill="#5A6678">El día de un profesor-investigador,</text>
+    <text x="56" y="310" font-size="21" font-weight="400" fill="#5A6678">ordenado por prioridad y sin pisar las clases.</text>
+    <line x1="56" y1="346" x2="560" y2="346" stroke="#DCE0E7" stroke-width="1.5"/>
+    <text x="56" y="394" font-size="36" font-weight="800" fill="#2B6A35">50</text>
+    <text x="56" y="418" font-size="14" font-weight="400" fill="#5A6678">casos de uso</text>
+    <text x="196" y="394" font-size="36" font-weight="800" fill="#1F4E8C">v6</text>
+    <text x="196" y="418" font-size="14" font-weight="400" fill="#5A6678">modelo del dominio</text>
+    <text x="380" y="394" font-size="36" font-weight="800" fill="#8A5A00">2</text>
+    <text x="380" y="418" font-size="14" font-weight="400" fill="#5A6678">sesiones con el cliente</text>
+    <text x="56" y="456" font-size="13" font-weight="400" fill="#5A6678">UNEATLANTICO · Curso 2026–2027</text>
+    <rect x="620" y="24" width="636" height="436" rx="16" fill="#FFFFFF" stroke="#DCE0E7" stroke-width="1.2"/>
+    <text x="648" y="62" font-size="22" font-weight="700" fill="#18212F">Hoy</text>
+    <text x="698" y="62" font-size="14" font-weight="400" fill="#5A6678">agenda propuesta</text>
+    <rect x="1116" y="42" width="112" height="28" rx="14" fill="#DDEAFB"/>
+    <text x="1172" y="61" font-size="13" font-weight="600" fill="#1F4E8C" text-anchor="middle">Día lectivo</text>
+    <line x1="648" y1="84" x2="1228" y2="84" stroke="#DCE0E7"/>
+    <text x="648" y="118" font-size="14" font-weight="400" fill="#5A6678">08:30</text>
+    <rect x="712" y="96" width="516" height="34" rx="8" fill="#EFF1F5"/>
+    <rect x="712" y="96" width="5" height="34" rx="2.5" fill="#3D4756"/>
+    <text x="730" y="118" font-size="15" font-weight="600" fill="#3D4756">Leer email</text>
+    <text x="1214" y="118" font-size="12" font-weight="400" fill="#3D4756" text-anchor="end">tarea</text>
+    <text x="648" y="160" font-size="14" font-weight="400" fill="#5A6678">09:30</text>
+    <rect x="712" y="138" width="516" height="34" rx="8" fill="#FDEFD3"/>
+    <rect x="712" y="138" width="5" height="34" rx="2.5" fill="#8A5A00"/>
+    <text x="730" y="160" font-size="15" font-weight="600" fill="#8A5A00">Preparar clase de mañana</text>
+    <text x="1214" y="160" font-size="12" font-weight="400" fill="#8A5A00" text-anchor="end">docencia</text>
+    <path d="M728 172 V232 M728 193 H746 M728 232 H746" fill="none" stroke="#8A5A00" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="750" y="178" width="478" height="31" rx="7" fill="#FFFFFF" stroke="#8A5A00" stroke-opacity="0.35"/>
+    <text x="766" y="198" font-size="13" font-weight="400" fill="#18212F">Teoría: revisar materiales</text>
+    <text x="1214" y="198" font-size="11" font-weight="400" fill="#5A6678" text-anchor="end">subtarea</text>
+    <rect x="750" y="217" width="478" height="31" rx="7" fill="#FFFFFF" stroke="#8A5A00" stroke-opacity="0.35"/>
+    <text x="766" y="237" font-size="13" font-weight="400" fill="#18212F">Ejercicios: cambiar enunciados</text>
+    <text x="1214" y="237" font-size="11" font-weight="400" fill="#5A6678" text-anchor="end">subtarea</text>
+    <text x="648" y="280" font-size="14" font-weight="400" fill="#5A6678">11:00</text>
+    <rect x="712" y="258" width="516" height="48" rx="8" fill="#DDEAFB"/>
+    <rect x="712" y="258" width="5" height="48" rx="2.5" fill="#1F4E8C"/>
+    <text x="730" y="280" font-size="15" font-weight="600" fill="#1F4E8C">Sesión · Ingeniería del Software</text>
+    <text x="1214" y="280" font-size="12" font-weight="400" fill="#1F4E8C" text-anchor="end">clase fija</text>
+    <text x="648" y="336" font-size="14" font-weight="400" fill="#5A6678">13:00</text>
+    <rect x="712" y="314" width="516" height="34" rx="8" fill="#EFF1F5" stroke="#3D4756" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+    <text x="730" y="336" font-size="15" font-weight="600" fill="#3D4756">Reunión de coordinación</text>
+    <text x="1214" y="336" font-size="12" font-weight="400" fill="#3D4756" text-anchor="end">imprevisto</text>
+    <text x="648" y="378" font-size="14" font-weight="400" fill="#5A6678">16:00</text>
+    <rect x="712" y="356" width="516" height="34" rx="8" fill="#FDEFD3"/>
+    <rect x="712" y="356" width="5" height="34" rx="2.5" fill="#8A5A00"/>
+    <text x="730" y="378" font-size="15" font-weight="600" fill="#8A5A00">Tutoría con un alumno</text>
+    <text x="1214" y="378" font-size="12" font-weight="400" fill="#8A5A00" text-anchor="end">docencia</text>
+    <text x="648" y="420" font-size="14" font-weight="400" fill="#5A6678">17:00</text>
+    <rect x="712" y="398" width="516" height="34" rx="8" fill="#E1F3E4"/>
+    <rect x="712" y="398" width="5" height="34" rx="2.5" fill="#2B6A35"/>
+    <text x="730" y="420" font-size="15" font-weight="600" fill="#2B6A35">Revisar publicación</text>
+    <text x="1214" y="420" font-size="12" font-weight="400" fill="#2B6A35" text-anchor="end">investigación</text>
   </g>
 </svg>

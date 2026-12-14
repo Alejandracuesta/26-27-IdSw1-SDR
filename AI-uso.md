@@ -1,10 +1,24 @@
 <div align="right">
 
-<sub>[Inicio](README.md) · [Estructura](ESTRUCTURA.md) · [RUP](RUP/README.md) · [Documentación](docs/README.md) [ [Sesion 01](docs/sesiones/sesion01.md) · [Sesion 02](docs/sesiones/sesion02.md) · **Uso de IA** ]</sub>
+<sub>[Inicio](README.md) · [Estructura](ESTRUCTURA.md) · [RUP](RUP/README.md) · [Documentación](docs/README.md) [ [Sesión 01](docs/sesiones/sesion01.md) · [Sesión 02](docs/sesiones/sesion02.md) · **Uso de IA** ]</sub>
 
 </div>
 
-# USO IA
+# Uso de IA
+
+Declaración de las herramientas de inteligencia artificial usadas en el proyecto. El grupo responde del contenido y revisa lo que la IA propone.
+
+| Herramienta | Para qué se usó | Artefactos afectados | Revisado por |
+|-|-|-|-|
+| | | | |
+| | | | |
+| | | | |
+
+<div align="center">
+
+[⬅ Estructura](ESTRUCTURA.md) &nbsp;·&nbsp; [🏠 Inicio](README.md)
+
+</div>
 
 ---
 

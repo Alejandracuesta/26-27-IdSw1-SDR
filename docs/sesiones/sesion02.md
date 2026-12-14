@@ -1,11 +1,10 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](transcripts/sesion02.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesión 01](sesion01.md) · **Sesión 02** [ [Transcripción](transcripts/sesion02.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
-# SESIÓN 02:
-### 12/11/2026
+# Sesión 02 · 12/11/2026
 
 <div align=center>
 
@@ -17,7 +16,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta y Alejandro de la Peña|
 | **Duración** | 12:15 – 12:40 |
-| **Grabación** | Sí  · [transcript](transcripts/sesion02.md) |
+| **Grabación** | Sí  · [transcripción](transcripts/sesion02.md) |
 
 </div>
 
@@ -31,8 +30,7 @@
 6. [Cambios en el alcance](#6-cambios-en-el-alcance)
 7. [Modelado](#7-modelado)
 8. [Glosario: términos nuevos o corregidos](#8-glosario-términos-nuevos-o-corregidos)
-9. [Preguntas para la próxima sesión](#9-preguntas-para-la-próxima-sesión)
-10. [Acuerdos y tareas del grupo](#10-acuerdos-y-tareas-del-grupo)
+9. [Acuerdos y tareas del grupo](#9-acuerdos-y-tareas-del-grupo)
 
 ---
 
@@ -47,11 +45,11 @@
 | Alejandra Cuesta | SÍ |
 | Ismael Cobo | SÍ |
 | Alejandro de la Peña | SÍ |
-| Juan Carlos Quintana | NO |
+| Juan Carlos Quintana | SÍ |
 | José Luis de la Asunción | SÍ |
 | Emilio Muciño | SÍ |
 | Daniel Cotarelo | SÍ |
-| **Total** | **6/7 (85%)** |
+| **Total** | **7/7 (100%)** |
 
 </div>
 
@@ -300,7 +298,13 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 
 ---
 
-**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](transcripts/sesion01.md)).
+**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcripción de la sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcripción de la sesión 01](transcripts/sesion01.md)).
+
+<div align="center">
+
+[⬅ Sesión 01](sesion01.md) &nbsp;·&nbsp; [🏠 Inicio](../../README.md) &nbsp;·&nbsp; [RUP ➡](../../RUP/README.md)
+
+</div>
 
 ---
 

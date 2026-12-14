@@ -21,7 +21,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 | 🧭 | **Separación entre `RUP/` y `docs/`** | `RUP/` aloja exclusivamente artefactos de ingeniería (modelos, casos de uso, diagramas de contexto, especificaciones y prototipos). `docs/` guarda la documentación de trabajo con el cliente (actas y transcripciones). |
 | 🪞 | **Espejo 1:1 entre fuentes `.puml` y `.svg`** | Los códigos fuente PlantUML viven dentro de `RUP/`; sus diagramas exportados en `.svg` viven en `images/RUP/` replicando exactamente las mismas subcarpetas. Así los fuentes no se mezclan con binarios ni salidas generadas. |
 | 📑 | **Un `README.md` por nivel** | Cada carpeta relevante tiene su propio `README.md` que indexa su contenido, enlaza los diagramas y documenta las decisiones tomadas en ese nivel, manteniendo ligera la portada principal. |
-| 🔗 | **Trazabilidad de extremo a extremo** | Todo requisito nace en un acta de [`docs/sesiones/`](docs/sesiones/), pasa al vocabulario de [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md), se traduce a acciones en [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md), se prioriza en [`02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) y mantiene enlace bidireccional con [`RUP/README.md`](RUP/README.md). |
+| 🔗 | **Trazabilidad de extremo a extremo** | Todo requisito nace en un acta de [`docs/sesiones/`](docs/sesiones/), pasa al vocabulario de [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md), se traduce a acciones en [`RUP/01-requisitos/`](RUP/01-requisitos/01-actores-casos-uso/README.md) y mantiene enlace bidireccional con [`RUP/README.md`](RUP/README.md). |
 | 🧱 | **Independencia tecnológica** | Ningún artefacto de Requisitos menciona frameworks, bases de datos ni detalles visuales concretos. Si el proyecto continúa hacia Análisis, Diseño e Implementación, esas decisiones se añadirán en carpetas posteriores sin rehacer lo ya modelado. |
 
 ## Mapa completo del repositorio
@@ -51,15 +51,15 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │   │       └── tarea.puml                     # Estados de Tarea
 │   └── 01-requisitos/                         # Disciplina de Requisitos
 │       ├── 01-actores-casos-uso/              # Actores, casos de uso por bloque y contexto
-│       │   ├── README.md                      # Catálogo, diagramas de contexto y criterios
+│       │   ├── README.md                      # Catálogo, diagrama de contexto y criterios
 │       │   ├── actoresCasosUsoDocencia.puml   # Casos de uso del bloque Docencia
 │       │   ├── actoresCasosUsoPerfil.puml     # Casos de uso del bloque Perfil
 │       │   ├── actoresCasosUsoTareas.puml     # Casos de uso del bloque Tareas
 │       │   ├── actoresCasosUsoTiempo.puml     # Casos de uso del bloque Tiempo
-│       │   ├── diagramaContextoAdmin.puml     # Diagrama de contexto del actor Admin
-│       │   └── diagramaContextoDocente.puml   # Diagrama de contexto del actor Docente
-│       ├── 02-priorizar-casos-uso/            # Priorización por lotes (L0–L3)
-│       │   └── README.md                      # Criterios, clasificación de los 50 CdU y ajustes
+│       │   ├── diagramaContextoDocente.puml   # Diagrama de contexto del actor Docente
+│       │   └── diagramaContextoAdmin.puml     # Diagrama de contexto del actor Admin
+│       ├── 02-priorizar-casos-uso/            # Priorización por lotes L0–L3
+│       │   └── README.md
 │       └── 03-detalle-casos-uso/              # Detalle y prototipado (pendiente de iniciar)
 │           └── README.md                      # Convenciones y estructura por caso de uso
 │
@@ -75,6 +75,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │           └── sesion02.md
 │
 └── images/                                    # Todos los recursos visuales del repositorio
+    ├── README.md                              # Galería de diagramas y pizarras
     ├── portada/                               # Portada, estado y mapa (tema claro y oscuro)
     │   ├── portada-claro.svg
     │   ├── portada-oscuro.svg
@@ -85,7 +86,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
     ├── pizarras/                              # Fotos de pizarra y bocetos previos a PlantUML
     │   ├── v1.png ... v5.png
     │   ├── casosDeUso*.png
-    │   ├── diagramaContexto*.png
+    │   ├── diagramaContextoDocente.png
     │   ├── diagramaEstados*.png
     │   └── priorizacionCasosDeUso.png
     └── RUP/                                   # Espejo 1:1 de RUP/ con los diagramas exportados (.svg)
@@ -101,8 +102,8 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
                 ├── actoresCasosUsoPerfil.svg
                 ├── actoresCasosUsoTareas.svg
                 ├── actoresCasosUsoTiempo.svg
-                ├── diagramaContextoAdmin.svg
-                └── diagramaContextoDocente.svg
+                ├── diagramaContextoDocente.svg
+                └── diagramaContextoAdmin.svg
 ```
 
 ## Cómo funciona cada carpeta
@@ -125,7 +126,7 @@ Sigue directamente la numeración y jerarquía de `pyCelda`:
 | [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **50 casos de uso** identificados. |
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene el modelo del dominio vigente en dos diagramas con las mismas clases y relaciones: `diagramaDeClases.puml` (sin atributos) y `diagramaDeClasesFormal.puml` (con atributos), sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar, y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Contiene los diagramas de actores y casos de uso (`actoresCasosUso<Bloque>.puml`) y los diagramas de contexto por actor (`diagramaContexto<Actor>.puml`). Los diagramas de contexto fijan en qué estado está disponible cada transición y con qué nombre exacto de caso de uso. |
-| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Contiene la priorización de los 50 casos de uso por lotes (`L0`–`L3`) de acuerdo a como se hace en `pyCelda`. Determina qué casos de uso son prioritarios para el cliente y sus dependencias. |
+| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Priorización de casos de uso por lotes, como en `pyCelda`: determina cuáles son prioritarios para el cliente y sus dependencias. |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Alojará una carpeta por cada caso de uso detallado (`<nombreCasoUso>/`), con exactamente tres ficheros por caso: `especificacion.puml`, `wireframes.puml` y `README.md`. |
 
 <details>
@@ -163,7 +164,7 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
 |-|-|-|
 | `images/RUP/` | Exclusivamente `.svg` exportados desde los `.puml` de `RUP/` | Misma ruta relativa y mismo nombre base que el `.puml` origen (`RUP/X/Y.puml` → `images/RUP/X/Y.svg`). |
 | `images/pizarras/` | Fotos de pizarra, bocetos en papel y capturas históricas (`v1.png`…`v5.png`, `casosDeUso*.png`) | Evidencia histórica de cómo evolucionaron los modelos antes o durante su paso a PlantUML. |
-| `images/portada/` | Cabecera y barra de estado en variantes clara y oscura | Recursos consumidos únicamente por las etiquetas `<picture>` de la portada principal. |
+| `images/portada/` | Cabecera, mapa y barra de estado en variantes clara y oscura | Recursos para las etiquetas `<picture>` de la portada y de esta guía. |
 
 ## Nomenclatura y flujo de trabajo
 
@@ -285,7 +286,6 @@ Contenido estructurado.
    - No dupliques inventarios ni reglas extensas en varios `.md`: centraliza cada regla en su documento correspondiente y enlázala.
    - Redacta en español claro y objetivo. Cita siempre la sesión y minuto (`mm:ss` o `[hh:mm:ss]`) para información del cliente y distingue explícitamente las decisiones del grupo (`D-xx`).
 8. **Nomenclatura de archivos `.md`:** usa `README.md` para el índice de cada carpeta, `sesionNN.md` para actas y nombres descriptivos sin espacios ni tildes para guías independientes (`ESTRUCTURA.md`, `AI-uso.md`, `plantilla-md.md`).
-9. **Inserto pizarras:** No se puede incrustar visualmente un **PNG/JPG** de pizarra en los archivos `.md`; se deben modelar usando funciones propias de Markdown o PlantUML si es un diagrama. Lo que sí se puede hacer es añadir una referencia a la imagen, pero debe ir dentro de un menú desplegable (`<details>`) y con hipervínculo.
 
 ### Plantilla oficial y variantes por tipo de documento
 
@@ -319,10 +319,14 @@ Para crear un documento general nuevo, copia [`docs/plantilla-md.md`](docs/plant
 
 </details>
 
+<div align="center">
+
+[⬅ Detalle](RUP/01-requisitos/03-detalle-casos-uso/README.md) &nbsp;·&nbsp; [🏠 Inicio](README.md) &nbsp;·&nbsp; [Uso de IA ➡](AI-uso.md)
+
+</div>
+
 ---
 
 <div align="center">
-
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027 · Basado en la estructura de <a href="https://github.com/mmasias/pyCeldaPublico">pyCelda</a></sub>
-
 </div>
