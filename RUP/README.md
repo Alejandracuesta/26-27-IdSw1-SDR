@@ -36,7 +36,7 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 
 | Carpeta | Disciplina / actividad | Estado | Contenido |
 |-|-|:-:|-|
-| [`00-modelo-del-dominio/`](00-modelo-del-dominio/README.md) | Modelo del dominio y estados de entidades | ✅ | `modeloDominio.puml` (v6) y máquinas de estados de `Sesión` y `Tarea` |
+| [`00-modelo-del-dominio/`](00-modelo-del-dominio/README.md) | Modelo del dominio y estados de entidades | ✅ | `diagramaDeClases.puml` y `diagramaDeClasesFormal.puml` (v6) y máquinas de estados de `Sesión` y `Tarea` |
 | [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagramas de contexto | ✅ | 4 diagramas de casos de uso (50 CdU), `diagramaContextoDocente.puml` y `diagramaContextoAdmin.puml` |
 | [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | ⏳ | Pendiente de iniciar (convenciones listas en su `README.md`) |
 

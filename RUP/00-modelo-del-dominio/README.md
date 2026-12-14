@@ -8,19 +8,35 @@
 
 <div align="center">
 
-**[Diagrama vigente (v6)](#diagrama-vigente-v6)** &nbsp;·&nbsp; **[Bloques y entidades](#bloques-y-entidades)** &nbsp;·&nbsp; **[Estados de entidades](#diagramas-de-estados-de-entidades)** &nbsp;·&nbsp; **[Decisiones y evolución](#decisiones-y-evolución)**
+**[Diagrama de clases](#diagrama-de-clases-v6)** &nbsp;·&nbsp; **[Diagrama de clases formal](#diagrama-de-clases-formal-v6)** &nbsp;·&nbsp; **[Bloques y entidades](#bloques-y-entidades)** &nbsp;·&nbsp; **[Estados de entidades](#diagramas-de-estados-de-entidades)** &nbsp;·&nbsp; **[Decisiones y evolución](#decisiones-y-evolución)**
 
 </div>
 
 Representación conceptual del dominio del **Planificador docente** (vocabulario común, entidades, atributos y relaciones), independiente de la implementación tecnológica.
 
-## Diagrama vigente (v6)
+El modelo vigente (**v6**) está en dos versiones con las mismas clases y relaciones: una sin atributos, para ver la estructura de un vistazo, y otra formal con todos los atributos.
+
+## Diagrama de clases (v6)
+
+Solo las clases y sus relaciones, sin atributos.
 
 <div align="center">
 
-![Modelo del dominio v6](../../images/RUP/00-modelo-del-dominio/modeloDominio.svg)
+![Diagrama de clases v6](../../images/RUP/00-modelo-del-dominio/diagramaDeClases.svg)
 
-<sub>Código fuente: [modeloDominio.puml](modeloDominio.puml)</sub>
+<sub>Código fuente: [diagramaDeClases.puml](diagramaDeClases.puml)</sub>
+
+</div>
+
+## Diagrama de clases formal (v6)
+
+Todas las clases con sus atributos.
+
+<div align="center">
+
+![Diagrama de clases formal v6](../../images/RUP/00-modelo-del-dominio/diagramaDeClasesFormal.svg)
+
+<sub>Código fuente: [diagramaDeClasesFormal.puml](diagramaDeClasesFormal.puml)</sub>
 
 </div>
 
@@ -76,7 +92,7 @@ Entidades del dominio cuyo ciclo de vida cambia a lo largo del tiempo:
 | **v4** | Día y examen; revisión de relaciones | [Ver pizarra](../../images/pizarras/v4.png) |
 | **v4.1** | Primera versión con atributos en pizarra | [Ver pizarra](../../images/pizarras/v4.1.png) |
 | **v5** | Integración de `Docente` con atributos de investigador | [Ver pizarra](../../images/pizarras/v5.png) |
-| **v6** | Modelo consolidado en PlantUML: 3 bloques, `Docente` unificado y sin `Hueco` | [Ver SVG](../../images/RUP/00-modelo-del-dominio/modeloDominio.svg) · [Fuente](modeloDominio.puml) |
+| **v6** | Modelo consolidado en PlantUML: 3 bloques, `Docente` unificado y sin `Hueco` | [Clases](../../images/RUP/00-modelo-del-dominio/diagramaDeClases.svg) · [Formal](../../images/RUP/00-modelo-del-dominio/diagramaDeClasesFormal.svg) · [Fuente](diagramaDeClasesFormal.puml) |
 
 </details>
 
