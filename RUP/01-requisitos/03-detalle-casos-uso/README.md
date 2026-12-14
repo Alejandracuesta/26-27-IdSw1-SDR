@@ -13,24 +13,25 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 
 ## Estructura por caso de uso
 
-Cuando se detalle un caso de uso, se crea una carpeta `<nombreCasoUso>/` aquí dentro con tres archivos fijos:
+Para iniciar un nuevo caso de uso, copia la carpeta plantilla [`plantillaFolder/`](plantillaFolder/README.md) como `<nombreCasoUso>/` aquí dentro, sustituye los marcadores entre `<ANGULOS>` y elimina los bloques opcionales que no apliquen. Cada carpeta mantiene tres archivos fijos:
 
 | Archivo | Propósito |
 |-|-|
 | `especificacion.puml` | Diagrama de estados interno del caso de uso (conversación Actor / Sistema y todas las salidas posibles). |
 | `wireframes.puml` | Prototipos de interfaz tecnología-agnósticos en PlantUML Salt (`@startsalt`), alineados con la especificación. |
-| `README.md` | Ficha mínima del caso de uso: enlaces a los diagramas SVG, tabla `Actor / Objetivo / Tipo / Nivel` y referencias. |
+| `README.md` | Ficha del caso de uso: enlaces a los diagramas SVG, tabla `Actor / Objetivo / Tipo / Nivel`, flujo de eventos *(opcional)* y referencias. |
 
 Los diagramas `.svg` exportados se guardan en espejo bajo [`images/RUP/01-requisitos/`](../../../images/RUP/01-requisitos/) en su carpeta equivalente `03-detalle-casos-uso/<nombreCasoUso>/`.
 
 ## Convenciones de referencia (`pyCelda`)
 
 1. **Especificación primero, wireframe después**: el prototipo no añade botones ni estados que no existan en `especificacion.puml`.
-2. **Colores de transición en `especificacion.puml`**:
+2. **Estados de entrada y salida en `especificacion.puml`**: usa los nombres reales de `diagramaContexto<Actor>.puml`, declarando los destinos con sufijo `_SALIDA` (`state ESTADO_SALIDA as "ESTADO"`) para evitar cruces de flechas.
+3. **Colores de transición en `especificacion.puml`**:
    - `#green` — camino de éxito.
    - `#red` — fallo de precondición o regla de negocio (`<<choice>>`).
    - `#blue` — cancelación explícita del actor (solo cuando hay confirmación intermedia).
-3. **Vocabulario cerrado** para las notas entre Actor y Sistema:
+4. **Vocabulario cerrado** para las notas entre Actor y Sistema:
 
 | Actor | Sistema |
 |-|-|

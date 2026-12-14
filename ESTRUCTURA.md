@@ -61,7 +61,8 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │       ├── 02-priorizar-casos-uso/            # Priorización por lotes (L0–L3)
 │       │   └── README.md                      # Criterios, clasificación de los 50 CdU y ajustes
 │       └── 03-detalle-casos-uso/              # Detalle y prototipado (pendiente de iniciar)
-│           └── README.md                      # Convenciones y estructura por caso de uso
+│           ├── README.md                      # Convenciones y estructura por caso de uso
+│           └── plantillaFolder/               # Plantilla base (README.md, especificacion.puml, wireframes.puml)
 │
 ├── docs/                                      # Documentación de apoyo fuera de RUP
 │   ├── README.md                              # Índice de documentación y sesiones
@@ -191,7 +192,7 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
    - Exporta de nuevo el `.svg` en la ruta espejo de `images/RUP/` con exactamente el mismo nombre.
    - Actualiza la nota de versión o decisiones en el `README.md` de esa carpeta y, si aplica, en la portada principal.
 3. **Al empezar a detallar y prototipar un caso de uso:**
-   - Crea `RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/` con `especificacion.puml`, `wireframes.puml` y `README.md` siguiendo las reglas de [`03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md).
+   - Copia `RUP/01-requisitos/03-detalle-casos-uso/plantillaFolder/` como `RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/` (`especificacion.puml`, `wireframes.puml` y `README.md`) siguiendo las reglas de [`03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md).
    - Exporta sus `.svg` a `images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/`.
    - Marca el avance del caso en la tabla de trazabilidad de [`RUP/README.md`](RUP/README.md).
 4. **Al crear un nuevo documento `.md` (índice de carpeta, guía o ficha):**
@@ -294,7 +295,7 @@ Contenido estructurado.
 | **Documento general o índice (`README.md`, guías, notas)** | Índices de carpeta en `RUP/` o `docs/`, documentos raíz y cualquier `.md` nuevo | [`docs/plantilla-md.md`](docs/plantilla-md.md) |
 | **Acta de sesión (`sesionNN.md`)** | Actas formales de reuniones con el cliente en `docs/sesiones/` | [`docs/sesiones/README.md`](docs/sesiones/README.md) |
 | **Transcripción (`transcripts/sesionNN.md`)** | Transcripciones literales con marcas temporales `[hh:mm:ss]` | [`docs/sesiones/transcripts/sesion01.md`](docs/sesiones/transcripts/sesion01.md) *(referencia)* |
-| **Ficha de caso de uso (`<casoUso>/README.md`)** | Ficha mínima junto a `especificacion.puml` y `wireframes.puml` | [`RUP/01-requisitos/03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
+| **Ficha de caso de uso (`<casoUso>/`)** | Carpeta plantilla con `especificacion.puml`, `wireframes.puml` y `README.md` | [`RUP/01-requisitos/03-detalle-casos-uso/plantillaFolder/`](RUP/01-requisitos/03-detalle-casos-uso/plantillaFolder/README.md) *(reglas en [`03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md))* |
 
 Para crear un documento general nuevo, copia [`docs/plantilla-md.md`](docs/plantilla-md.md), sustituye los marcadores entre `<...>` y elimina los bloques opcionales que no necesites manteniendo siempre la barra de navegación superior, el título `# H1`, el resumen introductorio y el pie de página.
 
