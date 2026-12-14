@@ -183,6 +183,8 @@ Primero de todo, te enseñamos más o menos lo que hemos comenzado nosotros. Y m
 
 `[00:18:55]` **Cliente:** Tenéis mi consentimiento.
 
+---
+
 <div align="center">
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 </div>
