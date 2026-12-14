@@ -1,13 +1,15 @@
 <div align="right">
 
-<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../README.md) [ [Modelo del dominio](../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../01-actores-casos-uso/README.md) · **Detalle** ] · [Documentación](../../../docs/README.md)</sub>
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../README.md) [ [Modelo del dominio](../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../01-actores-casos-uso/README.md) · [Priorización](../02-priorizar-casos-uso/README.md) · **Detalle** ] · [Documentación](../../../docs/README.md)</sub>
 
 </div>
 
 # Detalle de casos de uso
 
+Convenciones, estructura de carpetas y reglas de especificación y prototipado para detallar cada caso de uso siguiendo la referencia de `pyCelda` (estado: ⏳ pendiente).
+
 > [!NOTE]
-> **Fase pendiente de iniciar.** Esta carpeta sigue la convención de `pyCelda` (`03-detalle-casos-uso/`) para alojar la especificación y el prototipado de cada caso de uso una vez cerrados el diagrama de contexto y la priorización.
+> **Fase pendiente de iniciar.** Esta carpeta sigue la convención de `pyCelda` (`03-detalle-casos-uso/`) para alojar la especificación y el prototipado de cada caso de uso una vez cerrados los [diagramas de contexto](../01-actores-casos-uso/README.md#diagramas-de-contexto) y la [priorización](../02-priorizar-casos-uso/README.md).
 
 ## Estructura por caso de uso
 
@@ -40,5 +42,7 @@ Los diagramas `.svg` exportados se guardan en espejo bajo [`images/RUP/01-requis
 ---
 
 <div align="center">
+
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+
 </div>

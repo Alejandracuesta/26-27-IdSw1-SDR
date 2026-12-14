@@ -28,8 +28,9 @@
 |-|-|
 | Entender cómo funciona la organización de carpetas, nombres y flujo | [Guía completa de estructura (`ESTRUCTURA.md`)](ESTRUCTURA.md) |
 | Ver el índice de ingeniería RUP y la matriz de los 50 casos de uso | [Página concentradora de RUP](RUP/README.md) |
-| Estudiar el modelo del dominio vigente (v6) y los ciclos de vida | [Modelo del dominio](RUP/00-modelo-del-dominio/README.md) · [Ir a la sección](#modelo-del-dominio) |
-| Explorar actores, los 4 bloques de casos de uso y los contextos | [Actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) · [Ir a la sección](#casos-de-uso) |
+| Estudiar el modelo del dominio vigente (v6) y los ciclos de vida | [Modelo del dominio](RUP/00-modelo-del-dominio/README.md) |
+| Explorar actores, los 4 bloques de casos de uso y los contextos | [Actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) |
+| Consultar la priorización por lotes (`L0`–`L3`) de los 50 casos de uso | [Priorización de casos de uso](RUP/01-requisitos/02-priorizar-casos-uso/README.md) |
 | Consultar las convenciones preparadas para detallar y prototipar | [Detalle de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Leer las actas, transcripciones, plantilla de reuniones y uso de IA | [Documentación](docs/README.md) · [Ir a la sección](#sesiones-con-el-cliente) |
 | Revisar las pizarras originales y la evolución histórica | [Galería de pizarras](images/pizarras/) |
@@ -38,7 +39,7 @@
 
 | [📁 Documentación (`docs/`)](docs/README.md) | [📐 Dominio (`RUP/00-`)](RUP/00-modelo-del-dominio/README.md) | [🧩 Requisitos (`RUP/01-`)](RUP/01-requisitos/01-actores-casos-uso/README.md) | [🗺️ Guía (`ESTRUCTURA.md`)](ESTRUCTURA.md) |
 |:-:|:-:|:-:|:-:|
-| Actas, transcripciones con marcas de tiempo, plantilla oficial de sesiones y uso de IA | Modelo conceptual **v6** y máquinas de estados de `Sesión` y `Tarea` | 4 bloques de casos de uso (**50 CdU**), diagramas de contexto y guía de detalle | Reglas de nombrado, espejo `.puml` ↔ `.svg` y trazabilidad entre carpetas |
+| Actas, transcripciones con marcas de tiempo, plantilla oficial de sesiones y uso de IA | Modelo conceptual **v6** y máquinas de estados de `Sesión` y `Tarea` | 4 bloques de casos de uso (**50 CdU**), diagramas de contexto, priorización (`L0`–`L3`) y guía de detalle | Reglas de nombrado, espejo `.puml` ↔ `.svg` y trazabilidad entre carpetas |
 
 </div>
 
@@ -87,7 +88,7 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 | Diagramas de estados del dominio | ✅ `Sesión` y `Tarea` | [`estados-entidades/`](RUP/00-modelo-del-dominio/README.md#diagramas-de-estados-de-entidades) |
 | Glosario | 🟡 Incluido en las actas de cada sesión | [`docs/sesiones/`](docs/README.md) |
 | Encontrar actores y casos de uso | ✅ 4 diagramas por bloque (50 CdU) y diagramas de contexto de `Docente` y `Admin`, coherentes entre sí | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) |
-| Priorizar casos de uso | 🟡 En curso | [`RUP/README.md`](RUP/README.md) |
+| Priorizar casos de uso | 🟡 En curso (propuesta inicial `L0`–`L3`, pendiente de cierre) | [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) |
 | Detallar casos de uso | ⏳ Pendiente (estructura y convenciones preparadas) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Prototipar casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Estructurar el modelo de casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
@@ -153,6 +154,7 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 | [`RUP/README.md`](RUP/README.md) | Concentrador de fases RUP y matriz de trazabilidad de los 50 casos de uso |
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Modelo del dominio vigente: diagrama de clases (`diagramaDeClases.puml`) y diagrama de clases formal (`diagramaDeClasesFormal.puml`), y estados de entidades (`estados-entidades/`) |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Diagramas de actores/casos de uso (`actoresCasosUso*.puml`) y contextos (`diagramaContextoDocente.puml`, `diagramaContextoAdmin.puml`) |
+| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Priorización por lotes (`L0`–`L3`) de los 50 casos de uso según importancia y dependencias |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Espacio preparado para detallar y prototipar cada caso de uso |
 | [`docs/`](docs/README.md) | Actas (`sesiones/sesionNN.md`), transcripciones (`transcripts/`), plantilla común (`sesiones/README.md`) y enlace al uso de IA |
 | [`images/RUP/`](images/RUP/) | Diagramas exportados en `.svg`, espejo 1:1 de `RUP/` |

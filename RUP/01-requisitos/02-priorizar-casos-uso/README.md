@@ -12,7 +12,7 @@
 
 </div>
 
-Resultado de la priorización de los casos de uso del planificador docente, realizada en grupo durante la disciplina de requisitos de RUP. Los casos se organizan en cuatro lotes (`L0`–`L3`) para orientar el trabajo posterior de especificación y prototipado, teniendo en cuenta su importancia y sus dependencias.
+Resultado preliminar de la priorización de los **50 casos de uso** del planificador docente (estado: 🟡 en curso, pendiente de cierre), trabajada en grupo durante la disciplina de requisitos de RUP. Los casos se organizan en cuatro lotes (`L0`–`L3`) para orientar el trabajo posterior de especificación y prototipado, teniendo en cuenta su importancia y sus dependencias.
 
 ## Criterios de priorización
 
@@ -20,66 +20,68 @@ A partir de los [actores y casos de uso](../01-actores-casos-uso/README.md) y su
 
 | Lote | Criterio |
 |:-:|-|
-| **`L0`** | Casos de uso de máxima importancia seleccionados para el testeo y la comprobación inicial de funcionalidades representativas del sistema. |
+| **`L0`** | Casos de uso de calibración, seleccionados para el testeo y la comprobación inicial de funcionalidades representativas del sistema. |
 | **`L1`** | Casos de uso independientes dentro de la clasificación de dependencias. No dependen de un lote anterior. |
 | **`L2`** | Casos de uso que dependen de funcionalidades del lote `L1`. |
 | **`L3`** | Casos de uso que dependen de funcionalidades del lote `L2`. |
 
-El lote `L0` se establece por importancia, no como requisito previo de `L1`. Por ejemplo, `crearTarea()` y `planificarTarea()` permiten comprobar el núcleo del planificador, mientras que `borrarAsignatura()` permite comprobar la gestión de la docencia y `abrirInicio()` el acceso al inicio. La selección de un caso para `L0` no elimina sus precondiciones funcionales. Los demás lotes reflejan el orden de dependencias acordado por el grupo, no una secuencia obligatoria de navegación.
+El lote `L0` se establecen como testeo, no como requisito previo de `L1`. Por ejemplo, `crearTarea()` y `planificarTarea()` permiten comprobar el núcleo del planificador, mientras que `borrarAsignatura()` permite comprobar la gestión de la docencia y `abrirInicio()` el acceso al inicio. La selección de un caso para `L0` no elimina sus precondiciones funcionales. Los demás lotes reflejan el orden de dependencias acordado por el grupo, no una secuencia obligatoria de navegación.
 
 ## Priorización por lotes
 
-La siguiente tabla recoge la clasificación de los casos de uso en los cuatro lotes de prioridad.
+La siguiente tabla recoge la clasificación vigente de los **50 casos de uso** en los cuatro lotes de prioridad, alineada con el catálogo de [`01-actores-casos-uso/`](../01-actores-casos-uso/README.md).
 
-| **`L0`** · Máxima prioridad | **`L1`** · Independientes | **`L2`** · Dependen de L1 | **`L3`** · Dependen de L2 |
+| **`L0`** · Lote de calibración | **`L1`** · Casos raíz | **`L2`** · Dependen de `L1` | **`L3`** · Dependen de `L2` |
 |-|-|-|-|
 | `borrarAsignatura()` | `accederAsignaturas()` | `crearAsignatura()` | `consultarRecurso()` |
 | `abrirInicio()` | `consultarAgendas()` | `accederAsignatura()` | `asignarRecurso()` |
 | `planificarTarea()` | `consultarCalendarioAcademico()` | `crearAgenda()` | `editarRecurso()` |
-| `crearTarea()` | `consultarJornada()` | `consultarAgenda()` | `borrarRecurso()`  |
-|   | `abrirPerfilDocente()` | `eliminarAgenda()` |  |
-|   | `abrirTareas()` | `abrirTarea()` |  |
-|   | `iniciarSesion()` | `actualizarJornada()` |   |
-|   | `crearJornada()` | `terminarJornada()` |   |
-|   | `definirCalendarioAcademico()` | `actualizarPerfil()` |   |
-|   | `actualizarCalendarioAcademico()` | `eliminarPerfil()` |   |
-|   | `consultarDocentes()` | `editarAsignatura()` |   |
-|   | `eliminarDocente()` | `consultarSesiones()` |   |
-|   | `registrarDocente()` | `editarTarea()` |   |
-|   |   | `archivarTarea()` |   |
-|   |   | `dividirTarea()` |   |
-|   |   | `completarTarea()` |   |
-|   |   | `consultarRecursos()` |   |
-|   |   | `consultarDia()` |   |
-|   |   | `editarAgenda()` |   |
-|   |   | `finalizarSesion()` |   |
-|   |   | `cancelarSesion()` |   |
-|   |   | `consultarSesion()` |   |
-|   |   | `crearSesion()` |   |
-|   |   | `actualizarDia()` |   |
-|   |   | `alertarTarea()` |   |
-|   |   | `iniciarJornada()` |   |
-|   |   | `comenzarSesion()`
-|   |   | `modificarSesion()` |  |
-|   |   | `cerrarSesion()` |  |
+| `crearTarea()` | `consultarJornada()` | `consultarAgenda()` | `borrarRecurso()` |
+| | `abrirPerfil()` | `eliminarAgenda()` | |
+| | `abrirTareas()` | `abrirTarea()` | |
+| | `iniciarSesion()` | `actualizarJornada()` | |
+| | `definirCalendarioAcademico()` | `terminarJornada()` | |
+| | `actualizarCalendarioAcademico()` | `actualizarPerfil()` | |
+| | `consultarDocentes()` | `eliminarPerfil()` | |
+| | `eliminarDocente()` | `editarAsignatura()` | |
+| | `registrarDocente()` | `consultarSesiones()` | |
+| | | `editarTarea()` | |
+| | | `archivarTarea()` | |
+| | | `dividirTarea()` | |
+| | | `completarTarea()` | |
+| | | `consultarRecursos()` | |
+| | | `consultarDia()` | |
+| | | `editarAgenda()` | |
+| | | `finalizarSesion()` | |
+| | | `cancelarSesion()` | |
+| | | `consultarSesion()` | |
+| | | `crearSesion()` | |
+| | | `actualizarDia()` | |
+| | | `alertarTarea()` | |
+| | | `iniciarJornada()` | |
+| | | `comenzarSesion()` | |
+| | | `modificarSesion()` | |
+| | | `cerrarSesion()` | |
+| | | `definirDia()` | |
 
-| Lote | Anotaciones |
+| Lote | Casos de uso |
 |:-:|-:|
 | `L0` | 4 |
-| `L1` | 13 |
-| `L2` | 27 |
-| `L3` | 6 |
+| `L1` | 12 |
+| `L2` | 30 |
+| `L3` | 4 |
 | **Total** | **50** |
 
-<div align="center">
+<details>
+<summary><b>Pizarra original</b></summary>
+<br>
 
-![Priorización de los casos de uso del planificador docente](../../../images/pizarras/priorizacionCasosDeUso.png)
+| Evidencia |  Enlace |
+|-|:-:|
+| Pizarra de priorización | [Ver pizarra](../../../images/pizarras/priorizacionCasosDeUso.png) |
 
-</div>
 
-## Siguientes pasos
-
-Una vez documentado el resultado, la priorización sirve de referencia para avanzar hacia el [detalle de casos de uso](../03-detalle-casos-uso/README.md). Se comenzará por los casos seleccionados en `L0` para comprobar los aspectos fundamentales del sistema, teniendo presentes sus precondiciones, y se continuará con los lotes según sus dependencias.
+</details>
 
 ---
 
