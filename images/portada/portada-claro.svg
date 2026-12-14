@@ -18,7 +18,7 @@
     <text x="380" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#8A5A00">2 sesiones</text>
 
     <rect x="444" y="266" width="106" height="28" rx="14" fill="#EBEEF2" stroke="#5A6577" stroke-opacity="0.35"/>
-    <text x="497" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#3A4453">Requisitos</text>
+    <text x="497" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#3A4453">Contextos</text>
 
     <text x="56" y="334" font-size="14" fill="#5A6577">UNEATLANTICO · Curso 2026–2027 · Estructura basada en pyCelda</text>
 

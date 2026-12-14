@@ -8,11 +8,11 @@
 
 <div align="center">
 
-**[Actores](#actores)** &nbsp;·&nbsp; **[Diagramas de casos de uso](#diagramas-de-casos-de-uso)** &nbsp;·&nbsp; **[Diagrama de contexto](#diagrama-de-contexto)** &nbsp;·&nbsp; **[Nomenclatura y notas](#nomenclatura-y-criterios)**
+**[Actores](#actores)** &nbsp;·&nbsp; **[Diagramas de casos de uso](#diagramas-de-casos-de-uso)** &nbsp;·&nbsp; **[Diagramas de contexto](#diagramas-de-contexto)** &nbsp;·&nbsp; **[Nomenclatura y notas](#nomenclatura-y-criterios)**
 
 </div>
 
-Catálogo de actores, casos de uso agrupados por bloque funcional (**50 casos de uso**) y diagrama de contexto del actor principal.
+Catálogo de actores, casos de uso agrupados por bloque funcional (**50 casos de uso**) y diagramas de contexto de `Docente` y `Admin`.
 
 ## Actores
 
@@ -20,7 +20,7 @@ Catálogo de actores, casos de uso agrupados por bloque funcional (**50 casos de
 |-|-|
 | **`No Registrado`** | El usuario antes de tener sesión o cuenta activa: puede registrarse (`registrarDocente()`) e iniciar sesión (`iniciarSesion()`). |
 | **`Docente`** | El profesor en su uso diario: gestiona su perfil, consulta su agenda/calendario/jornada, organiza sus asignaturas y sesiones, y crea, planifica o divide tareas y recursos. |
-| **`Admin`** | Hereda de `Docente` (`Admin --|> Docente`) y añade la administración del calendario académico y la configuración de días (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()`). |
+| **`Admin`** | Hereda de `Docente` (`Admin --|> Docente`) y añade la administración del calendario académico y de los días (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()`) y de los docentes (`consultarDocentes()`, `eliminarDocente()`). |
 | **`Tiempo`** | Actor temporal que dispara acciones automáticas por el paso del tiempo, sin intervención manual (`iniciarJornada()`, `terminarJornada()`, `definirDia()`, `comenzarSesion()`, `finalizarSesion()`, `alertarTarea()`). |
 
 ## Diagramas de casos de uso
@@ -29,7 +29,7 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 ### Bloque Perfil
 
-7 casos de uso: registro, autenticación y mantenimiento del perfil del docente.
+9 casos de uso: registro, inicio y cierre de sesión, vuelta al inicio, perfil del docente y gestión de docentes (Admin).
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 ### Bloque Tiempo
 
-17 casos de uso: gestión de `Agenda`, `Jornada`, `CalendarioAcad` y `Dia`.
+15 casos de uso: gestión de `Agenda`, `Jornada`, `CalendarioAcad` y `Dia`.
 
 <div align="center">
 
@@ -75,19 +75,33 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 </div>
 
-## Diagrama de contexto
+## Diagramas de contexto
 
-Modela los estados de disponibilidad de casos de uso para el actor `Docente` (independientes de pantallas concretas o tecnología): cada transición lleva el nombre del caso de uso que la dispara.
+Modelan los estados de disponibilidad de casos de uso de cada actor (independientes de pantallas concretas o tecnología): cada transición lleva el nombre del caso de uso que la dispara. Pulsa en un diagrama para verlo en grande.
+
+### Docente
 
 <div align="center">
 
-![Diagrama de contexto · Docente](../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg)
+<a href="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg"><img src="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg" width="100%" alt="Diagrama de contexto · Docente"></a>
 
-<sub>Código fuente: [diagramaContextoDocente.puml](diagramaContextoDocente.puml)</sub>
+<sub>Código fuente: [diagramaContextoDocente.puml](diagramaContextoDocente.puml) · [Pizarra](../../../images/pizarras/diagramaContextoDocenteV3.png)</sub>
 
 </div>
 
-Estados presentes en el diagrama: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDA_ABIERTA` · `JORNADA_ABIERTA` · `DIA_ABIERTO` · `CALENDARIO_ACADEMICO_ABIERTO` · `ASIGNATURA_ABIERTA` · `DOCENTE_ABIERTO` · `SESION_ABIERTA` · `TAREA_ABIERTA` · `RECURSO_ABIERTO`.
+### Admin
+
+Hereda todo lo del `Docente` y añade `definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()` y el estado `DOCENTES_ABIERTO` (`consultarDocentes()`, `eliminarDocente()`).
+
+<div align="center">
+
+<a href="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoAdmin.svg"><img src="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoAdmin.svg" width="100%" alt="Diagrama de contexto · Admin"></a>
+
+<sub>Código fuente: [diagramaContextoAdmin.puml](diagramaContextoAdmin.puml) · [Pizarra](../../../images/pizarras/diagramaContextoAdmin.png)</sub>
+
+</div>
+
+Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_ABIERTA` · `CALENDARIO_ACADEMICO_ABIERTO` · `DIA_ABIERTO` · `ASIGNATURAS_ABIERTA` · `ASIGNATURA_ABIERTA` · `SESIONES_ABIERTA` · `SESION_ABIERTA` · `TAREAS_ABIERTA` · `TAREA_ABIERTA` · `RECURSOS_ABIERTO` · `RECURSO_ABIERTO` · `JORNADA_ABIERTA` · `PERFIL_ABIERTO` · `DOCENTES_ABIERTO` (solo Admin).
 
 ## Nomenclatura y criterios
 
@@ -96,23 +110,21 @@ Estados presentes en el diagrama: `SESION_CERRADA` · `SESION_INICIADA` · `AGEN
 - **Unificación de tareas de investigación**: el bloque separado de `Investigación` de la iteración inicial se integró en `Tareas` tras el modelo v6 (`casosDeUsoInvestigacion` fue retirado).
 
 > [!NOTE]
-> **Pendiente de alinear antes de pasar a [`03-detalle-casos-uso/`](../03-detalle-casos-uso/README.md):**
-> - En `diagramaContextoDocente.puml` aparecen `consultarCalendario()`, `cerrarCalendario()` y `eliminarAgenda()`, mientras que `actoresCasosUsoTiempo.puml` usa `consultarCalendarioAcademico()` y `cerrarCalendarioAcademico()` (sin `eliminarAgenda()`).
-> - La transición `DIA_ABIERTO --> SESION_ABIERTA : salirSesion()` apunta en sentido inverso respecto al retorno desde `SESION_ABIERTA`.
-> - Casos propios de `Admin` (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()`) y `No Registrado` (`registrarDocente()`) o `cancelarSesion()` aún no tienen transición o diagrama de contexto propio (`diagramaContextoAdmin.puml`).
+> **Coherencia entre diagramas:** todos los casos de uso de los diagramas de contexto están en los diagramas de casos de uso, y todos los casos de uso de `Docente` y `Admin` aparecen en su diagrama de contexto. Quedan sin diagrama de contexto los de `No Registrado` (`registrarDocente()`) y los del actor `Tiempo`.
 
 <details>
 <summary><b>Pizarras y bocetos previos</b></summary>
 <br>
 
-| Tema | Iteración 1 | Iteración 2 |
-|-|-|-|
-| Lista general de casos de uso | [Ver](../../../images/pizarras/casosDeUso.png) | [Ver](../../../images/pizarras/casosDeUsoV2.png) |
-| Perfil | [Ver](../../../images/pizarras/casosDeUsoPerfil.png) | [Ver](../../../images/pizarras/casosDeUsoPerfilV2.png) |
-| Tiempo | [Ver](../../../images/pizarras/casosdeUsoTiempo.png) | [Ver](../../../images/pizarras/casosDeUsoTiempoV2.png) |
-| Docencia | [Ver](../../../images/pizarras/casosDeUsoDocencia.png) | [Ver](../../../images/pizarras/casosDeUsoDocenciaV2.png) |
-| Tareas | [Ver](../../../images/pizarras/casosDeUsoTareas.png) | [Ver](../../../images/pizarras/casosDeUsoTareasV2.png) |
-| Contexto del Docente | [Ver](../../../images/pizarras/diagramaContextoDocenteV1.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV2.png) |
+| Tema | Iteración 1 | Iteración 2 | Iteración 3 |
+|-|-|-|-|
+| Lista general de casos de uso | [Ver](../../../images/pizarras/casosDeUso.png) | [Ver](../../../images/pizarras/casosDeUsoV2.png) | — |
+| Perfil | [Ver](../../../images/pizarras/casosDeUsoPerfil.png) | [Ver](../../../images/pizarras/casosDeUsoPerfilV2.png) | — |
+| Tiempo | [Ver](../../../images/pizarras/casosdeUsoTiempo.png) | [Ver](../../../images/pizarras/casosDeUsoTiempoV2.png) | — |
+| Docencia | [Ver](../../../images/pizarras/casosDeUsoDocencia.png) | [Ver](../../../images/pizarras/casosDeUsoDocenciaV2.png) | — |
+| Tareas | [Ver](../../../images/pizarras/casosDeUsoTareas.png) | [Ver](../../../images/pizarras/casosDeUsoTareasV2.png) | — |
+| Contexto del Docente | [Ver](../../../images/pizarras/diagramaContextoDocenteV1.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV2.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV3.png) |
+| Contexto del Admin | — | — | [Ver](../../../images/pizarras/diagramaContextoAdmin.png) |
 
 </details>
 

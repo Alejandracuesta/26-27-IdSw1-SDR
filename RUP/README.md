@@ -23,7 +23,7 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 
 | Modelo del dominio | Actores y casos de uso | Contexto | Detalle y prototipado | Fases posteriores |
 |:-:|:-:|:-:|:-:|:-:|
-| [Modelo del dominio (v6)](00-modelo-del-dominio/README.md) | [Perfil](01-requisitos/01-actores-casos-uso/README.md#bloque-perfil) | [Diagrama de contexto (Docente)](01-requisitos/01-actores-casos-uso/README.md#diagrama-de-contexto) | [Guía de detalle](01-requisitos/03-detalle-casos-uso/README.md) | Análisis *(fuera de alcance)* |
+| [Modelo del dominio (v6)](00-modelo-del-dominio/README.md) | [Perfil](01-requisitos/01-actores-casos-uso/README.md#bloque-perfil) | [Diagramas de contexto (Docente y Admin)](01-requisitos/01-actores-casos-uso/README.md#diagramas-de-contexto) | [Guía de detalle](01-requisitos/03-detalle-casos-uso/README.md) | Análisis *(fuera de alcance)* |
 | [Estados de Sesión](00-modelo-del-dominio/estados-entidades/sesion.puml) | [Tiempo](01-requisitos/01-actores-casos-uso/README.md#bloque-tiempo) | — | — | Diseño *(fuera de alcance)* |
 | [Estados de Tarea](00-modelo-del-dominio/estados-entidades/tarea.puml) | [Docencia](01-requisitos/01-actores-casos-uso/README.md#bloque-docencia) | — | — | Desarrollo *(fuera de alcance)* |
 | — | [Tareas](01-requisitos/01-actores-casos-uso/README.md#bloque-tareas) | — | — | — |
@@ -37,7 +37,7 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 | Carpeta | Disciplina / actividad | Estado | Contenido |
 |-|-|:-:|-|
 | [`00-modelo-del-dominio/`](00-modelo-del-dominio/README.md) | Modelo del dominio y estados de entidades | ✅ | `modeloDominio.puml` (v6) y máquinas de estados de `Sesión` y `Tarea` |
-| [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagrama de contexto | 🟡 | 4 diagramas de casos de uso (50 CdU) y `diagramaContextoDocente.puml` |
+| [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagramas de contexto | ✅ | 4 diagramas de casos de uso (50 CdU), `diagramaContextoDocente.puml` y `diagramaContextoAdmin.puml` |
 | [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | ⏳ | Pendiente de iniciar (convenciones listas en su `README.md`) |
 
 </div>
@@ -49,7 +49,7 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 
 Inventario de los **50 casos de uso** recogidos actualmente en los diagramas de [`01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md).
 
-`✅` incluido en el artefacto · `🟡` presente con diferencia de nombre o pendiente de revisar · `⏳` pendiente de elaborar · `—` fuera del alcance de esta asignatura.
+`✅` incluido en el artefacto · `⏳` pendiente de elaborar · `—` fuera del alcance de esta asignatura.
 
 <details open>
 <summary><b>Matriz completa por bloque</b> (50 casos de uso)</summary>
@@ -60,52 +60,52 @@ Inventario de los **50 casos de uso** recogidos actualmente en los diagramas de 
 | **Perfil** | `registrarDocente()` | `No Registrado` | ✅ | ⏳ | ⏳ | — |
 | **Perfil** | `iniciarSesion()` | `No Registrado`, `Docente` | ✅ | ✅ | ⏳ | — |
 | **Perfil** | `cerrarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Perfil** | `abrirPerfilDocente()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Perfil** | `actualizarDocente()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Perfil** | `eliminarDocente()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Perfil** | `cerrarPerfilDocente()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `abrirInicio()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `abrirPerfil()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `actualizarPerfil()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `eliminarPerfil()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `consultarDocentes()` | `Admin` | ✅ | ✅ | ⏳ | — |
+| **Perfil** | `eliminarDocente()` | `Admin` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `consultarAgendas()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `consultarAgenda()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `crearAgenda()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `editarAgenda()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tiempo** | `cerrarAgenda()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `eliminarAgenda()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `consultarDia()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `consultarCalendarioAcademico()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `consultarJornada()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `actualizarJornada()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tiempo** | `cerrarJornada()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `terminarJornada()` | `Docente`, `Tiempo` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `definirCalendarioAcademico()` | `Admin` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `actualizarCalendarioAcademico()` | `Admin` | ✅ | ✅ | ⏳ | — |
+| **Tiempo** | `actualizarDia()` | `Admin` | ✅ | ✅ | ⏳ | — |
 | **Tiempo** | `iniciarJornada()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
-| **Tiempo** | `terminarJornada()` | `Docente`, `Tiempo` | ✅ | ⏳ | ⏳ | — |
-| **Tiempo** | `definirCalendarioAcademico()` | `Admin` | ✅ | ⏳ | ⏳ | — |
-| **Tiempo** | `consultarCalendarioAcademico()` | `Docente` | ✅ | 🟡 | ⏳ | — |
-| **Tiempo** | `actualizarCalendarioAcademico()` | `Admin` | ✅ | ⏳ | ⏳ | — |
-| **Tiempo** | `cerrarCalendarioAcademico()` | `Docente` | ✅ | 🟡 | ⏳ | — |
-| **Tiempo** | `consultarDia()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tiempo** | `cerrarDia()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tiempo** | `actualizarDia()` | `Admin` | ✅ | ⏳ | ⏳ | — |
 | **Tiempo** | `definirDia()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
+| **Docencia** | `accederAsignaturas()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `crearAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `accederAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `editarAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `borrarAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `cerrarAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `crearSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `consultarSesiones()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `consultarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `comenzarSesion()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
-| **Docencia** | `finalizarSesion()` | `Docente`, `Tiempo` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `crearSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `modificarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `cancelarSesion()` | `Docente` | ✅ | ⏳ | ⏳ | — |
-| **Docencia** | `salirSesion()` | `Docente` | ✅ | 🟡 | ⏳ | — |
-| **Tareas** | `crearTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `cancelarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `finalizarSesion()` | `Docente`, `Tiempo` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `comenzarSesion()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
+| **Tareas** | `abrirTareas()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `abrirTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `crearTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `editarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `cerrarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `dividirTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `planificarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `completarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `archivarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `asignarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `consultarRecursos()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `consultarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | `asignarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `editarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `borrarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `cerrarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `completarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `planificarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `dividirTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `alertarTarea()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
 
 </details>

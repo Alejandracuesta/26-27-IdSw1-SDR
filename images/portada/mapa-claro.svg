@@ -36,8 +36,8 @@
     <rect x="558" y="136" width="148" height="92" rx="8" fill="#F5F7FA" stroke="#D9DFE7"/>
     <text x="632" y="158" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1F4E8C">01-actores-casos-uso</text>
     <text x="632" y="182" font-size="11.5" text-anchor="middle" fill="#17202E">4 bloques (50 CdU)</text>
-    <text x="632" y="202" font-size="11.5" text-anchor="middle" fill="#5A6577">Contexto Docente</text>
-    <text x="632" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="#8A5A00">en curso</text>
+    <text x="632" y="202" font-size="10.5" text-anchor="middle" fill="#5A6577">Contextos Docente y Admin</text>
+    <text x="632" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="#2E6B34">hecho</text>
 
     <rect x="714" y="136" width="138" height="92" rx="8" fill="#F5F7FA" stroke="#D9DFE7" stroke-dasharray="4 3"/>
     <text x="783" y="158" font-size="10.5" font-weight="700" text-anchor="middle" fill="#5A6577">03-detalle-casos-uso</text>
@@ -56,8 +56,8 @@
     <rect x="946" y="98" width="84" height="24" rx="12" fill="#E1F3E4"/>
     <text x="988" y="114" font-size="12.5" font-weight="700" text-anchor="middle" fill="#2E6B34">images/</text>
     <text x="1042" y="114" font-size="13" font-weight="600" fill="#17202E">Recursos visuales</text>
-    <text x="946" y="150" font-size="12.5" fill="#3A4453">• RUP/ → 8 SVG (espejo 1:1)</text>
-    <text x="946" y="176" font-size="12.5" fill="#3A4453">• pizarras/ → 21 fotos previas</text>
+    <text x="946" y="150" font-size="12.5" fill="#3A4453">• RUP/ → 9 SVG (espejo 1:1)</text>
+    <text x="946" y="176" font-size="12.5" fill="#3A4453">• pizarras/ → 24 fotos previas</text>
     <text x="946" y="202" font-size="12.5" fill="#3A4453">• portada/ → claro y oscuro</text>
     <text x="946" y="228" font-size="12.5" fill="#5A6577">• Sin binarios dentro de RUP/</text>
 

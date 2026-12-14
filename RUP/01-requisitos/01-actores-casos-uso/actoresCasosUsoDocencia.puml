@@ -1,28 +1,23 @@
 @startuml
 left to right direction
-
 actor Docente as D
 actor Admin as A
 actor Tiempo as T
-
 rectangle "Docencia" {
-
-    usecase "crearAsignatura()" as UC1
-    usecase "accederAsignatura()" as UC2
-    usecase "editarAsignatura()" as UC3
-    usecase "borrarAsignatura()" as UC4
-    
-    
-
-    usecase "crearSesion()" as UC5
-    usecase "finalizarSesion()" as UC6
-    usecase "modificarSesion()" as UC7
-    usecase "cancelarSesion()" as UC8
-    usecase "consultarSesion()" as UC9
-    usecase "comenzarSesion()" as UC10
-    
+    usecase "accederAsignaturas()" as UC1
+    usecase "crearAsignatura()" as UC2
+    usecase "accederAsignatura()" as UC3
+    usecase "editarAsignatura()" as UC4
+    usecase "borrarAsignatura()" as UC5
+    usecase "consultarSesiones()" as UC6
+    usecase "consultarSesion()" as UC7
+    usecase "crearSesion()" as UC8
+    usecase "modificarSesion()" as UC9
+    usecase "cancelarSesion()" as UC10
+    usecase "finalizarSesion()" as UC11
+    usecase "comenzarSesion()" as UC12
 }
-
+' Relaciones del Docente
 D --> UC1
 D --> UC2
 D --> UC3
@@ -32,12 +27,11 @@ D --> UC6
 D --> UC7
 D --> UC8
 D --> UC9
-
-
-
-T --> UC6
-T --> UC10
-
+D --> UC10
+D --> UC11
+' Generalización del Administrador
 A --|> D
-
+' Relaciones del Tiempo
+T --> UC11
+T --> UC12
 @enduml
