@@ -44,7 +44,8 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │   ├── README.md                              # Concentrador de fases y matriz de trazabilidad
 │   ├── 00-modelo-del-dominio/                 # Disciplina de Modelado del Negocio / Dominio
 │   │   ├── README.md                          # Explicación del modelo v6, estados y decisiones
-│   │   ├── modeloDominio.puml                 # Fuente PlantUML del modelo del dominio vigente
+│   │   ├── diagramaDeClases.puml              # Diagrama de clases (sin atributos)
+│   │   ├── diagramaDeClasesFormal.puml        # Diagrama de clases formal (con atributos)
 │   │   └── estados-entidades/                 # Máquinas de estados de entidades vivas
 │   │       ├── sesion.puml                    # Estados de Sesión
 │   │       └── tarea.puml                     # Estados de Tarea
@@ -84,7 +85,8 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
     │   └── diagramaEstados*.png
     └── RUP/                                   # Espejo 1:1 de RUP/ con los diagramas exportados (.svg)
         ├── 00-modelo-del-dominio/
-        │   ├── modeloDominio.svg
+        │   ├── diagramaDeClases.svg
+        │   ├── diagramaDeClasesFormal.svg
         │   └── estados-entidades/
         │       ├── sesion.svg
         │       └── tarea.svg
@@ -105,7 +107,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 |-|-|
 | [`README.md`](README.md) | Punto de entrada visual: resume el problema, el equipo, las sesiones, la foto vigente del modelo y el estado del trabajo. No duplica listas largas ni reglas técnicas; enlaza hacia `RUP/`, `docs/` y `ESTRUCTURA.md`. |
 | [`ESTRUCTURA.md`](ESTRUCTURA.md) | Documentación de arquitectura documental del repositorio: explica el porqué de cada carpeta, las reglas de nombrado y cómo añadir nuevos artefactos sin romper la trazabilidad. |
-| [`AI-uso.md`](AI-uso.md) | Declaración obligatoria sobre el uso de inteligencia artificial en el proyecto. |
+| [`AI-uso.md`](AI-uso.md) | Declaración obligatoria sobre el uso de inteligencia artificial en el proyecto (enlazada en la navegación desde [`docs/README.md`](docs/README.md)). |
 | [`.gitattributes`](.gitattributes) | Igual que en `pyCelda`, indica a GitHub que contabilice `.md` y `.puml` en la barra de lenguajes sin que el XML de los `.svg` distorsione las estadísticas. |
 
 ### 2. `RUP/` — Ingeniería y trazabilidad
@@ -115,7 +117,7 @@ Sigue directamente la numeración y jerarquía de `pyCelda`:
 | Carpeta | Contenido y reglas |
 |-|-|
 | [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **50 casos de uso** identificados. |
-| [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene la fuente única del modelo del dominio vigente (`modeloDominio.puml`, sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar) y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
+| [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene el modelo del dominio vigente en dos diagramas con las mismas clases y relaciones: `diagramaDeClases.puml` (sin atributos) y `diagramaDeClasesFormal.puml` (con atributos), sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar, y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Contiene los diagramas de actores y casos de uso (`actoresCasosUso<Bloque>.puml`) y los diagramas de contexto por actor (`diagramaContexto<Actor>.puml`). Los diagramas de contexto fijan en qué estado está disponible cada transición y con qué nombre exacto de caso de uso. |
 | `02-` *(espacio reservado)* | Siguiendo a `pyCelda`, entre `01-actores-casos-uso` y `03-detalle-casos-uso` queda reservado el lugar `02-` para la priorización de casos de uso (o se documenta por lotes/capas directamente en el índice). |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Alojará una carpeta por cada caso de uso detallado (`<nombreCasoUso>/`), con exactamente tres ficheros por caso: `especificacion.puml`, `wireframes.puml` y `README.md`. |
@@ -162,7 +164,8 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
 
 | Tipo de artefacto | Ubicación fuente | Ubicación imagen |
 |-|-|-|
-| Modelo del dominio vigente | `RUP/00-modelo-del-dominio/modeloDominio.puml` | `images/RUP/00-modelo-del-dominio/modeloDominio.svg` |
+| Diagrama de clases (sin atributos) | `RUP/00-modelo-del-dominio/diagramaDeClases.puml` | `images/RUP/00-modelo-del-dominio/diagramaDeClases.svg` |
+| Diagrama de clases formal (con atributos) | `RUP/00-modelo-del-dominio/diagramaDeClasesFormal.puml` | `images/RUP/00-modelo-del-dominio/diagramaDeClasesFormal.svg` |
 | Estados de una entidad | `RUP/00-modelo-del-dominio/estados-entidades/<entidad>.puml` | `images/RUP/00-modelo-del-dominio/estados-entidades/<entidad>.svg` |
 | Actores y casos de uso | `RUP/01-requisitos/01-actores-casos-uso/actoresCasosUso<Bloque>.puml` | `images/RUP/01-requisitos/01-actores-casos-uso/actoresCasosUso<Bloque>.svg` |
 | Diagrama de contexto | `RUP/01-requisitos/01-actores-casos-uso/diagramaContexto<Actor>.puml` | `images/RUP/01-requisitos/01-actores-casos-uso/diagramaContexto<Actor>.svg` |
@@ -176,7 +179,7 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
    - Guarda la transcripción en `docs/sesiones/transcripts/sesionNN.md`.
    - Copia [`docs/sesiones/README.md`](docs/sesiones/README.md) como `docs/sesiones/sesionNN.md` continuando los IDs (`RF-xx`, `RNF-xx`, `RN-xx`, `D-xx`).
    - Sube las fotos de pizarra a `images/pizarras/` y actualiza la tabla de sesiones del [`README.md`](README.md) y de [`docs/README.md`](docs/README.md).
-2. **Al actualizar un diagrama ya existente (`modeloDominio.puml`, estados, casos de uso o contexto):**
+2. **Al actualizar un diagrama ya existente (diagramas de clases, estados, casos de uso o contexto):**
    - Edita el `.puml` vigente dentro de `RUP/` **sin crear archivos paralelos con sufijos `V2`, `V3`…** (Git conserva todas las versiones anteriores).
    - Exporta de nuevo el `.svg` en la ruta espejo de `images/RUP/` con exactamente el mismo nombre.
    - Actualiza la nota de versión o decisiones en el `README.md` de esa carpeta y, si aplica, en la portada principal.
@@ -195,7 +198,7 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
 |-|-|
 | `documentos/README.md` | [`docs/sesiones/README.md`](docs/sesiones/README.md) |
 | `documentos/sesiones/*` | [`docs/sesiones/*`](docs/README.md) |
-| `modelosUML/modeloDominio.puml` | [`RUP/00-modelo-del-dominio/modeloDominio.puml`](RUP/00-modelo-del-dominio/modeloDominio.puml) |
+| `modelosUML/modeloDominio.puml` | [`RUP/00-modelo-del-dominio/diagramaDeClasesFormal.puml`](RUP/00-modelo-del-dominio/diagramaDeClasesFormal.puml) (con atributos) y [`diagramaDeClases.puml`](RUP/00-modelo-del-dominio/diagramaDeClases.puml) (sin atributos) |
 | `modelosUML/diagramaEstadosSesion.puml` | [`RUP/00-modelo-del-dominio/estados-entidades/sesion.puml`](RUP/00-modelo-del-dominio/estados-entidades/sesion.puml) |
 | `modelosUML/diagramaEstadosTarea.puml` | [`RUP/00-modelo-del-dominio/estados-entidades/tarea.puml`](RUP/00-modelo-del-dominio/estados-entidades/tarea.puml) |
 | `modelosUML/casosDeUso<Bloque>.puml` | [`RUP/01-requisitos/01-actores-casos-uso/actoresCasosUso<Bloque>.puml`](RUP/01-requisitos/01-actores-casos-uso/README.md) |

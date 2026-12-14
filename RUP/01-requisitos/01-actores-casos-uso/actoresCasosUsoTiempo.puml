@@ -1,59 +1,44 @@
 @startuml
 left to right direction
-
 actor Docente as D
 actor Admin as A
 actor Tiempo as T
-
 rectangle "Tiempo" {
-
-    usecase "consultarAgenda()" as UC1
-    usecase "editarAgenda()" as UC2
-    usecase "actualizarJornada()" as UC3
-    usecase "consultarJornada()" as UC4
-    
-    
-
-    usecase "definirCalendarioAcademico()" as UC5
-    usecase "consultarCalendarioAcademico()" as UC6
-    usecase "actualizarCalendarioAcademico()" as UC7
-    
-
-    usecase "consultarDia()" as UC8
-   
-    usecase "crearAgenda()" as UC9
-   
-    usecase "actualizarDia()" as UC10
-    
-
-    usecase "terminarJornada()" as UC11
-    usecase "iniciarJornada()" as UC12
-    usecase "definirDia()" as UC13
+    usecase "consultarAgendas()" as UC1
+    usecase "consultarAgenda()" as UC2
+    usecase "crearAgenda()" as UC3
+    usecase "editarAgenda()" as UC4
+    usecase "eliminarAgenda()" as UC5
+    usecase "consultarDia()" as UC6
+    usecase "consultarCalendarioAcademico()" as UC7
+    usecase "consultarJornada()" as UC8
+    usecase "actualizarJornada()" as UC9
+    usecase "terminarJornada()" as UC10
+    usecase "definirCalendarioAcademico()" as UC11
+    usecase "actualizarCalendarioAcademico()" as UC12
+    usecase "actualizarDia()" as UC13
+    usecase "iniciarJornada()" as UC14
+    usecase "definirDia()" as UC15
 }
-
 ' Relaciones del Docente
 D --> UC1
 D --> UC2
 D --> UC3
 D --> UC4
+D --> UC5
 D --> UC6
+D --> UC7
 D --> UC8
 D --> UC9
-D --> UC11
-
-
-
-
-
-' Relaciones del Administrador
+D --> UC10
+' Generalización del Administrador
 A --|> D
-A --> UC5
-A --> UC7
-A --> UC10
-
+' Relaciones del Administrador
+A --> UC11
+A --> UC12
+A --> UC13
 ' Relaciones del Tiempo
-T --> UC11
-T --> UC12
-T --> UC13
-
+T --> UC10
+T --> UC14
+T --> UC15
 @enduml
