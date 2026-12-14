@@ -47,11 +47,11 @@
 | Alejandra Cuesta | SÍ |
 | Ismael Cobo | SÍ |
 | Alejandro de la Peña | SÍ |
-| Juan Carlos Quintana | SÍ |
+| Juan Carlos Quintana | NO |
 | José Luis de la Asunción | SÍ |
 | Emilio Muciño | SÍ |
 | Daniel Cotarelo | SÍ |
-| **Total** | **7/7 (100%)** |
+| **Total** | **6/7 (85%)** |
 
 </div>
 
