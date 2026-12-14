@@ -29,7 +29,7 @@
 
     <rect x="402" y="136" width="148" height="92" rx="8" fill="#0F1620" stroke="#2A3443"/>
     <text x="476" y="158" font-size="10.5" font-weight="700" text-anchor="middle" fill="#8DB4EA">00-modelo-del-dominio</text>
-    <text x="476" y="182" font-size="11.5" text-anchor="middle" fill="#E6EAF0">modeloDominio.puml</text>
+    <text x="476" y="182" font-size="11.5" text-anchor="middle" fill="#E6EAF0">diagramaDeClases*.puml</text>
     <text x="476" y="202" font-size="11.5" text-anchor="middle" fill="#93A0B3">Sesión · Tarea (estados)</text>
     <text x="476" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="#9AD3A3">v6 vigente</text>
 

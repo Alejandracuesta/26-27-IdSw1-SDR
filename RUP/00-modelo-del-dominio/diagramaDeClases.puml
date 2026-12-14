@@ -1,0 +1,72 @@
+@startuml diagramaDeClases
+title Diagrama de clases · v6
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+hide empty members
+hide circle
+left to right direction
+
+' =========================================================
+'  PERFIL Y TIEMPO
+' =========================================================
+package "Perfil y Tiempo" as P_Perfil {
+
+  class Docente
+
+  class Agenda
+
+
+  class "Calendario Acad." as CalendarioAcad
+
+  class "Día" as Dia
+
+  class Jornada
+}
+
+' =========================================================
+'  DOCENCIA
+' =========================================================
+package "Docencia" as P_Docencia {
+
+  class Asignatura
+
+  class "Sesión" as Sesion
+}
+
+' =========================================================
+'  TAREA
+' =========================================================
+package "Tarea" as P_Tarea {
+
+  class Tarea
+
+  class Recurso
+}
+
+' =========================================================
+'  RELACIONES
+' =========================================================
+
+' --- Perfil y Tiempo ---
+Docente -- Agenda : consulta
+Docente -- CalendarioAcad : sigue
+Docente -- Jornada : cumple
+Agenda -- Dia : muestra
+CalendarioAcad -- Dia : tiene
+Jornada --> Dia : está
+
+' --- Docencia ---
+Docente -- Asignatura : imparte
+Asignatura -- Sesion : se divide
+Asignatura -- Tarea : conlleva
+
+' --- Tarea ---
+Docente -- Tarea : realiza
+Dia -- Tarea : se planifica en
+Dia -- Sesion : tiene
+Tarea -- Recurso : tiene
+Sesion -- Recurso : necesita
+Tarea -- Tarea : sub
+Tarea --> Tarea : prec.
+
+@enduml

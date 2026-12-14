@@ -152,7 +152,7 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 |-|-|
 | [`ESTRUCTURA.md`](ESTRUCTURA.md) | Guía detallada de cómo funciona la estructura, convenciones y flujo de trabajo |
 | [`RUP/README.md`](RUP/README.md) | Concentrador de fases RUP y matriz de trazabilidad de los 50 casos de uso |
-| [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Modelo del dominio vigente (`modeloDominio.puml`) y estados de entidades (`estados-entidades/`) |
+| [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Modelo del dominio vigente: diagrama de clases (`diagramaDeClases.puml`) y diagrama de clases formal (`diagramaDeClasesFormal.puml`), y estados de entidades (`estados-entidades/`) |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Diagramas de actores/casos de uso (`actoresCasosUso*.puml`) y contextos (`diagramaContextoDocente.puml`, `diagramaContextoAdmin.puml`) |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Espacio preparado para detallar y prototipar cada caso de uso |
 | [`docs/`](docs/README.md) | Actas (`sesiones/sesionNN.md`), transcripciones (`transcripts/`) y plantilla común (`sesiones/README.md`) |

@@ -105,7 +105,7 @@ Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_A
 
 ## Nomenclatura y criterios
 
-- **Convención `verboEntidad()`**: cada caso de uso se nombra en camelCase con paréntesis (`crearTarea()`, `consultarAgenda()`, `actualizarJornada()`) usando los nombres de entidad del [modelo del dominio](../../00-modelo-del-dominio/modeloDominio.puml).
+- **Convención `verboEntidad()`**: cada caso de uso se nombra en camelCase con paréntesis (`crearTarea()`, `consultarAgenda()`, `actualizarJornada()`) usando los nombres de entidad del [modelo del dominio](../../00-modelo-del-dominio/diagramaDeClasesFormal.puml).
 - **Un actor `No Registrado` previo al login**: igual que en `pyCelda`, la validación de acceso la solicita un actor previo al rol autenticado (`No Registrado -- iniciarSesion()`), aunque `Docente` también figure asociado hasta consolidar las relaciones de apertura.
 - **Unificación de tareas de investigación**: el bloque separado de `Investigación` de la iteración inicial se integró en `Tareas` tras el modelo v6 (`casosDeUsoInvestigacion` fue retirado).
 
