@@ -8,7 +8,7 @@
 
 <div align="center">
 
-**[Principios](#principios-de-organización)** &nbsp;·&nbsp; **[Mapa completo](#mapa-completo-del-repositorio)** &nbsp;·&nbsp; **[Cómo funciona cada carpeta](#cómo-funciona-cada-carpeta)** &nbsp;·&nbsp; **[Nomenclatura y reglas](#nomenclatura-y-flujo-de-trabajo)** &nbsp;·&nbsp; **[Equivalencias](#equivalencia-con-la-organización-anterior)**
+**[Principios](#principios-de-organización)** &nbsp;·&nbsp; **[Mapa completo](#mapa-completo-del-repositorio)** &nbsp;·&nbsp; **[Cómo funciona cada carpeta](#cómo-funciona-cada-carpeta)** &nbsp;·&nbsp; **[Nomenclatura y reglas](#nomenclatura-y-flujo-de-trabajo)** &nbsp;·&nbsp; **[Normas para `.md`](#cómo-redactar-y-estructurar-archivos-markdown)** &nbsp;·&nbsp; **[Equivalencias](#equivalencia-con-la-organización-anterior)**
 
 </div>
 
@@ -62,6 +62,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │
 ├── docs/                                      # Documentación de apoyo fuera de RUP
 │   ├── README.md                              # Índice de documentación y sesiones
+│   ├── plantilla-md.md                        # Plantilla oficial para nuevos documentos .md
 │   └── sesiones/                              # Actas y transcripciones de reuniones con el cliente
 │       ├── README.md                          # Plantilla oficial para nuevas actas (sesionNN.md)
 │       ├── sesion01.md                        # Acta de la sesión 1
@@ -119,7 +120,7 @@ Sigue directamente la numeración y jerarquía de `pyCelda`:
 | [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **50 casos de uso** identificados. |
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene el modelo del dominio vigente en dos diagramas con las mismas clases y relaciones: `diagramaDeClases.puml` (sin atributos) y `diagramaDeClasesFormal.puml` (con atributos), sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar, y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Contiene los diagramas de actores y casos de uso (`actoresCasosUso<Bloque>.puml`) y los diagramas de contexto por actor (`diagramaContexto<Actor>.puml`). Los diagramas de contexto fijan en qué estado está disponible cada transición y con qué nombre exacto de caso de uso. |
-| `02-` *(espacio reservado)* | Siguiendo a `pyCelda`, entre `01-actores-casos-uso` y `03-detalle-casos-uso` queda reservado el lugar `02-` para la priorización de casos de uso (o se documenta por lotes/capas directamente en el índice). |
+| `RUP/01-requisitos/02-priorizacion-casos-uso`| Contiene la priorizacion de casos de uso por lotes de acuerdo a como se hace en `pyCelda`. Determina que casos de uso son prioritarios para el clientes y sus dependencias. |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Alojará una carpeta por cada caso de uso detallado (`<nombreCasoUso>/`), con exactamente tres ficheros por caso: `especificacion.puml`, `wireframes.puml` y `README.md`. |
 
 <details>
@@ -144,6 +145,7 @@ En `pyCelda`, la carpeta `RUP/` crece de forma natural sin mover nada de lo ante
 | Ruta | Función |
 |-|-|
 | [`docs/README.md`](docs/README.md) | Índice de la documentación de apoyo fuera de `RUP/`. |
+| [`docs/plantilla-md.md`](docs/plantilla-md.md) | Plantilla común que debe copiarse al crear cualquier nuevo documento `.md` general o índice `README.md`. |
 | [`docs/sesiones/README.md`](docs/sesiones/README.md) | Plantilla común que debe copiarse al crear un nuevo acta (`sesionNN.md`). |
 | [`docs/sesiones/sesion01.md`](docs/sesiones/sesion01.md), [`sesion02.md`](docs/sesiones/sesion02.md) | Actas formales de cada reunión con asistencia, respuestas a dudas, requisitos incrementales, alcance, decisiones `D-xx` y glosario. |
 | [`docs/sesiones/transcripts/`](docs/sesiones/transcripts/sesion01.md) | Transcripciones literales de las grabaciones con marcas de tiempo para verificar cada cita. |
@@ -187,6 +189,108 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
    - Crea `RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/` con `especificacion.puml`, `wireframes.puml` y `README.md` siguiendo las reglas de [`03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md).
    - Exporta sus `.svg` a `images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/`.
    - Marca el avance del caso en la tabla de trazabilidad de [`RUP/README.md`](RUP/README.md).
+4. **Al crear un nuevo documento `.md` (índice de carpeta, guía o ficha):**
+   - Parte de la plantilla oficial [`docs/plantilla-md.md`](docs/plantilla-md.md) (o de [`docs/sesiones/README.md`](docs/sesiones/README.md) si es un acta de sesión).
+   - Ajusta la barra superior de navegación con rutas relativas según la profundidad del archivo y sigue las normas de [cómo redactar y estructurar archivos Markdown](#cómo-redactar-y-estructurar-archivos-markdown).
+   - Enlaza el nuevo `.md` desde el `README.md` de su carpeta padre.
+
+## Cómo redactar y estructurar archivos Markdown
+
+Todos los documentos `.md` del repositorio siguen una estructura común para mantener la navegación uniforme, el renderizado limpio en GitHub y la trazabilidad entre artefactos.
+
+### Estructura obligatoria de un documento `.md`
+
+Salvo las actas de sesión (que usan [su propia plantilla](docs/sesiones/README.md)), todo documento `.md` debe respetar este orden de bloques de arriba abajo:
+
+| Orden | Bloque | Obligatorio | Cómo debe construirse |
+|:-:|-|:-:|-|
+| **1** | **Barra de navegación superior** | ✅ | Bloque `<div align="right">` con `<sub>` y enlaces relativos a `Inicio`, `Estructura`, `RUP` y `Documentación` separados por ` · `. La página actual va en **negrita sin enlace** (`**Nombre**`). Si pertenece a `RUP/` o `docs/`, muestra sus subpáginas entre corchetes (`[ ... ]`). |
+| **2** | **Título principal (`# H1`)** | ✅ | Un único encabezado `#` en todo el documento, claro y en español (tipo frase, salvo siglas como `RUP` o `IA`). La portada raíz [`README.md`](README.md) lo sustituye por su cabecera SVG. |
+| **3** | **Índice interno** | Si hay ≥ 3 `##` | Bloque `<div align="center">` con enlaces ancla en negrita separados por `&nbsp;·&nbsp;` hacia las secciones `##` del propio archivo. |
+| **4** | **Resumen introductorio** | ✅ | Párrafo breve (1–3 líneas) que explica qué contiene el documento, su alcance y su estado actual. |
+| **5** | **Cuerpo estructurado (`##` / `###`)** | ✅ | Secciones lógicas con tablas, diagramas `.svg` enlazados a su `.puml`, listas o avisos, manteniendo jerarquía estricta sin saltar niveles. |
+| **6** | **Pie de página estándar** | ✅ | Separador `---` seguido del bloque `<div align="center">` con `<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>`. |
+
+<details>
+<summary><b>Esqueleto mínimo y cálculo de rutas relativas para la barra superior</b></summary>
+<br>
+
+La barra superior siempre adapta sus rutas relativas (`../`) a la profundidad de la carpeta donde vive el archivo:
+
+| Profundidad del archivo | Prefijo hacia la raíz | Ejemplo de ruta |
+|-|:-:|-|
+| Raíz (`README.md`, `ESTRUCTURA.md`, `AI-uso.md`) | *(ninguno)* | `[Inicio](README.md)` |
+| 1 nivel (`RUP/README.md`, `docs/README.md`, `docs/plantilla-md.md`) | `../` | `[Inicio](../README.md)` |
+| 2 niveles (`RUP/00-modelo-del-dominio/README.md`, `docs/sesiones/sesionNN.md`) | `../../` | `[Inicio](../../README.md)` |
+| 3 niveles (`RUP/01-requisitos/01-actores-casos-uso/README.md`) | `../../../` | `[Inicio](../../../README.md)` |
+| 4 niveles (`RUP/01-requisitos/03-detalle-casos-uso/<casoUso>/README.md`) | `../../../../` | `[Inicio](../../../../README.md)` |
+
+```markdown
+<div align="right">
+
+<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · **Sección** [ [Subpágina A](...) · [Subpágina B](...) ] · [Documentación](../docs/README.md)</sub>
+
+</div>
+
+# Título del documento
+
+<div align="center">
+
+**[Sección 1](#sección-1)** &nbsp;·&nbsp; **[Sección 2](#sección-2)**
+
+</div>
+
+Resumen breve del propósito y alcance del documento.
+
+## Sección 1
+
+Contenido estructurado.
+
+## Sección 2
+
+Contenido estructurado.
+
+---
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>
+```
+
+</details>
+
+### Reglas de estilo y formato
+
+1. **Un solo `# H1` y jerarquía continua de encabezados:** usa `#` únicamente para el título principal, `##` para apartados y `###` para subapartados. No saltes niveles (`##` → `####`) ni uses encabezados solo para poner texto en grande o negrita.
+2. **Líneas en blanco obligatorias alrededor de bloques y dentro de HTML:** deja siempre una línea en blanco antes y después de encabezados, tablas, listas, citas, bloques de código y etiquetas `<div>` o `<details>`. Dentro de `<div ...>` y `<details>`, deja una línea en blanco antes y después del contenido Markdown; si falta, GitHub no interpreta tablas, imágenes ni enlaces internos.
+3. **Tablas para información estructurada:** prioriza tablas Markdown frente a listas largas cuando compares entidades, reglas, rutas o estados. Usa `|-|` para alinear a la izquierda, `|:-:|` para centrar iconos, IDs o estados y `|-:|` para cifras.
+4. **Diagramas `.svg` con fuente `.puml` y texto alternativo:**
+   - Nunca incrustes un `.puml` como imagen (`![](archivo.puml)` no se renderiza en GitHub); incrusta su `.svg` espejo desde `images/` y añade debajo `<sub>Código fuente: [archivo.puml](...)</sub>`.
+   - Centra los diagramas en `<div align="center">` y escribe siempre un `alt` descriptivo (`![Diagrama de clases v6](...)`, nunca vacío).
+   - Para diagramas muy anchos que requieran zoom, envuelve `<img src="..." width="100%" alt="...">` dentro de `<a href="...">`.
+   - Si el gráfico tiene variante clara y oscura (como `images/portada/`), usa `<picture>` con `<source media="(prefers-color-scheme: dark)" srcset="...">`.
+5. **Avisos y bloques desplegables:**
+   - Usa alertas de GitHub (`> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`) para aclarar límites de alcance o advertencias clave; no las anides ni pongas dos consecutivas.
+   - Usa `<details>` con `<summary><b>Título</b></summary>` y `<br>` para historiales de versiones, galerías de pizarras o matrices largas que recargarían la vista principal.
+6. **Notación técnica e iconos uniformes:**
+   - Encierra entre comillas invertidas (`` ` ``) rutas, carpetas, clases (`Docente`, `Tarea`), atributos (`modalidad`), casos de uso (`crearTarea()`), estados (`TAREA_ABIERTA`) e identificadores (`RF-01`, `D-01`).
+   - Usa siempre los iconos estándar del repositorio: `✅` (completado / validado), `🟡` (en curso), `⏳` (pendiente), `—` (no aplica / fuera de alcance), `☐` y `☑` (checklist en actas).
+7. **Rutas relativas, fuente única de verdad y trazabilidad:**
+   - Usa **rutas relativas** para todo archivo o imagen interna (nunca URLs absolutas a `github.com/.../blob/main/...`), comprobando cada `../` y cada ancla `#...`.
+   - No dupliques inventarios ni reglas extensas en varios `.md`: centraliza cada regla en su documento correspondiente y enlázala.
+   - Redacta en español claro y objetivo. Cita siempre la sesión y minuto (`mm:ss` o `[hh:mm:ss]`) para información del cliente y distingue explícitamente las decisiones del grupo (`D-xx`).
+8. **Nomenclatura de archivos `.md`:** usa `README.md` para el índice de cada carpeta, `sesionNN.md` para actas y nombres descriptivos sin espacios ni tildes para guías independientes (`ESTRUCTURA.md`, `AI-uso.md`, `plantilla-md.md`).
+
+### Plantilla oficial y variantes por tipo de documento
+
+| Tipo de documento `.md` | Cuándo se utiliza | Plantilla o referencia oficial |
+|-|-|-|
+| **Documento general o índice (`README.md`, guías, notas)** | Índices de carpeta en `RUP/` o `docs/`, documentos raíz y cualquier `.md` nuevo | [`docs/plantilla-md.md`](docs/plantilla-md.md) |
+| **Acta de sesión (`sesionNN.md`)** | Actas formales de reuniones con el cliente en `docs/sesiones/` | [`docs/sesiones/README.md`](docs/sesiones/README.md) |
+| **Transcripción (`transcripts/sesionNN.md`)** | Transcripciones literales con marcas temporales `[hh:mm:ss]` | [`docs/sesiones/transcripts/sesion01.md`](docs/sesiones/transcripts/sesion01.md) *(referencia)* |
+| **Ficha de caso de uso (`<casoUso>/README.md`)** | Ficha mínima junto a `especificacion.puml` y `wireframes.puml` | [`RUP/01-requisitos/03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
+
+Para crear un documento general nuevo, copia [`docs/plantilla-md.md`](docs/plantilla-md.md), sustituye los marcadores entre `<...>` y elimina los bloques opcionales que no necesites manteniendo siempre la barra de navegación superior, el título `# H1`, el resumen introductorio y el pie de página.
 
 ## Equivalencia con la organización anterior
 

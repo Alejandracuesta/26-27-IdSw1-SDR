@@ -1,21 +1,3 @@
-<!--
-  PLANTILLA DE SESIÓN DE REQUISITADO · GRUPO 4
-  ============================================
-  Cómo usarla:
-  1. Copia este archivo como `sesionNN.md` (sesion02.md, sesion03.md…).
-  2. Sustituye todo lo que va entre <ANGULOS>.
-  3. Borra los apartados que no apliquen en esa sesión, salvo 1, 2, 3, 9 y 10, que van siempre.
-  4. Los comentarios como este no se ven en GitHub; puedes dejarlos o borrarlos.
-
-  Convenciones (mantenerlas en todas las sesiones):
-  - IDs de requisitos continuos entre sesiones: si la sesión 1 acabó en RF-24, la siguiente empieza en RF-25.
-    Nunca se reutiliza un ID; si un requisito se descarta, se marca X y se deja.
-  - Etiquetas de origen:  C = confirmado · P = propuesto · Q = pendiente · X = descartado
-  - Evidencia: minuto de la grabación (mm:ss–mm:ss) o cita literal del cliente.
-  - Lo que decide el grupo (D-xx) nunca se presenta como si lo hubiera pedido el cliente.
-  - Diagramas: fuente en `modelosUML/sesionNN-nombre.puml` y SVG en `imagenes/sesionNN-nombre.svg`.
--->
-
 <div align="right">
 
 <sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](transcripts/sesion02.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
@@ -319,6 +301,8 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 ---
 
 **Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](transcripts/sesion01.md)).
+
+---
 
 <div align="center">
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>

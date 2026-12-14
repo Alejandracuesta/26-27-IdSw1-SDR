@@ -16,6 +16,12 @@
   - Diagramas: fuente en `RUP/<fase>/<actividad>/<nombre>.puml` y SVG espejo en `images/RUP/<fase>/<actividad>/<nombre>.svg`. Fotos de pizarra en `images/pizarras/`.
 -->
 
+<div align="right">
+
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · **Sesion XX** [ [Transcript](transcripts/sesionXX.md) ] · [Uso de IA](../../AI-uso.md)  ]</sub>
+
+</div>
+
 # SESIÓN <NN>:
 ### <DD/MM/AAAA>
 
@@ -208,3 +214,9 @@
 ---
 
 **Fuentes de esta sesión:** <grabación de la reunión del DD/MM/AAAA · documentos de apoyo>
+
+---
+
+<div align="center">
+<sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+</div>
