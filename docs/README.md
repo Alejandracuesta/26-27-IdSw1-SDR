@@ -1,12 +1,12 @@
 <div align="right">
 
-<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** [ [Sesion 01](sesiones/sesion01.md) · [Sesion 02](sesiones/sesion02.md) ] </sub>
+<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** [ [Sesion 01](sesiones/sesion01.md) · [Sesion 02](sesiones/sesion02.md) · [Uso de IA](../AI-uso.md) ]</sub>
 
 </div>
 
 # Documentación de apoyo
 
-Material de trabajo y registro del proyecto que acompaña a los artefactos de ingeniería de [`RUP/`](../RUP/README.md): actas de reuniones con el cliente, transcripciones y plantilla común.
+Material de trabajo y registro del proyecto que acompaña a los artefactos de ingeniería de [`RUP/`](../RUP/README.md): actas de reuniones con el cliente, transcripciones, plantilla común y declaración de uso de IA.
 
 ## Sesiones con el cliente
 

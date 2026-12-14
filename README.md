@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>**Inicio** · [Estructura del repositorio](ESTRUCTURA.md) · [RUP](RUP/README.md) · [Documentación](docs/README.md) · [Uso de IA](AI-uso.md)</sub>
+<sub>**Inicio** · [Estructura del repositorio](ESTRUCTURA.md) · [RUP](RUP/README.md) · [Documentación](docs/README.md)</sub>
 
 </div>
 
@@ -31,15 +31,14 @@
 | Estudiar el modelo del dominio vigente (v6) y los ciclos de vida | [Modelo del dominio](RUP/00-modelo-del-dominio/README.md) · [Ir a la sección](#modelo-del-dominio) |
 | Explorar actores, los 4 bloques de casos de uso y los contextos | [Actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) · [Ir a la sección](#casos-de-uso) |
 | Consultar las convenciones preparadas para detallar y prototipar | [Detalle de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
-| Leer las actas, transcripciones y plantilla de reuniones | [Documentación de sesiones](docs/README.md) · [Ir a la sección](#sesiones-con-el-cliente) |
+| Leer las actas, transcripciones, plantilla de reuniones y uso de IA | [Documentación](docs/README.md) · [Ir a la sección](#sesiones-con-el-cliente) |
 | Revisar las pizarras originales y la evolución histórica | [Galería de pizarras](images/pizarras/) |
-| Consultar la declaración de uso de inteligencia artificial | [Uso de IA](AI-uso.md) |
 
 <div align="center">
 
 | [📁 Documentación (`docs/`)](docs/README.md) | [📐 Dominio (`RUP/00-`)](RUP/00-modelo-del-dominio/README.md) | [🧩 Requisitos (`RUP/01-`)](RUP/01-requisitos/01-actores-casos-uso/README.md) | [🗺️ Guía (`ESTRUCTURA.md`)](ESTRUCTURA.md) |
 |:-:|:-:|:-:|:-:|
-| Actas, transcripciones con marcas de tiempo y plantilla oficial de sesiones | Modelo conceptual **v6** y máquinas de estados de `Sesión` y `Tarea` | 4 bloques de casos de uso (**50 CdU**), diagramas de contexto y guía de detalle | Reglas de nombrado, espejo `.puml` ↔ `.svg` y trazabilidad entre carpetas |
+| Actas, transcripciones con marcas de tiempo, plantilla oficial de sesiones y uso de IA | Modelo conceptual **v6** y máquinas de estados de `Sesión` y `Tarea` | 4 bloques de casos de uso (**50 CdU**), diagramas de contexto y guía de detalle | Reglas de nombrado, espejo `.puml` ↔ `.svg` y trazabilidad entre carpetas |
 
 </div>
 
@@ -142,7 +141,7 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 
 - **Todo con evidencia**: cada requisito o decisión cita el minuto de la grabación en que lo dijo el cliente. Lo que decide el grupo se marca como decisión propia (`D-xx`) y se valida en la siguiente sesión.
 - **Diagramas en PlantUML con espejo SVG**: las fuentes `.puml` viven en [`RUP/`](RUP/README.md) junto a su `README.md`, y sus imágenes `.svg` exportadas en la ruta equivalente de [`images/RUP/`](images/RUP/). Consulta [`ESTRUCTURA.md`](ESTRUCTURA.md) para ver todas las reglas.
-- **Uso de IA declarado** en [`AI-uso.md`](AI-uso.md).
+- **Uso de IA declarado** en la sección de [Documentación](docs/README.md).
 
 <details>
 <summary><b>Mapa rápido de carpetas</b> (ver guía completa en <code>ESTRUCTURA.md</code>)</summary>
@@ -155,11 +154,11 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Modelo del dominio vigente (`modeloDominio.puml`) y estados de entidades (`estados-entidades/`) |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Diagramas de actores/casos de uso (`actoresCasosUso*.puml`) y contextos (`diagramaContextoDocente.puml`, `diagramaContextoAdmin.puml`) |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Espacio preparado para detallar y prototipar cada caso de uso |
-| [`docs/`](docs/README.md) | Actas (`sesiones/sesionNN.md`), transcripciones (`transcripts/`) y plantilla común (`sesiones/README.md`) |
+| [`docs/`](docs/README.md) | Actas (`sesiones/sesionNN.md`), transcripciones (`transcripts/`), plantilla común (`sesiones/README.md`) y enlace al uso de IA |
 | [`images/RUP/`](images/RUP/) | Diagramas exportados en `.svg`, espejo 1:1 de `RUP/` |
 | [`images/pizarras/`](images/pizarras/) | Fotos de las pizarras y bocetos previos a PlantUML |
 | [`images/portada/`](images/portada/) | Gráficos de esta portada, estado del proyecto y mapa del repositorio |
-| [`AI-uso.md`](AI-uso.md) | Declaración del uso de inteligencia artificial |
+| `AI-uso.md` | Declaración del uso de inteligencia artificial (accesible desde [Documentación](docs/README.md)) |
 
 </details>
 

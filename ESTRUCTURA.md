@@ -105,7 +105,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 |-|-|
 | [`README.md`](README.md) | Punto de entrada visual: resume el problema, el equipo, las sesiones, la foto vigente del modelo y el estado del trabajo. No duplica listas largas ni reglas técnicas; enlaza hacia `RUP/`, `docs/` y `ESTRUCTURA.md`. |
 | [`ESTRUCTURA.md`](ESTRUCTURA.md) | Documentación de arquitectura documental del repositorio: explica el porqué de cada carpeta, las reglas de nombrado y cómo añadir nuevos artefactos sin romper la trazabilidad. |
-| [`AI-uso.md`](AI-uso.md) | Declaración obligatoria sobre el uso de inteligencia artificial en el proyecto. |
+| [`AI-uso.md`](AI-uso.md) | Declaración obligatoria sobre el uso de inteligencia artificial en el proyecto (enlazada en la navegación desde [`docs/README.md`](docs/README.md)). |
 | [`.gitattributes`](.gitattributes) | Igual que en `pyCelda`, indica a GitHub que contabilice `.md` y `.puml` en la barra de lenguajes sin que el XML de los `.svg` distorsione las estadísticas. |
 
 ### 2. `RUP/` — Ingeniería y trazabilidad
