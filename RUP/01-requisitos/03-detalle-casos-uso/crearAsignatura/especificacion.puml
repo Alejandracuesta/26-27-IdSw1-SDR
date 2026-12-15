@@ -1,0 +1,58 @@
+@startuml crearAsignatura
+
+skinparam linetype polyline
+
+state ASIGNATURAS_ABIERTA
+state ASIGNATURA_ABIERTA
+
+ASIGNATURAS_ABIERTA -[#green]-> crearAsignatura
+note on link
+<b>Docente</b> solicita crear una nueva asignatura
+end note
+
+state crearAsignatura as "crearAsignatura()" {
+
+    state " " as IntroduciendoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> IntroduciendoDatos
+
+    IntroduciendoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce los datos de la asignatura
+    <b>Docente</b> solicita guardar la asignatura
+    <b>Sistema</b> comprueba si la asignatura ya existe
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [La asignatura no existe]
+    <b>Sistema</b> registra la nueva asignatura
+    <b>Sistema</b> confirma la creación
+    end note
+
+    c -[#red]-> IntroduciendoDatos
+    note on link
+    [La asignatura ya existe]
+    <b>Sistema</b> informa de que la asignatura ya está creada
+    <b>Sistema</b> solicita modificar los datos
+    end note
+
+    IntroduciendoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar la creación
+    end note
+}
+
+crearAsignatura -[#green]-> ASIGNATURA_ABIERTA
+note on link
+La asignatura se ha creado correctamente
+y se muestra su información
+end note
+
+crearAsignatura -[#blue]-> ASIGNATURAS_ABIERTA
+note on link
+Creación cancelada, sin realizar cambios
+end note
+
+@enduml
