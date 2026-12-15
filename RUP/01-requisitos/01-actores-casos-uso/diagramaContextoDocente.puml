@@ -74,6 +74,7 @@ SESION_ABIERTA --> SESION_ABIERTA : finalizarSesion()\ncancelarSesion()\nmodific
 ' === Flujo de tareas y recursos ===
 SESION_INICIADA --> TAREAS_ABIERTA : abrirTareas()
 TAREAS_ABIERTA --> SESION_INICIADA : abrirInicio()
+SESION_INICIADA --> TAREA_ABIERTA : abrirTarea()
 
 TAREAS_ABIERTA --> TAREA_ABIERTA : abrirTarea()\ncrearTarea()
 TAREA_ABIERTA --> TAREAS_ABIERTA : abrirTareas()
@@ -106,4 +107,4 @@ PERFIL_ABIERTO --> SESION_INICIADA : abrirInicio()
 PERFIL_ABIERTO --> PERFIL_ABIERTO : actualizarPerfil()
 PERFIL_ABIERTO --> SESION_CERRADA : eliminarPerfil()
 
-@enduml
+@enduml
