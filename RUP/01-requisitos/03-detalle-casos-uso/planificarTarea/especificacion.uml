@@ -1,0 +1,59 @@
+@startuml planificarTarea
+
+skinparam linetype polyline
+
+state TAREA_ABIERTA
+state TAREAS_ABIERTA_SALIDA as "TAREAS_ABIERTA"
+
+TAREA_ABIERTA -[#green]-> planificarTarea
+note on link
+<b>Docente</b> solicita planificar Tarea
+end note
+
+state planificarTarea as "planificarTarea()" {
+
+    state " " as PlanificandoTarea
+    state c <<choice>>
+
+    [*] -[#green]-> c
+
+    c -[#green]-> PlanificandoTarea
+    note on link
+    [Tarea disponible para planificar]
+    <b>Sistema</b> presenta la información de la Tarea
+    <b>Sistema</b> permite realizar su planificación
+    end note
+
+    c -[#red]-> [*]
+    note on link
+    [Tarea archivada]
+    <b>Sistema</b> presenta un mensaje indicando que no se puede planificar la Tarea
+    end note
+
+    PlanificandoTarea -[#green]-> [*]
+    note on link
+    <b>Docente</b> confirma la planificación
+    end note
+
+    PlanificandoTarea -[#blue]-> [*]
+    note on link
+    <b>Docente</b> cancela la planificación
+    end note
+}
+
+planificarTarea -[#green]-> TAREAS_ABIERTA_SALIDA
+note on link
+Tarea planificada
+end note
+
+planificarTarea -[#red]-> TAREAS_ABIERTA_SALIDA
+note on link
+planificación archivada no se pueden hacer cambios
+end note
+
+planificarTarea -[#blue]-> TAREAS_ABIERTA_SALIDA
+note on link
+planificación cancelada, sin cambios
+end note
+
+@enduml
