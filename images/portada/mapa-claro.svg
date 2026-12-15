@@ -43,7 +43,7 @@
     <text x="783" y="158" font-size="10.5" font-weight="700" text-anchor="middle" fill="#5A6577">03-detalle-casos-uso</text>
     <text x="783" y="182" font-size="11.5" text-anchor="middle" fill="#5A6577">especificacion.puml</text>
     <text x="783" y="202" font-size="11.5" text-anchor="middle" fill="#5A6577">wireframes.puml</text>
-    <text x="783" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="#8A94A3">pendiente</text>
+    <text x="783" y="219" font-size="11" font-weight="600" text-anchor="middle" fill="#8A5A00">en curso</text>
 
     <!-- Arrow 2: RUP <-> images -->
     <line x1="876" y1="163" x2="918" y2="163" stroke="#2E6B34" stroke-width="2"/>
