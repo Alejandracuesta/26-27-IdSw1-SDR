@@ -22,8 +22,7 @@
 
 </div>
 
-# SESIÓN <NN>:
-### <DD/MM/AAAA>
+# SESIÓN <NN> · <DD/MM/AAAA>
 
 <div align=center>
 
@@ -92,9 +91,9 @@
 -->
 
 | Nº | Pregunta (sesión <NN-1>) | Respuesta del cliente | Minuto |
-|:-:|-|-|:-:|-|
-| <1> | <pregunta> | <respuesta, con cita > | <minuto> |
-| <2> | | | | |
+|:-:|-|-|:-:|
+| <1> | <pregunta> | <respuesta, con cita> | <minuto> |
+| <2> | | | |
 
 ## 4. Información nueva del cliente
 
@@ -156,9 +155,9 @@
 
 <div align=center>
 
-|![](../../images/RUP/<fase>/<actividad>/<nombre>.svg)
-|-
-|Código fuente: [<nombre>.puml](../../RUP/<fase>/<actividad>/<nombre>.puml)
+| ![<Descripción del diagrama>](../../images/RUP/<fase>/<actividad>/<nombre>.svg) |
+|-|
+| Código fuente: [<nombre>.puml](../../RUP/<fase>/<actividad>/<nombre>.puml) |
 
 </div>
 
