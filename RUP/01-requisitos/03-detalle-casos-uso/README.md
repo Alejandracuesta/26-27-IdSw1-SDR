@@ -18,7 +18,8 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 > **Fase en curso (`L0`).** Esta carpeta sigue la convención de `pyCelda` (`03-detalle-casos-uso/`) para alojar la especificación y el prototipado de cada caso de uso a partir de los [diagramas de contexto](../01-actores-casos-uso/README.md#diagramas-de-contexto) y la [priorización](../02-priorizar-casos-uso/README.md).
 
 ## Casos de uso detallados
-
+<div align="center">
+   
 | Lote | Caso de uso | Actor | Estado | Ficha |
 |:-:|-|-|:-:|-|
 | `L0` | `borrarAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](borrarAsignatura/README.md) |
@@ -71,6 +72,8 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 | `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 | `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+
+</div>
 
 **Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **8 completados**, **11 en curso** y **31 pendientes** de 50.
 
