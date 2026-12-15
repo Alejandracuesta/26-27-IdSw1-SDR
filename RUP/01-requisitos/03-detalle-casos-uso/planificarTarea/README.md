@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `planificarTarea()` (lote `0`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `planificarTarea()` (lote `L0`, estado: `🟡 en curso`).
 
 <div align="center">
 
