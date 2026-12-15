@@ -6,10 +6,22 @@
 
 # Detalle de casos de uso
 
-Convenciones, estructura de carpetas y reglas de especificación y prototipado para detallar cada caso de uso siguiendo la referencia de `pyCelda` (estado: ⏳ pendiente).
+<div align="center">
+
+**[Casos de uso detallados](#casos-de-uso-detallados)** &nbsp;·&nbsp; **[Estructura por caso de uso](#estructura-por-caso-de-uso)** &nbsp;·&nbsp; **[Convenciones de referencia](#convenciones-de-referencia-pycelda)**
+
+</div>
+
+Convenciones, estructura de carpetas y reglas de especificación y prototipado para detallar cada caso de uso siguiendo la referencia de `pyCelda` (estado: 🟡 en curso).
 
 > [!NOTE]
-> **Fase pendiente de iniciar.** Esta carpeta sigue la convención de `pyCelda` (`03-detalle-casos-uso/`) para alojar la especificación y el prototipado de cada caso de uso una vez cerrados los [diagramas de contexto](../01-actores-casos-uso/README.md#diagramas-de-contexto) y la [priorización](../02-priorizar-casos-uso/README.md).
+> **Fase en curso (`L0`).** Esta carpeta sigue la convención de `pyCelda` (`03-detalle-casos-uso/`) para alojar la especificación y el prototipado de cada caso de uso a partir de los [diagramas de contexto](../01-actores-casos-uso/README.md#diagramas-de-contexto) y la [priorización](../02-priorizar-casos-uso/README.md).
+
+## Casos de uso detallados
+
+| Lote | Caso de uso | Actor | Estado | Ficha |
+|:-:|-|-|:-:|-|
+| `L0` | `abrirInicio()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirInicio/README.md) |
 
 ## Estructura por caso de uso
 

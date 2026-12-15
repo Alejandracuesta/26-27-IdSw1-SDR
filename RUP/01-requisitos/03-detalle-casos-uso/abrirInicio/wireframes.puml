@@ -1,0 +1,80 @@
+@startsalt abrirInicio-wireframe
+{
+    {+ Vista de Docente }
+    ====
+    {<b>Planificador docente · Inicio</b> · Jose Manuel Breñosa · Docente e Investigador | [Perfil] | [Cerrar sesión]}
+    {<b>Módulos:</b> | [Agendas] | [Calendario académico] | [Asignaturas] | [Tareas] | [Jornada]}
+    ====
+    <b>Hoy · Martes 15/12/2026</b>
+    {<b>Día:</b> Lectivo | <b>Curso:</b> 2026-2027 | <b>Jornada:</b> 08:30 - 16:30}
+    ====
+    <color:DarkOrange><b>Aviso:</b> 1 tarea activa lleva 180 días abierta sin completarse:</color>
+    
+    {#
+        <b>Tarea | <b>Asignatura | <b>Modalidad / Tipo | <b>Tiempo est. | <b>Importancia | <b>Fecha límite | <b>Estado
+        Mejorar recurso didáctico de ejercicios | Lógica | Docencia · General | 45 min | Baja | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+        Actualizar temario | Programacion I | Docencia · General | 240 min | Nula | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+    }
+    ====
+    <b>Planificación del día</b>
+    {#
+        <b>Hora | <b>Elemento | <b>Título | <b>Asignatura | <b>Detalle | <b>Modalidad / Tipo | <b>Estado
+        08:30 - 09:00 | Tarea | Leer email del alumnado | — | Responder dudas enviadas por correo | Docencia · General | Planificada | [Abrir]
+        09:00 - 11:00 | Sesión | Sesion 12 | Ingeniería del Software I | Modelado de casos de uso (Aula con proyector) | Docencia · Teórica | Programada | [Abrir]
+        11:00 - 12:00 | Tarea | Preparar clase de tarde | Lógica | Revisar ejercicios y vídeos (2 subtareas pendientes) | Docencia · Antes | Planificada | [Abrir]
+        12:00 - 13:00 | Tarea | Revisar artículo del proyecto | — | Actualizar sección experimental | Investigación · Proyecto | Planificada | [Abrir]
+        13:00 - 14:30 | Sesión | Sesion 15 | Programación I | Práctica de recursividad (Aula de ordenadores) | Docencia · Práctica | Programada | [Abrir]
+        15:30 - 16:00 | Tarea | Tutoría individual | Lenguajes de Programación | Resolver dudas de árboles fuera de clase | Docencia · Tutoría | Planificada | [Abrir]
+    }
+    ====
+    <b>Tareas sin planificar (por prioridad)</b>
+    {#
+        <b># | <b>Título | <b>Modalidad / Tipo | <b>Tiempo est. | <b>Importancia | <b>Fecha límite | <b>Estado 
+        1 | Programar entrega en Campus | Docencia · Después | 30 min | Alta | 17/12/2026 (en 2 días) | No planificada | [Abrir]
+        2 | Redactar enunciado examen parcial | Docencia · General | 90 min | Alta | 21/12/2026 (en 6 días) | No planificada | [Abrir]
+        3 | Mejorar recurso didáctico de ejercicios | Docencia · General | 45 min | Baja | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+        4 | Actualizar temario | Docencia · General | 240 min | Nula | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+    }
+}
+@endsalt
+
+@startsalt abrirInicio-wireframe-admin
+{
+    {+ Vista de Administrador }
+    ====
+    {<b>Planificador docente · Inicio</b> | Jose Manuel Breñosa · Admin y Docente | [Perfil] | [Cerrar sesión]}
+    {<b>Módulos:</b> | [Agendas] | [Calendario académico] | [Asignaturas] | [Tareas] | [Jornada]}
+    {<b>Administración:</b> | [Definir calendario académico] | [Docentes]}
+    ====
+    <b>Hoy · Martes 15/12/2026</b>
+    {<b>Día:</b> Lectivo | <b>Curso:</b> 2026-2027 | <b>Jornada:</b> 08:30 - 16:30}
+    ====
+    <color:DarkOrange><b>Aviso:</b> 1 tarea activa lleva 180 días abierta sin completarse:</color>
+    
+    {#
+        <b>Tarea | <b>Asignatura | <b>Modalidad / Tipo | <b>Tiempo est. | <b>Importancia | <b>Fecha límite | <b>Estado
+        Mejorar recurso didáctico de ejercicios | Lógica | Docencia · General | 45 min | Baja | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+        Actualizar temario | Programacion I | Docencia · General | 240 min | Nula | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+    }
+    ====
+    <b>Planificación del día</b>
+    {#
+        <b>Hora | <b>Elemento | <b>Título | <b>Asignatura | <b>Detalle | <b>Modalidad / Tipo | <b>Estado
+        08:30 - 09:00 | Tarea | Leer email del alumnado | — | Responder dudas enviadas por correo | Docencia · General | Planificada | [Abrir]
+        09:00 - 11:00 | Sesión | Sesion 12 | Ingeniería del Software I | Modelado de casos de uso (Aula con proyector) | Docencia · Teórica | Programada | [Abrir]
+        11:00 - 12:00 | Tarea | Preparar clase de tarde | Lógica | Revisar ejercicios y vídeos (2 subtareas pendientes) | Docencia · Antes | Planificada | [Abrir]
+        12:00 - 13:00 | Tarea | Revisar artículo del proyecto | — | Actualizar sección experimental | Investigación · Proyecto | Planificada | [Abrir]
+        13:00 - 14:30 | Sesión | Sesion 15 | Programación I | Práctica de recursividad (Aula de ordenadores) | Docencia · Práctica | Programada | [Abrir]
+        15:30 - 16:00 | Tarea | Tutoría individual | Lenguajes de Programación | Resolver dudas de árboles fuera de clase | Docencia · Tutoría | Planificada | [Abrir]
+    }
+    ====
+    <b>Tareas sin planificar (por prioridad)</b>
+    {#
+        <b># | <b>Título | <b>Modalidad / Tipo | <b>Tiempo est. | <b>Importancia | <b>Fecha límite | <b>Estado 
+        1 | Programar entrega en Campus | Docencia · Después | 30 min | Alta | 17/12/2026 (en 2 días) | No planificada | [Abrir]
+        2 | Redactar enunciado examen parcial | Docencia · General | 90 min | Alta | 21/12/2026 (en 6 días) | No planificada | [Abrir]
+        3 | Mejorar recurso didáctico de ejercicios | Docencia · General | 45 min | Baja | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+        4 | Actualizar temario | Docencia · General | 240 min | Nula | Sin fecha límite | No planificada (180 días abierta) | [Abrir]
+    }
+}
+@endsalt

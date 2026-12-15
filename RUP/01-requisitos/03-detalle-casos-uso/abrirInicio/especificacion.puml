@@ -1,0 +1,84 @@
+@startuml abrirInicio
+
+skinparam linetype polyline
+
+state SESION_CERRADA
+state AGENDAS_ABIERTA
+state CALENDARIO_ACADEMICO_ABIERTO
+state ASIGNATURAS_ABIERTA
+state TAREAS_ABIERTA
+state JORNADA_ABIERTA
+state PERFIL_ABIERTO
+state DOCENTES_ABIERTO
+
+state SESION_INICIADA_SALIDA as "SESION_INICIADA"
+
+SESION_CERRADA -[#green]-> abrirInicio
+note on link
+tras validación exitosa -- punto de extension de <b>iniciarSesion()</b>
+end note
+
+AGENDAS_ABIERTA -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+CALENDARIO_ACADEMICO_ABIERTO -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+ASIGNATURAS_ABIERTA -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+TAREAS_ABIERTA -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+JORNADA_ABIERTA -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+PERFIL_ABIERTO -[#green]-> abrirInicio
+note on link
+<b>Docente</b> solicita abrir inicio
+end note
+
+DOCENTES_ABIERTO -[#green]-> abrirInicio
+note on link
+<b>Admin</b> solicita abrir inicio
+end note
+
+state abrirInicio as "abrirInicio()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta la cabecera de inicio con los datos identificativos del Docente
+    <b>Sistema</b> permite solicitar:
+    • consultarAgendas()
+    • consultarCalendarioAcademico()
+    • accederAsignaturas()
+    • abrirTareas()
+    • consultarJornada()
+    • abrirPerfil()
+    • cerrarSesion()
+    <b>Sistema</b> permite solicitar, si el Docente tiene rol de Admin:
+    • definirCalendarioAcademico()
+    • consultarDocentes()
+    <b>Sistema</b> muestra el resumen del Día actual (fecha, tipo de Día, curso del CalendarioAcad y horario de Jornada)
+    <b>Sistema</b> presenta la planificación del Día actual (Sesiones programadas y Tareas planificadas en orden horario)
+    <b>Sistema</b> muestra el listado de Tareas sin planificar ordenadas por prioridad (con fecha límite opcional)
+    <b>Sistema</b> presenta los avisos de Tareas activas que superan el umbral de antigüedad sin completarse
+    end note
+}
+
+abrirInicio -[#green]-> SESION_INICIADA_SALIDA
+note on link
+Se muestra el panel de inicio del Docente (o Admin) en SESION_INICIADA
+end note
+
+@enduml
