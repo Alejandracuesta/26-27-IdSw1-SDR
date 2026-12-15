@@ -1,0 +1,39 @@
+@startsalt actualizarPerfil-wireframe
+{
+    {+ Vista de Docente con perfil investigador }
+    ====
+    <b>Planificador docente · Actualizar perfil</b> · Jose Manuel Breñosa
+    ====
+    {
+        <b>Nombre (*):</b>                   | "Jose Manuel Breñosa                    "
+        <b>Edad:</b>                         | "45  "
+        <b>Correo (*):</b>                   | "josemanuel.brenosa@uneatlantico.es     "
+        <b>Perfil investigador:</b>          | ^Sí^
+        <b>Sexenio:</b>                      | "2   "
+        <b>Investigaciones en curso:</b>     | "3   "
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt actualizarPerfil-wireframe-error
+{
+    {+ Vista de Docente · dato no válido }
+    ====
+    <b>Planificador docente · Actualizar perfil</b> · Jose Manuel Breñosa
+    ====
+    <color:red><b>Error: el correo no tiene un formato válido.</b></color>
+    ====
+    {
+        <b>Nombre (*):</b>                   | "Jose Manuel Breñosa                    "
+        <b>Edad:</b>                         | "45  "
+        <b>Correo (*):</b>                   | "josemanuel.brenosa@                    "
+        <b>Perfil investigador:</b>          | ^No^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt

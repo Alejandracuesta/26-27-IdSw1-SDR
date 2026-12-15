@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `consultarCalendarioAcademico()` (lote `L1`, estado: 🟡 en curso).
+Especificación y prototipado del caso de uso `consultarCalendarioAcademico()` (lote `L1`, estado: `✅ completado`).
 
 > [!NOTE]
 > Fuentes preparados para revisión. Exportación a SVG y comprobación visual pendientes de ejecutar con PlantUML.

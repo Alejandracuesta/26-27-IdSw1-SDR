@@ -21,12 +21,58 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 
 | Lote | Caso de uso | Actor | Estado | Ficha |
 |:-:|-|-|:-:|-|
+| `L0` | `borrarAsignatura()` | `Docente`, `Admin` | ✅ | [Ver detalle](borrarAsignatura/README.md) |
 | `L0` | `abrirInicio()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirInicio/README.md) |
-| `L0` | `borrarAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](borrarAsignatura/README.md) |
 | `L0` | `planificarTarea()` | `Docente`, `Admin` | 🟡 | [Ver detalle](planificarTarea/README.md) |
-| `L2` | `definirDia()` | `Docente` | 🟡 | [Ver detalle](definirDia/README.md) |
-| `L2` | `consultarDia()` | `Docente` | 🟡 | [Ver detalle](consultarDia/README.md) |
-| `L2` | `actualizarDia()` | `Docente` | 🟡 | [Ver detalle](actualizarDia/README.md) |
+| `L0` | `crearTarea()` | `Docente`, `Admin` | ✅ | [Ver detalle](crearTarea/README.md) |
+| `L1` | `accederAsignaturas()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignaturas/README.md) |
+| `L1` | `consultarAgendas()` | `Docente`, `Admin` | ⏳ | — |
+| `L1` | `consultarCalendarioAcademico()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarCalendarioAcademico/README.md) |
+| `L1` | `consultarJornada()` | `Docente`, `Admin` | 🟡 | — |
+| `L1` | `abrirPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirPerfil/README.md) |
+| `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ | — |
+| `L1` | `iniciarSesion()` | `No Registrado`, `Docente`, `Admin` | ⏳ | — |
+| `L1` | `definirCalendarioAcademico()` | `Admin` | ⏳ | — |
+| `L1` | `actualizarCalendarioAcademico()` | `Admin` | ⏳ | — |
+| `L1` | `consultarDocentes()` | `Admin` | ✅ | [Ver detalle](consultarDocentes/README.md) |
+| `L1` | `eliminarDocente()` | `Admin` | ✅ | [Ver detalle](eliminarDocente/README.md) |
+| `L1` | `registrarDocente()` | `No Registrado` | ⏳ | — |
+| `L2` | `crearAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](crearAsignatura/README.md) |
+| `L2` | `accederAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignatura/README.md) |
+| `L2` | `crearAgenda()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `consultarAgenda()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `eliminarAgenda()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `abrirTarea()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `actualizarJornada()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `terminarJornada()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
+| `L2` | `actualizarPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](actualizarPerfil/README.md) |
+| `L2` | `eliminarPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](eliminarPerfil/README.md) |
+| `L2` | `editarAsignatura()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `consultarSesiones()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `editarTarea()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `consultarDia()` | `Docente`, `Admin` | 🟡 | [Ver detalle](consultarDia/README.md) |
+| `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `finalizarSesion()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
+| `L2` | `cancelarSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `consultarSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `crearSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `actualizarDia()` | `Admin` | 🟡 | [Ver detalle](actualizarDia/README.md) |
+| `L2` | `alertarTarea()` | `Tiempo` | ⏳ | — |
+| `L2` | `iniciarJornada()` | `Tiempo` | ⏳ | — |
+| `L2` | `comenzarSesion()` | `Tiempo` | ⏳ | — |
+| `L2` | `modificarSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `cerrarSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `definirDia()` | `Tiempo` | 🟡 | [Ver detalle](definirDia/README.md) |
+| `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+| `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+| `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+| `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **9 completados**, **8 en curso** y **33 pendientes** de 50.
 
 ## Estructura por caso de uso
 

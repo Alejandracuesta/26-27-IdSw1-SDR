@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `abrirInicio()` (lote `L0`, estado: ✅ completado).
+Especificación y prototipado del caso de uso `abrirInicio()` (lote `L0`, estado: `✅ completado`).
 
 <div align="center">
 

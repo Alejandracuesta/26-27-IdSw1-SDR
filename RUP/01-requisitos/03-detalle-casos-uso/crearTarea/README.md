@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado: `✅ completado`).
 
 <div align="center">
 

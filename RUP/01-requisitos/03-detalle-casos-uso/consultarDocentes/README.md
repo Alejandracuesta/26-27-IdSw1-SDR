@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `consultarDocentes()` (lote `L1`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `consultarDocentes()` (lote `L1`, estado: `✅ completado`).
 
 <div align="center">
 
@@ -80,4 +80,4 @@ Especificación y prototipado del caso de uso `consultarDocentes()` (lote `L1`, 
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>
