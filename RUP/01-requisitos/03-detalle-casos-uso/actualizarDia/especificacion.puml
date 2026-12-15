@@ -1,0 +1,67 @@
+@startuml actualizarDia
+
+skinparam linetype polyline
+
+state DIA_ABIERTO
+state DIA_ABIERTO_SALIDA as "DIA_ABIERTO"
+
+DIA_ABIERTO --> actualizarDia
+note on link
+<b>Docente</b> solicita actualizar el día
+end note
+
+state actualizarDia as "actualizarDia()" {
+
+    state "Actualizando día" as Edicion
+    state ComprobarDia <<choice>>
+
+    [*] --> ComprobarDia
+
+    ComprobarDia -[#green]-> Edicion
+    note on link
+    [Día definido y no archivado]
+    <b>Sistema</b> presenta la información del día
+    y permite modificarla
+    end note
+
+    ComprobarDia -[#red]-> [*]
+    note on link
+    [Día no definido o archivado]
+    <b>Sistema</b> informa de que no se puede actualizar el día
+    resultado = noDisponible
+    end note
+
+    Edicion -[#green]-> [*]
+    note on link
+    <b>Docente</b> confirma la actualización
+    <b>Sistema</b> aplica los cambios
+    resultado = confirmado
+    end note
+
+    Edicion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> cancela la actualización
+    <b>Sistema</b> descarta los cambios
+    resultado = cancelado
+    end note
+}
+
+actualizarDia -[#green]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = confirmado]
+Día actualizado
+end note
+
+actualizarDia -[#red]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = noDisponible]
+Sin cambios
+end note
+
+actualizarDia -[#blue]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = cancelado]
+Sin cambios
+end note
+
+@enduml
