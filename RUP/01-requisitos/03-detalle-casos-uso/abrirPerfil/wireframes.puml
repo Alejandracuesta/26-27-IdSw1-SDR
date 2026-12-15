@@ -1,0 +1,37 @@
+@startsalt abrirPerfil-wireframe
+{
+    {+ Vista de Docente con perfil investigador }
+    ====
+    { <b>Planificador docente · Perfil</b> · Jose Manuel Breñosa | [Inicio] }
+    ====
+    <b>Nombre:</b> Jose Manuel Breñosa
+    <b>Edad:</b> 45
+    <b>Correo:</b> josemanuel.brenosa@uneatlantico.es
+    ====
+    <b>Perfil investigador:</b> Sí
+    <b>Sexenio:</b> 2
+    <b>Investigaciones en curso:</b> 3
+    ====
+    <b>Administrador:</b> No
+    --
+    {[Actualizar perfil] | [Eliminar perfil]}
+}
+@endsalt
+
+@startsalt abrirPerfil-wireframe-admin
+{
+    {+ Vista de Admin sin perfil investigador }
+    ====
+    { <b>Planificador docente · Perfil</b> · Alejandra Cuesta | [Inicio] }
+    ====
+    <b>Nombre:</b> Alejandra Cuesta
+    <b>Edad:</b> 38
+    <b>Correo:</b> alejandra.cuesta@uneatlantico.es
+    ====
+    <b>Perfil investigador:</b> No
+    ====
+    <b>Administrador:</b> Sí
+    --
+    {[Actualizar perfil] | [Eliminar perfil]}
+}
+@endsalt

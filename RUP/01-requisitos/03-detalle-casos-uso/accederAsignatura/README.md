@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `accederAsignatura()` (lote `2`, estado: `🟡 En curso`).
+Especificación y prototipado del caso de uso `accederAsignatura()` (lote `2`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -76,4 +76,4 @@ No se contemplan flujos alternativos ni excepciones para este caso de uso.
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>

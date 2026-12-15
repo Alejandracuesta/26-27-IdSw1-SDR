@@ -1,0 +1,67 @@
+@startuml actualizarPerfil
+
+skinparam linetype polyline
+
+state PERFIL_ABIERTO
+state PERFIL_ABIERTO_SALIDA as "PERFIL_ABIERTO"
+
+PERFIL_ABIERTO -[#green]-> actualizarPerfil
+note on link
+<b>Docente</b> solicita actualizar Perfil
+end note
+
+state actualizarPerfil as "actualizarPerfil()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta los datos actuales del Docente
+    <b>Sistema</b> permite introducir nombre, edad y correo
+    <b>Sistema</b> presenta selección de perfil investigador (sí, no)
+    <b>Sistema</b> permite introducir sexenio e investigaciones en curso [con perfil investigador]
+    <b>Sistema</b> permite solicitar guardar
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce nombre
+    <b>Docente</b> introduce edad
+    <b>Docente</b> introduce correo
+    <b>Docente</b> selecciona perfil investigador
+    <b>Docente</b> introduce sexenio e investigaciones en curso [con perfil investigador]
+    <b>Docente</b> solicita guardar
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [nombre y correo introducidos, correo con formato válido
+    y no usado por otro Docente, edad y sexenio válidos]
+    <b>Sistema</b> presenta los datos actualizados
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [falta el nombre o el correo, correo no válido o ya usado
+    por otro Docente, o edad o sexenio no válidos]
+    <b>Sistema</b> presenta mensaje del dato que falta o no es válido
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+actualizarPerfil -[#green]-> PERFIL_ABIERTO_SALIDA
+note on link
+Perfil actualizado
+end note
+
+actualizarPerfil -[#blue]-> PERFIL_ABIERTO_SALIDA
+note on link
+Actualización cancelada, sin cambios
+end note
+
+@enduml
