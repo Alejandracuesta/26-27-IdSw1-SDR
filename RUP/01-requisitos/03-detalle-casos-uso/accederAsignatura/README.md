@@ -41,21 +41,18 @@ Especificación y prototipado del caso de uso `accederAsignatura()` (lote `2`, e
 
 | Paso | Interacción Actor — Sistema |
 |:-:|:-|
-| 1 | El `Docente` selecciona una asignatura desde el estado `ASIGNATURAS_ABIERTA` o `SESIONES_ABIERTA`. |
-| 2 | Si el acceso se realiza desde `SESIONES_ABIERTA`, el sistema comprueba que la sesión asociada a la asignatura no está cancelada. |
-| 3 | El sistema obtiene la información de la asignatura seleccionada. |
-| 4 | El sistema presenta la información de la asignatura al `Docente`. |
-| 5 | El sistema transiciona al estado `ASIGNATURA_ABIERTA`. |
+| 1 | El `Docente` selecciona la asignatura desde el estado `ASIGNATURAS_ABIERTA` o `SESIONES_ABIERTA`. |
+| 2 | El sistema obtiene la información de la asignatura seleccionada. |
+| 3 | El sistema presenta la información de la asignatura al `Docente`. |
+| 4 | El sistema transiciona al estado `ASIGNATURA_ABIERTA`. |
 
 ### Flujos alternativos y excepciones
 
-| Punto de desviación | Descripción y resolución del sistema |
-|:-|:-|
-| A1 (`Sesión asociada cancelada`) | 1. El `Docente` selecciona una asignatura desde `SESIONES_ABIERTA`.<br>2. El sistema comprueba que la sesión asociada está cancelada.<br>3. El sistema no permite acceder a la asignatura.<br>4. El sistema permanece en `SESIONES_ABIERTA`, sin realizar cambios. |
+No se contemplan flujos alternativos ni excepciones para este caso de uso.
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**: No se permite acceder a una asignatura cuya sesión asociada esté cancelada cuando se intenta acceder desde `SESIONES_ABIERTA`.
+- **Reglas aplicadas**: El acceso a una asignatura puede realizarse tanto desde `ASIGNATURAS_ABIERTA` como desde `SESIONES_ABIERTA`.
 - **Correspondencia con el wireframe**: La interfaz debe mostrar la información correspondiente a la asignatura seleccionada.
 - **Estados implicados**:
   - `ASIGNATURAS_ABIERTA`: primer estado de origen.
@@ -63,7 +60,7 @@ Especificación y prototipado del caso de uso `accederAsignatura()` (lote `2`, e
   - `ASIGNATURA_ABIERTA`: estado de destino cuando el acceso se realiza correctamente.
 - **Resultados posibles**:
   - Información de la asignatura presentada correctamente.
-  - Acceso bloqueado si la sesión asociada está cancelada; se permanece en `SESIONES_ABIERTA`.
+  - Transición al estado `ASIGNATURA_ABIERTA`.
 
 ## Referencias
 
