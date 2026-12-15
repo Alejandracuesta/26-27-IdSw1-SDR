@@ -4,7 +4,6 @@ skinparam linetype polyline
 
 state SESION_INICIADA
 state DOCENTES_ABIERTO_SALIDA as "DOCENTES_ABIERTO"
-state SESION_INICIADA_SALIDA as "SESION_INICIADA"
 
 SESION_INICIADA -[#green]-> consultarDocentes
 note on link
@@ -13,31 +12,12 @@ end note
 
 state consultarDocentes as "consultarDocentes()" {
 
-    state c <<choice>>
-
-    [*] -[#green]-> c
-
-    c -[#green]-> [*]
+    [*] -[#green]-> [*]
     note on link
-    [Consulta correcta]
     <b>Sistema</b> presenta listado de Docentes
-    end note
-
-    c -[#red]-> [*]
-    note on link
-    [Error durante la consulta]
-    <b>Sistema</b> presenta mensaje de error
     end note
 }
 
 consultarDocentes -[#green]-> DOCENTES_ABIERTO_SALIDA
-note on link
-Listado de Docentes disponible
-end note
-
-consultarDocentes -[#red]-> SESION_INICIADA_SALIDA
-note on link
-Error durante la consulta, sin cambios
-end note
 
 @enduml
