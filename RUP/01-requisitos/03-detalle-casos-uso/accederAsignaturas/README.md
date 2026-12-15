@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `1`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `L1`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -66,6 +66,7 @@ No se contemplan flujos alternativos ni excepciones específicas para este caso 
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidades y relaciones implicadas.
 - [Diagrama de especificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/accederAsignaturas/especificacion.svg) — interacción entre el docente y el sistema.
 - [Diagrama de contexto](../../01-actores-casos-uso/diagramaContextoDocente.puml) — estados y transiciones asociados al acceso a una asignatura.
+
 ---
 
 <div align="center">
