@@ -1,0 +1,62 @@
+@startuml actualizarJornada
+
+skinparam linetype polyline
+
+state JORNADA_ABIERTA
+state JORNADA_ABIERTA_SALIDA as "JORNADA_ABIERTA"
+
+JORNADA_ABIERTA -[#green]-> actualizarJornada
+note on link
+<b>Docente</b> solicita actualizar jornada
+end note
+
+state actualizarJornada as "actualizarJornada()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta la Jornada del Día actual
+    <b>Sistema</b> permite introducir hora de inicio y hora de fin
+    <b>Sistema</b> permite solicitar actualizar
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce hora de inicio
+    <b>Docente</b> introduce hora de fin
+    <b>Docente</b> solicita actualizar
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [hora de inicio y hora de fin introducidas
+    y hora de fin posterior a la hora de inicio]
+    <b>Sistema</b> presenta la Jornada actualizada
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [falta una hora o la hora de fin
+    no es posterior a la hora de inicio]
+    <b>Sistema</b> presenta mensaje de la hora que falta o no es válida
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+actualizarJornada -[#green]-> JORNADA_ABIERTA_SALIDA
+note on link
+Jornada actualizada
+end note
+
+actualizarJornada -[#blue]-> JORNADA_ABIERTA_SALIDA
+note on link
+Actualización cancelada, sin cambios
+end note
+
+@enduml
