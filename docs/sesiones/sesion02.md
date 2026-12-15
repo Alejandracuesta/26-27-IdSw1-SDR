@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](transcripts/sesion02.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](transcripts/sesion02.md) ] · [Sesion 03](sesion03.md) · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -306,4 +306,4 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 
 <div align="center">
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
-</div>
+</div>

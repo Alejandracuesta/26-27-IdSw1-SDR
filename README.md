@@ -68,6 +68,7 @@ El cliente quiere una herramienta para **organizar su propio trabajo diario**, n
 |:-:|-|:-:|-|:-:|:-:|
 | **01** | 27/10/2026 | 25:40 | Problema y necesidades: calendario, jornada, clases, tareas, subtareas, prioridades e imprevistos | [📄 Leer](docs/sesiones/sesion01.md) | [🎙️ Leer](docs/sesiones/transcripts/sesion01.md) |
 | **02** | 12/11/2026 | 18:59 | Validación del primer modelo: perfil de investigador, tareas en orden o en paralelo, tareas cortadas, exámenes y tutorías | [📄 Leer](docs/sesiones/sesion02.md) | [🎙️ Leer](docs/sesiones/transcripts/sesion02.md) |
+| **03** | 15/12/2026 | 08:00 | Revisión del estado del proyecto: modelo del dominio v6, casos de uso, diagramas de contexto y priorización. El cliente no pide cambios | [📄 Leer](docs/sesiones/sesion03.md) | [🎙️ Leer](docs/sesiones/transcripts/sesion03.md) |
 
 Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la asistencia, las citas literales con minuto de grabación, los requisitos incrementales (`RF-xx`, `RNF-xx`, `RN-xx`), el glosario y las preguntas para la siguiente reunión. Ver índice en [`docs/`](docs/README.md).
 
@@ -75,7 +76,7 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/portada/estado-oscuro.svg">
-  <img src="images/portada/estado-claro.svg" alt="Estado del trabajo: modelo del dominio, estados de entidades y actores y casos de uso hechos; glosario y priorización en curso; detallar, prototipar y estructurar pendientes">
+  <img src="images/portada/estado-claro.svg" alt="Estado del trabajo: modelo del dominio, estados de entidades, actores y casos de uso y priorización hechos; glosario y detalle de casos de uso en curso; prototipar y estructurar pendientes">
 </picture>
 
 <details>
@@ -86,10 +87,10 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 |-|-|-|
 | Modelo del dominio | ✅ v6 consolidado en PlantUML, pendiente de validar con el cliente | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) |
 | Diagramas de estados del dominio | ✅ `Sesión` y `Tarea` | [`estados-entidades/`](RUP/00-modelo-del-dominio/README.md#diagramas-de-estados-de-entidades) |
-| Glosario | 🟡 Incluido en las actas de cada sesión | [`docs/sesiones/`](docs/README.md) |
+| Glosario | 🟡 Incluido en las actas de cada sesión (01–03) | [`docs/sesiones/`](docs/README.md) |
 | Encontrar actores y casos de uso | ✅ 4 diagramas por bloque (50 CdU) y diagramas de contexto de `Docente` y `Admin`, coherentes entre sí | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) |
-| Priorizar casos de uso | 🟡 En curso (propuesta inicial `L0`–`L3`, pendiente de cierre) | [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) |
-| Detallar casos de uso | ⏳ Pendiente (estructura y convenciones preparadas) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
+| Priorizar casos de uso | ✅ Lotes `L0`–`L3`, validados por el cliente en la sesión 3 | [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) |
+| Detallar casos de uso | 🟡 En curso, empezando por el lote `L0` (`abrirInicio()` hecho) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Prototipar casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Estructurar el modelo de casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 

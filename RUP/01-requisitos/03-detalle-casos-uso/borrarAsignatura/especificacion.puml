@@ -1,0 +1,69 @@
+@startuml borrarAsignatura
+
+skinparam linetype polyline
+
+state ASIGNATURAS_ABIERTA
+state ASIGNATURA_ABIERTA
+state ASIGNATURAS_ABIERTA_SALIDA as "ASIGNATURAS_ABIERTA"
+
+ASIGNATURAS_ABIERTA -[#green]-> borrarAsignatura
+note on link
+<b>Docente</b> selecciona Asignatura
+<b>Docente</b> solicita borrar Asignatura
+end note
+
+ASIGNATURA_ABIERTA -[#green]-> borrarAsignatura
+note on link
+<b>Docente</b> solicita borrar Asignatura
+end note
+
+state borrarAsignatura as "borrarAsignatura()" {
+
+    state " " as SolicitandoConfirmacion
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoConfirmacion
+    note on link
+    <b>Sistema</b> presenta información de la Asignatura
+    <b>Sistema</b> permite solicitar confirmar/cancelar borrado
+    end note
+
+    SolicitandoConfirmacion -[#green]-> c
+    note on link
+    <b>Docente</b> solicita confirmar borrado
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [Borrado correcto]
+    <b>Sistema</b> presenta confirmación de borrado
+    end note
+
+    c -[#red]-> [*]
+    note on link
+    [Error durante el borrado]
+    <b>Sistema</b> presenta mensaje de error
+    end note
+
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar borrado
+    end note
+}
+
+borrarAsignatura -[#green]-> ASIGNATURAS_ABIERTA_SALIDA
+note on link
+Asignatura borrada, listado actualizado
+end note
+
+borrarAsignatura -[#red]-> ASIGNATURAS_ABIERTA_SALIDA
+note on link
+Error durante el borrado, sin cambios
+end note
+
+borrarAsignatura -[#blue]-> ASIGNATURAS_ABIERTA_SALIDA
+note on link
+Borrado cancelado, sin cambios
+end note
+
+@enduml
