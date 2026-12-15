@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estado: 🟡 en curso).
+Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -24,12 +24,16 @@ Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estad
 
 ## Información del caso de uso
 
+<div align="center">
+
 | Atributo | Valor |
 |-|-|
 | **Actor** | `Admin` |
 | **Objetivo** | Definir el calendario académico de un curso con las fechas y tipos de sus días. |
 | **Tipo** | Primario, esencial |
 | **Nivel** | Objetivo de usuario |
+
+</div>
 
 ## Flujo de eventos
 
@@ -57,7 +61,6 @@ Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estad
 - Validaciones, revisión previa, unicidad por curso y retorno por cancelación son propuestas de diseño. El retorno no está explicitado en el diagrama de contexto y requiere validación del equipo.
 - Los tipos de día respetan `RF-01`, `RF-05`, `RN-01C` y `RN-02C`. No se especifica aquí la resolución de conflictos con planificación preexistente; debe acordarse antes de implementar.
 - El prototipado de interfaz queda fuera del alcance de este detallado por decisión del equipo; no se incluyen wireframes.
-- Exportación de `especificacion.svg` pendiente de comprobación.
 
 ## Referencias
 
