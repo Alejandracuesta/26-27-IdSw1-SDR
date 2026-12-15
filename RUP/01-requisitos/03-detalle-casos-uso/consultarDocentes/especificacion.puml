@@ -1,63 +1,43 @@
-@startuml eliminarDocente
+@startuml consultarDocentes
 
 skinparam linetype polyline
 
-state DOCENTES_ABIERTO
+state SESION_INICIADA
 state DOCENTES_ABIERTO_SALIDA as "DOCENTES_ABIERTO"
+state SESION_INICIADA_SALIDA as "SESION_INICIADA"
 
-DOCENTES_ABIERTO -[#green]-> eliminarDocente
+SESION_INICIADA -[#green]-> consultarDocentes
 note on link
-<b>Admin</b> selecciona Docente
-<b>Admin</b> solicita eliminar Docente
+<b>Admin</b> solicita consultar Docentes
 end note
 
-state eliminarDocente as "eliminarDocente()" {
+state consultarDocentes as "consultarDocentes()" {
 
-    state " " as SolicitandoConfirmacion
     state c <<choice>>
 
-    [*] -[#green]-> SolicitandoConfirmacion
-    note on link
-    <b>Sistema</b> presenta información del Docente
-    <b>Sistema</b> permite solicitar confirmar/cancelar eliminación
-    end note
-
-    SolicitandoConfirmacion -[#green]-> c
-    note on link
-    <b>Admin</b> solicita confirmar eliminación
-    end note
+    [*] -[#green]-> c
 
     c -[#green]-> [*]
     note on link
-    [Eliminación correcta]
-    <b>Sistema</b> presenta confirmación de eliminación
+    [Consulta correcta]
+    <b>Sistema</b> presenta listado de Docentes
     end note
 
     c -[#red]-> [*]
     note on link
-    [Error durante la eliminación]
+    [Error durante la consulta]
     <b>Sistema</b> presenta mensaje de error
-    end note
-
-    SolicitandoConfirmacion -[#blue]-> [*]
-    note on link
-    <b>Admin</b> solicita cancelar eliminación
     end note
 }
 
-eliminarDocente -[#green]-> DOCENTES_ABIERTO_SALIDA
+consultarDocentes -[#green]-> DOCENTES_ABIERTO_SALIDA
 note on link
-Docente eliminado, listado actualizado
+Listado de Docentes disponible
 end note
 
-eliminarDocente -[#red]-> DOCENTES_ABIERTO_SALIDA
+consultarDocentes -[#red]-> SESION_INICIADA_SALIDA
 note on link
-Error durante la eliminación, sin cambios
-end note
-
-eliminarDocente -[#blue]-> DOCENTES_ABIERTO_SALIDA
-note on link
-Eliminación cancelada, sin cambios
+Error durante la consulta, sin cambios
 end note
 
 @enduml
