@@ -1,0 +1,65 @@
+@startuml definirDia
+
+skinparam linetype polyline
+
+state DIA_ABIERTO
+state DIA_ABIERTO_SALIDA as "DIA_ABIERTO"
+
+DIA_ABIERTO --> definirDia
+note on link
+<b>Docente</b> solicita definir el día
+end note
+
+state definirDia as "definirDia()" {
+
+    state "Definiendo día" as Edicion
+    state ComprobarDia <<choice>>
+
+    [*] --> ComprobarDia
+
+    ComprobarDia -[#green]-> Edicion
+    note on link
+    [Día disponible para definir]
+    <b>Sistema</b> presenta la información del día
+    y permite definirlo
+    end note
+
+    ComprobarDia -[#red]-> [*]
+    note on link
+    [Día archivado]
+    <b>Sistema</b> informa de que no se puede definir el día
+    resultado = archivado
+    end note
+
+    Edicion -[#green]-> [*]
+    note on link
+    <b>Docente</b> confirma la definición del día
+    resultado = confirmado
+    end note
+
+    Edicion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> cancela la definición del día
+    resultado = cancelado
+    end note
+}
+
+definirDia -[#green]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = confirmado]
+Día definido
+end note
+
+definirDia -[#red]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = archivado]
+Sin cambios
+end note
+
+definirDia -[#blue]-> DIA_ABIERTO_SALIDA
+note on link
+[resultado = cancelado]
+Sin cambios
+end note
+
+@enduml
