@@ -90,8 +90,8 @@ Cada acta sigue la [plantilla de sesión](docs/sesiones/README.md) y recoge la a
 | Glosario | 🟡 Incluido en las actas de cada sesión (01–03) | [`docs/sesiones/`](docs/README.md) |
 | Encontrar actores y casos de uso | ✅ 4 diagramas por bloque (50 CdU) y diagramas de contexto de `Docente` y `Admin`, coherentes entre sí | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) |
 | Priorizar casos de uso | ✅ Lotes `L0`–`L3`, validados por el cliente en la sesión 3 | [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) |
-| Detallar casos de uso | 🟡 En curso, empezando por el lote `L0` (`abrirInicio()` hecho) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
-| Prototipar casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
+| Detallar casos de uso | 🟡 En curso (8 completados, 11 en curso, 31 pendientes de 50) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
+| Prototipar casos de uso | 🟡 En curso (wireframes completados en 8 casos de uso) | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 | Estructurar el modelo de casos de uso | ⏳ Pendiente | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 
 </details>
