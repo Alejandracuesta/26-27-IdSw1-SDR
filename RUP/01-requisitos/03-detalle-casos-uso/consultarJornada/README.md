@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, estado: `✅ completado`).
+Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -24,9 +24,8 @@ Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, e
 
 <div align="center">
 
-| Jornada del día |
-|:-:|
-| ![Jornada del día con su planificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarJornada/wireframe.svg) |
+| ![Wireframe de `consultarJornada()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarJornada/wireframe.svg) |
+|-|
 | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
