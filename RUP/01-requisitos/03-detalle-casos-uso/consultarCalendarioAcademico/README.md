@@ -14,9 +14,6 @@
 
 Especificación y prototipado del caso de uso `consultarCalendarioAcademico()` (lote `L1`, estado: `✅ completado`).
 
-> [!NOTE]
-> Fuentes preparados para revisión. Exportación a SVG y comprobación visual pendientes de ejecutar con PlantUML.
-
 <div align="center">
 
 | ![Especificación de `consultarCalendarioAcademico()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarCalendarioAcademico/especificacion.svg) |
@@ -92,7 +89,7 @@ Especificación y prototipado del caso de uso `consultarCalendarioAcademico()` (
 
 ## Referencias
 
-- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA` / `DIA_ABIERTO` --> `CALENDARIO_ACADEMICO_ABIERTO` : `consultarCalendarioAcademico()`.
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA` / `DIA_ABIERTO --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendarioAcademico()`.
 - [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — mismas transiciones y salida adicional `actualizarCalendarioAcademico()`.
 - [`actoresCasosUsoTiempo.puml`](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml) — bloque `Tiempo`, generalización `Admin` → `Docente`.
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — lote `L1`.
