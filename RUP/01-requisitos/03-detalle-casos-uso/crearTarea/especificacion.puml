@@ -1,0 +1,93 @@
+@startuml crearTarea
+
+skinparam linetype polyline
+
+state TAREAS_ABIERTA
+state ASIGNATURA_ABIERTA
+state TAREA_ABIERTA_SALIDA as "TAREA_ABIERTA"
+state TAREAS_ABIERTA_SALIDA as "TAREAS_ABIERTA"
+state ASIGNATURA_ABIERTA_SALIDA as "ASIGNATURA_ABIERTA"
+
+TAREAS_ABIERTA -[#green]-> crearTarea
+note on link
+<b>Docente</b> solicita crear Tarea
+end note
+
+ASIGNATURA_ABIERTA -[#green]-> crearTarea
+note on link
+<b>Docente</b> solicita crear Tarea de la Asignatura
+end note
+
+state crearTarea as "crearTarea()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta solicitud de datos de la Tarea
+    <b>Sistema</b> permite introducir título, descriptor corto,
+    tiempo de ejecución, importancia y fecha límite (opcional)
+    <b>Sistema</b> presenta selección de modalidad:
+    docencia, o investigación si el Docente tiene perfil investigador
+    <b>Sistema</b> presenta selección de tipo según la modalidad:
+    docencia: general, tutoría
+    investigación: general, investigación, proyecto, publicación
+    [desde ASIGNATURA_ABIERTA]
+    <b>Sistema</b> presenta la Asignatura y la modalidad docencia
+    <b>Sistema</b> presenta selección de momento
+    <b>Sistema</b> permite solicitar crear
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce título
+    <b>Docente</b> introduce descriptor corto
+    <b>Docente</b> introduce tiempo de ejecución
+    <b>Docente</b> selecciona importancia
+    <b>Docente</b> selecciona modalidad
+    <b>Docente</b> selecciona tipo
+    <b>Docente</b> introduce fecha límite (opcional)
+    <b>Docente</b> selecciona momento [desde ASIGNATURA_ABIERTA]
+    <b>Docente</b> solicita crear
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [título, tiempo de ejecución, importancia y modalidad introducidos,
+    tiempo de ejecución mayor que 0 y fecha límite, si la hay, no anterior a hoy]
+    <b>Sistema</b> presenta la Tarea creada como no planificada,
+    con su fecha de creación
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [falta un dato obligatorio, tiempo de ejecución no válido
+    o fecha límite anterior a hoy]
+    <b>Sistema</b> presenta mensaje del dato que falta o no es válido
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+crearTarea -[#green]-> TAREA_ABIERTA_SALIDA
+note on link
+editarTarea()
+end note
+
+crearTarea -[#blue]-> TAREAS_ABIERTA_SALIDA
+note on link
+[desde TAREAS_ABIERTA]
+Creación cancelada, sin cambios
+end note
+
+crearTarea -[#blue]-> ASIGNATURA_ABIERTA_SALIDA
+note on link
+[desde ASIGNATURA_ABIERTA]
+Creación cancelada, sin cambios
+end note
+
+@enduml

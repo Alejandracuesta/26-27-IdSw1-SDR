@@ -1,0 +1,91 @@
+@startsalt crearTarea-wireframe
+{
+    {+ Vista de Docente · desde Tareas }
+    ====
+    <b>Planificador docente · Crear tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {
+        <b>Título (*):</b>               | "Redactar enunciado examen parcial      "
+        <b>Tiempo de ejecución, min (*):</b> | "90      "
+        <b>Importancia (*):</b>          | ^Alta^
+        <b>Modalidad (*):</b>            | ^Docencia^
+        <b>Tipo:</b>                     | ^General^
+        <b>Fecha límite (opcional):</b>  | "21/12/2026"
+    }
+    <b>Descriptor corto:</b>
+    "Preguntas de los temas 1 a 4, con solución                    "
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Crear] | [Cancelar]}
+}
+@endsalt
+
+@startsalt crearTarea-wireframe-investigacion
+{
+    {+ Vista de Docente con perfil investigador · desde Tareas }
+    ====
+    <b>Planificador docente · Crear tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {
+        <b>Título (*):</b>               | "Revisar artículo del proyecto          "
+        <b>Tiempo de ejecución, min (*):</b> | "120     "
+        <b>Importancia (*):</b>          | ^Media^
+        <b>Modalidad (*):</b>            | ^Investigación^
+        <b>Tipo:</b>                     | ^Proyecto^
+        <b>Fecha límite (opcional):</b>  | "15/01/2027"
+    }
+    <b>Descriptor corto:</b>
+    "Actualizar la sección experimental con los nuevos resultados   "
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Crear] | [Cancelar]}
+}
+@endsalt
+
+@startsalt crearTarea-wireframe-asignatura
+{
+    {+ Vista de Docente · desde una Asignatura }
+    ====
+    <b>Planificador docente · Crear tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {
+        <b>Asignatura:</b>               | Ingeniería del Software I
+        <b>Modalidad:</b>                | Docencia
+        <b>Título (*):</b>               | "Preparar clase de casos de uso         "
+        <b>Tiempo de ejecución, min (*):</b> | "60      "
+        <b>Importancia (*):</b>          | ^Media^
+        <b>Tipo:</b>                     | ^General^
+        <b>Momento:</b>                  | ^Antes^
+        <b>Fecha límite (opcional):</b>  | "dd/mm/aaaa"
+    }
+    <b>Descriptor corto:</b>
+    "Ejemplos y ejercicios para la sesión del jueves               "
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Crear] | [Cancelar]}
+}
+@endsalt
+
+@startsalt crearTarea-wireframe-error
+{
+    {+ Vista de Docente · dato no válido }
+    ====
+    <b>Planificador docente · Crear tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    <color:red><b>Error: falta el tiempo de ejecución.</b></color>
+    ====
+    {
+        <b>Título (*):</b>               | "Revisar artículo del proyecto          "
+        <b>Tiempo de ejecución, min (*):</b> | "        "
+        <b>Importancia (*):</b>          | ^Media^
+        <b>Modalidad (*):</b>            | ^Investigación^
+        <b>Tipo:</b>                     | ^Proyecto^
+        <b>Fecha límite (opcional):</b>  | "dd/mm/aaaa"
+    }
+    <b>Descriptor corto:</b>
+    "Actualizar la sección experimental                            "
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Crear] | [Cancelar]}
+}
+@endsalt
