@@ -80,6 +80,8 @@ TAREAS_ABIERTA --> SESION_INICIADA : abrirInicio()
 TAREAS_ABIERTA --> TAREA_ABIERTA : abrirTarea()\ncrearTarea()
 TAREA_ABIERTA --> TAREAS_ABIERTA : abrirTareas()
 
+SESION_INICIADA --> TAREA_ABIERTA : abrirTarea()
+
 
 
 ASIGNATURA_ABIERTA --> TAREA_ABIERTA : crearTarea()
@@ -113,4 +115,4 @@ SESION_INICIADA --> DOCENTES_ABIERTO : consultarDocentes()
 DOCENTES_ABIERTO --> SESION_INICIADA : abrirInicio()
 DOCENTES_ABIERTO --> DOCENTES_ABIERTO : eliminarDocente()
 
-@enduml
+@enduml
