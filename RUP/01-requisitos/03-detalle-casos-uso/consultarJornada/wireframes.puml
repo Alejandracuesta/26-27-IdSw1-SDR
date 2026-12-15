@@ -1,25 +1,25 @@
 @startsalt consultarJornada-wireframe
 {
-    {<b>Planificador docente</b> | [Inicio] | [Agenda] | [Tareas] | [Perfil] | [Cerrar sesión]}
+    {<b>Planificador docente · Jornada</b> | [Inicio]}
+    { [Actualizar jornada] | [Terminar jornada] }
     ====
-    <b>Jornada</b>
-    ====
+    <b>Jornada de hoy</b>
     {
-        <b>Día:</b>      | Martes 15/12/2026 · Lectivo
-        <b>Jornada:</b>  | 08:30 - 16:30
-    }
-    ====
-    <b>Planificación del día dentro de la jornada</b>
-    {#
-        <b>Hora | <b>Elemento | <b>Título | <b>Asignatura | <b>Modalidad / Tipo | <b>Estado
-        08:30 - 09:00 | Tarea | Leer email del alumnado | — | Docencia · General | Planificada
-        09:00 - 11:00 | Sesión | Sesion 12 | Ingeniería del Software I | Docencia · Teórica | Programada
-        11:00 - 12:00 | Tarea | Preparar clase de tarde | Lógica | Docencia · Antes | Planificada
-        12:00 - 13:00 | Tarea | Revisar artículo del proyecto | — | Investigación · Proyecto | Planificada
-        13:00 - 14:30 | Sesión | Sesion 15 | Programación I | Docencia · Práctica | Programada
-        15:30 - 16:00 | Tarea | Tutoría individual | Lenguajes de Programación | Docencia · Tutoría | Planificada
+        Fecha: | 15/12/2026
+        Tipo de Día: | Lectivo
+        Hora de inicio: | 08:00
+        Hora de fin: | 16:00
     }
     --
-    {[Actualizar jornada] | [Terminar jornada]}
+    <b>Planificación del día</b>
+    <i>Datos de ejemplo</i>
+    {#
+        <b>Hora | <b>Tipo | <b>Elemento
+        08:00 - 10:00 | Sesión | Ingeniería del Software I (teoría)
+        10:00 - 11:00 | Tarea · docencia | Corregir prácticas
+        11:00 - 12:00 | Tarea · docencia | Tutoría
+        12:00 - 14:00 | Sesión | Programación (laboratorio)
+        14:30 - 16:00 | Tarea · investigación | Revisar artículo
+    }
 }
 @endsalt

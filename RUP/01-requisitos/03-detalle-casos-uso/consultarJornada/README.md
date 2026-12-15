@@ -37,9 +37,9 @@ Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, e
 | Atributo | Valor |
 |-|-|
 | **Actor** | `Docente` / `Admin` (hereda de `Docente`) |
-| **Objetivo** | Consultar la `Jornada` del `Día` actual (hora de inicio y de fin) junto con lo que hay planificado dentro de ella |
-| **Tipo** | `Primario`, `esencial` |
-| **Nivel** | `Objetivo de usuario` |
+| **Objetivo** | Consultar la `Jornada` del `Día` actual (horario de trabajo) y lo que hay planificado dentro de ella, sin modificar nada. |
+| **Tipo** | Primario, esencial |
+| **Nivel** | Objetivo de usuario |
 
 </div>
 
@@ -49,32 +49,32 @@ Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, e
 
 | Paso | Interacción Actor — Sistema |
 |:-:|-|
-| 1 | `Docente` solicita consultar jornada desde `SESION_INICIADA`. |
-| 2 | El sistema presenta la Jornada del Día actual (fecha, tipo de Día, hora de inicio y hora de fin) y la planificación del Día dentro de ella. |
-| 3 | El sistema permite solicitar `actualizarJornada()`, `terminarJornada()` o `abrirInicio()`, y permanece en `JORNADA_ABIERTA`. |
+| 1 | El `Docente` solicita consultar la jornada desde `SESION_INICIADA`. |
+| 2 | El sistema presenta la `Jornada` del `Día` actual: fecha, tipo de `Día` (lectivo, no lectivo o festivo), hora de inicio y hora de fin. |
+| 3 | El sistema presenta la planificación del `Día` actual dentro de la `Jornada`: las `Sesiones` y `Tareas` planificadas, en orden horario. |
+| 4 | El sistema permite solicitar `actualizarJornada()`, `terminarJornada()` y `abrirInicio()`. La consulta finaliza en `JORNADA_ABIERTA`, sin cambios. |
 
 ### Flujos alternativos y excepciones
 
-| Punto de desviación | Descripción y resolución del sistema |
-|-|-|
-| Paso 2 (consulta de solo lectura) | No hay flujo alternativo: el caso solo presenta información y no valida datos introducidos por el `Docente`. |
+La especificación no recoge flujos alternativos: es una consulta sin datos de entrada ni confirmaciones, por lo que no hay errores de validación ni cancelación.
 
 ## Notas de diseño y trazabilidad
 
-- **Solo lectura**: no hay camino `#red` ni cancelación, porque el `Docente` no introduce nada. Sigue el mismo patrón que `abrirInicio()` (`[*] --> [*]`).
-- **Botones restringidos a las transiciones de `JORNADA_ABIERTA`**: los botones propios de la pantalla son `Actualizar jornada` y `Terminar jornada`. `abrirInicio()` se solicita con el botón `Inicio` de la cabecera común de la plantilla.
-- **Alcance**: solo muestra el `Día` actual. Ver otros días es responsabilidad de `consultarDia()` y `consultarAgenda()`.
-- **Reglas aplicadas**: todo se planifica dentro del horario de trabajo del profesor (`RN-04`) y las clases son fijas (`RN-03`), por eso la planificación se presenta dentro de la jornada.
-- **Pendiente de confirmar con el grupo**: qué se muestra si el `Docente` todavía no ha definido su jornada para el día (`RF-03`).
+- **Reglas aplicadas**: `RF-03` (cada profesor tiene su horario de trabajo de cada día) da la hora de inicio y fin de la `Jornada`; `RF-19` (ver la agenda del día con las tareas en orden) da el orden horario de la planificación; `RN-04C` (todo se planifica dentro del horario de trabajo) explica que solo se muestre lo que cae dentro de la `Jornada`; `RF-26` justifica que cada `Tarea` indique si es de docencia o de investigación.
+- **Estados implicados**: `SESION_INICIADA` como origen y `JORNADA_ABIERTA` como salida.
+- **Correspondencia con el wireframe**: los botones son las transiciones salientes de `JORNADA_ABIERTA` en los diagramas de contexto: `Inicio` → `abrirInicio()`, `Actualizar jornada` → `actualizarJornada()` y `Terminar jornada` → `terminarJornada()`. Las `Sesiones` y `Tareas` se muestran solo como consulta; no se ofrece abrirlas desde aquí porque el diagrama de contexto no tiene esas transiciones desde `JORNADA_ABIERTA`.
+- **Modelo del dominio**: `Jornada` tiene `horaInicio` y `horaFin` y está en un `Día` (`Jornada --> Dia : está`); el `Docente` cumple la `Jornada`. El tipo de `Día` sale del `CalendarioAcad`.
+- **Decisiones pendientes de validación**: no se especifica qué mostrar si el `Día` actual no tiene `Jornada` definida (por ejemplo, un festivo o un día sin horario) ni si la jornada ya se ha terminado. Las fechas, horas, sesiones y tareas del wireframe son de ejemplo.
 
 ## Referencias
 
-- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()`
-- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — hereda las mismas transiciones del `Docente`
-- [`actoresCasosUsoTiempo.puml`](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml) — catálogo de casos de uso del bloque `Tiempo`
-- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L1`
-- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Docente`, `Jornada` y `Día`
-- [Sesión 01](../../../../docs/sesiones/sesion01.md) — horario de trabajo propio de cada profesor (`RF-03`, `06:40`), todo dentro de la jornada (`RN-04`, `07:12`) y clases fijas (`RN-03`, `07:23`)
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()` y salidas `abrirInicio()`, `actualizarJornada()`, `terminarJornada()`.
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — mismas transiciones.
+- [`actoresCasosUsoTiempo.puml`](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml) — bloque `Tiempo`, generalización `Admin` → `Docente`.
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — lote `L1`.
+- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Docente`, `Jornada`, `Día`, `Sesión` y `Tarea`.
+- [Sesión 01](../../../../docs/sesiones/sesion01.md) — `RF-03` (06:40), `RF-19` (02:56), `RN-04C` (07:12 · 15:00).
+- [Sesión 02](../../../../docs/sesiones/sesion02.md) — `RF-26` (17:35) y glosario: *Jornada*.
 
 ---
 

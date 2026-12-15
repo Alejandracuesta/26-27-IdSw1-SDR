@@ -28,7 +28,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L1` | `accederAsignaturas()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignaturas/README.md) |
 | `L1` | `consultarAgendas()` | `Docente`, `Admin` | ⏳ | — |
 | `L1` | `consultarCalendarioAcademico()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarCalendarioAcademico/README.md) |
-| `L1` | `consultarJornada()` | `Docente`, `Admin` | 🟡 | — |
+| `L1` | `consultarJornada()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarJornada/README.md) |
 | `L1` | `abrirPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirPerfil/README.md) |
 | `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ | — |
 | `L1` | `iniciarSesion()` | `No Registrado`, `Docente`, `Admin` | ⏳ | — |
@@ -72,7 +72,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 | `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 
-**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **9 completados**, **8 en curso** y **33 pendientes** de 50.
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **10 completados**, **7 en curso** y **33 pendientes** de 50.
 
 ## Estructura por caso de uso
 

@@ -33,9 +33,13 @@ state crearTarea as "crearTarea()" {
     <b>Sistema</b> presenta selección de tipo según la modalidad:
     docencia: general, tutoría
     investigación: general, investigación, proyecto, publicación
+    [modalidad docencia, desde TAREAS_ABIERTA]
+    <b>Sistema</b> presenta selección de Asignatura (opcional)
     [desde ASIGNATURA_ABIERTA]
     <b>Sistema</b> presenta la Asignatura y la modalidad docencia
-    <b>Sistema</b> presenta selección de momento
+    [con Asignatura]
+    <b>Sistema</b> presenta selección de momento respecto a las clases
+    de la Asignatura (antes, durante o después)
     <b>Sistema</b> permite solicitar crear
     end note
 
@@ -48,7 +52,9 @@ state crearTarea as "crearTarea()" {
     <b>Docente</b> selecciona modalidad
     <b>Docente</b> selecciona tipo
     <b>Docente</b> introduce fecha límite (opcional)
-    <b>Docente</b> selecciona momento [desde ASIGNATURA_ABIERTA]
+    <b>Docente</b> selecciona Asignatura (opcional) [modalidad docencia]
+    <b>Docente</b> selecciona momento respecto a las clases
+    de la Asignatura (antes, durante o después) [con Asignatura]
     <b>Docente</b> solicita crear
     end note
 

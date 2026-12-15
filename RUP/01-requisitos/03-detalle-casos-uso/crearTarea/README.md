@@ -31,8 +31,6 @@ Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado:
 | ![Wireframe de `crearTarea()` desde una asignatura](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearTarea/wireframe-asignatura.svg) | ![Wireframe de `crearTarea()` con un dato no válido](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearTarea/wireframe-error.svg) |
 | | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
-</div> |
-
 </div>
 
 ## Información del caso de uso
@@ -55,7 +53,7 @@ Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado:
 | Paso | Interacción Actor — Sistema |
 |:-:|-|
 | 1 | `Docente` solicita crear Tarea desde `TAREAS_ABIERTA`, o crear Tarea de la Asignatura desde `ASIGNATURA_ABIERTA`. |
-| 2 | El sistema presenta la solicitud de datos: título, descriptor corto, tiempo de ejecución, importancia, modalidad, tipo y fecha límite (opcional). La modalidad investigación solo se ofrece si el `Docente` tiene perfil investigador, y los tipos dependen de la modalidad (docencia: general, tutoría; investigación: general, investigación, proyecto, publicación). Si se llega desde una Asignatura, presenta además la Asignatura, fija la modalidad en docencia y permite seleccionar el momento (antes, durante o después). |
+| 2 | El sistema presenta la solicitud de datos: título, descriptor corto, tiempo de ejecución, importancia, modalidad, tipo y fecha límite (opcional). La modalidad investigación solo se ofrece si el `Docente` tiene perfil investigador, y los tipos dependen de la modalidad (docencia: general, tutoría; investigación: general, investigación, proyecto, publicación). Si la modalidad es docencia, permite relacionar la Tarea con una Asignatura (opcional). Si se llega desde una Asignatura, presenta esa Asignatura y fija la modalidad en docencia. Cuando la Tarea tiene Asignatura, permite seleccionar el momento respecto a las clases de la Asignatura (antes, durante o después). |
 | 3 | `Docente` introduce los datos y solicita crear. |
 | 4 | El sistema crea la Tarea como `TAREA NO PLANIFICADA`, con la fecha de creación de hoy, y transiciona a `TAREA_ABIERTA`, donde se puede seguir con `editarTarea()`. |
 
@@ -71,7 +69,8 @@ Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado:
 - **Patrón crear → editar (C→U)**: como en `pyCelda`, al crear se pasa a `TAREA_ABIERTA` y desde ahí se completa o cambia la Tarea con `editarTarea()`, `dividirTarea()` o `planificarTarea()`.
 - **Datos obligatorios**: título, tiempo de ejecución e importancia son los datos que el cliente dijo que tiene toda tarea (`RF-11`, `RF-12`, `RF-13`); la modalidad es obligatoria para distinguir docencia e investigación (`RF-26`). La fecha límite es opcional (`RF-14`). La hora de comienzo no se pide aquí: se fija al planificar (`planificarTarea()`, `RF-29`).
 - **Tareas de investigación**: no hay un actor `Investigador`: en el modelo v6 es el atributo `perfilInvestigador` del `Docente` (sesión 2, `17:35`, y validado en la sesión 3, `07:27`). Por eso el actor es el `Docente`, y la modalidad investigación solo aparece si tiene perfil investigador. Las tareas de investigación se crean desde `TAREAS_ABIERTA`, nunca desde una asignatura, y sus tipos son los del investigador: investigaciones, proyectos y publicaciones (`RF-25`).
-- **Desde una Asignatura**: la relación de `Tarea` con `Asignatura` y el atributo `momento` solo aplican si la modalidad es docencia (nota del diagrama de clases formal). Por eso, desde `ASIGNATURA_ABIERTA` la modalidad viene fijada en docencia y se pide el momento; desde `TAREAS_ABIERTA` la tarea no queda ligada a ninguna asignatura.
+- **Relación con una Asignatura**: la relación de `Tarea` con `Asignatura` y el atributo `momento` solo aplican si la modalidad es docencia (nota del diagrama de clases formal). Desde `TAREAS_ABIERTA`, una tarea de docencia puede relacionarse con una Asignatura de forma opcional; si no se elige ninguna, queda como tarea general sin asignatura (por ejemplo, responder correos). Desde `ASIGNATURA_ABIERTA`, la Asignatura y la modalidad docencia vienen fijadas. Las tareas de investigación nunca se relacionan con una Asignatura.
+- **Momento**: indica cuándo se hace la tarea respecto a las clases de la Asignatura: antes (preparar una clase), durante (un examen o una práctica en el aula) o después (corregir). Solo se pide si la Tarea tiene Asignatura (`RF-08`, sesión 1, `08:24`).
 - **Estado inicial**: toda tarea nueva empieza como `TAREA NO PLANIFICADA` dentro de `TAREA ACTIVA` ([estados de `Tarea`](../../../00-modelo-del-dominio/estados-entidades/tarea.puml)).
 - **Correspondencia con el wireframe**: los campos y los botones (`Crear`, `Cancelar`) son los de la especificación. El aviso en rojo corresponde a la transición `#red`, que vuelve a la solicitud de datos.
 
@@ -83,7 +82,7 @@ Especificación y prototipado del caso de uso `crearTarea()` (lote `L0`, estado:
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L0`
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Tarea` (atributos) y su relación con `Asignatura`
 - [Estados de `Tarea`](../../../00-modelo-del-dominio/estados-entidades/tarea.puml) — `[*] --> TAREA ACTIVA (TAREA NO PLANIFICADA) : crearTarea()`
-- [Sesión 01](../../../../docs/sesiones/sesion01.md) — tipos de tarea (`RF-10`, `03:44`), título y descripción (`RF-11`, `19:26`), tiempo estimado (`RF-12`, `17:14`) e importancia (`RF-13`, `19:06`)
+- [Sesión 01](../../../../docs/sesiones/sesion01.md) — tarea relacionada con una clase antes, durante o después (`RF-08`, `08:24`), tipos de tarea (`RF-10`, `03:44`), título y descripción (`RF-11`, `19:26`), tiempo estimado (`RF-12`, `17:14`) e importancia (`RF-13`, `19:06`)
 - [Sesión 02](../../../../docs/sesiones/sesion02.md) — fecha límite opcional (`RF-14`, `14:35`), tareas de proyectos, investigaciones y publicaciones (`RF-25`, `00:45`), docencia o investigación (`RF-26`, `17:35`) y preparar examen como tarea (`RF-31`, `09:25`)
 - [Sesión 03](../../../../docs/sesiones/sesion03.md) — el cliente valida el investigador como atributo del `Docente` y el tipo de tarea para distinguir docencia e investigación (`07:27`, `07:45`)
 

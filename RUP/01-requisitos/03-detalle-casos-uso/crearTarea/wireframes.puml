@@ -10,6 +10,8 @@
         <b>Importancia (*):</b>          | ^Alta^
         <b>Modalidad (*):</b>            | ^Docencia^
         <b>Tipo:</b>                     | ^General^
+        <b>Asignatura (opcional):</b>    | ^Ingeniería del Software I^
+        <b>Momento respecto a las clases:</b> | ^Antes^
         <b>Fecha límite (opcional):</b>  | "21/12/2026"
     }
     <b>Descriptor corto:</b>
@@ -55,7 +57,7 @@
         <b>Tiempo de ejecución, min (*):</b> | "60      "
         <b>Importancia (*):</b>          | ^Media^
         <b>Tipo:</b>                     | ^General^
-        <b>Momento:</b>                  | ^Antes^
+        <b>Momento respecto a las clases:</b> | ^Antes^
         <b>Fecha límite (opcional):</b>  | "dd/mm/aaaa"
     }
     <b>Descriptor corto:</b>
