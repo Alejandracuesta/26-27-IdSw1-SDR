@@ -4,8 +4,7 @@
 
 </div>
 
-# SESIÓN 03:
-### 15/12/2026
+# SESIÓN 03 · 15/12/2026
 
 <div align=center>
 
