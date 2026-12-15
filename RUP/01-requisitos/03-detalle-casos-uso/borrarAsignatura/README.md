@@ -32,7 +32,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `borrarAsignatura()` (lote `L0`, estado: `✅ completado`).
+Especificación y prototipado del caso de uso `borrarAsignatura()` (lote `L0`, estado: `🟡 en curso`).
 
 <div align="center">
 

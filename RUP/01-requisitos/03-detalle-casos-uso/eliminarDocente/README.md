@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, estado: `✅ completado`).
+Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, estado: `🟡 en curso`).
 
 <div align="center">
 
