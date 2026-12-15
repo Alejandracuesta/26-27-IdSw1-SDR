@@ -4,8 +4,7 @@
 
 </div>
 
-# SESIÓN 01:
-### 27/10/2026
+# SESIÓN 01 · 27/10/2026
 
 <div align=center>
 
@@ -72,7 +71,7 @@ Escuchar y tomar apuntes de los requisitos del cliente.
   Impacto: qué requisito, regla o clase cambia por la respuesta.
 -->
 
-| Nº | Pregunta (sesión <NN-1>) | Respuesta del cliente | Estado | Impacto |
+| Nº | Pregunta | Respuesta del cliente | Estado | Impacto |
 |:-:|-|-|:-:|-|
 | 1 | ¿Cuál es el proyecto que nos planteas? | Planificación de Tareas | ✅ | Ninguno |
 | 2 | ¿Hace falta diferenciar entre festivo o día de la universidad? ¿O entre no lectivo y lectivo? | Hace falta, para explicar a los profesores: festivo, no lectivo y laborable.| ✅ | Ninguno |
@@ -203,6 +202,7 @@ Preparar sesión
     ├─ Cambiar enunciados
     └─ Repensar la explicación si el año anterior no funcionó
 ```
+
 Sobre cuántos niveles: primero dijo "sin límite" (20:24) y luego que le parecía bien limitarlo a 5 o 10 niveles (21:34).
 
 ### 4.12. Terminar y archivar tareas
@@ -235,30 +235,30 @@ Leyenda:
 
 | ID | | Requisito | Evidencia |
 |-|:-:|-|-|
-|RF-01| |C|	Guardar el calendario con el tipo de cada día: festivo, no lectivo o lectivo.	01:29 · 04:35|
-|RF-02|	|P|	Meter el calendario a mano o desde un archivo.	04:56|
-|RF-03||C|	Cada profesor mete su horario de trabajo de cada día.	06:40|
-|RF-04||C|	Meter el horario de clases una vez por cuatrimestre.	07:59|
-|RF-05||C|	Cancelar las clases de los días no lectivos y no poner nada en festivos.	01:54 · 05:17|
-|RF-06||Q|	Marcar las clases que hay que recuperar. Falta saber cómo.	07:45|
-|RF-07||C|	Indicar el tipo de cada clase y qué tipo de aula necesita.	09:03 · 11:12|
-|RF-08||C|	Separar las tareas de dentro y de fuera del aula, y relacionar una tarea con una clase |(antes, durante o después).	08:24 · 12:04
-|RF-09||C|	Anotar los recursos que necesita una clase o tarea, con enlace a Drive si hace falta.	10:32 · 24:26|
-|RF-10||C|	Crear tareas de distintos tipos: docencia, investigación, emails, tutorías, reuniones, exámenes, Campus…	03:44 · 13:48|
-|RF-11||C|	Cada tarea tiene título y una descripción de una línea.	19:26 · 21:54|
-|RF-12||C|	Cada tarea tiene un tiempo estimado.	17:14|
-|RF-13||C|Cada tarea tiene una importancia que pone el profesor.	19:06|
-|RF-14||Q|	Cada tarea tiene fecha límite y un contador del tiempo que queda. Falta saber si la fecha es obligatoria.	17:04|
-|RF-15||C|	Avisar de las tareas que llevan mucho tiempo sin hacerse.	18:41|
-|RF-16||C|	Dividir una tarea en subtareas, y esas en otras, con varios niveles.	20:01 · 21:34|
-|RF-17||C	|Marcar tareas como terminadas. Al terminar una tarea, se marcan sus subtareas.	22:06 · 22:43|
-|RF-18|	|C|	Ver la lista de tareas hechas y archivar las que ya no sirven.	22:16 · 22:20|
-|RF-19||C|	Ver la agenda del día con las tareas en orden.	02:56|
-|RF-20||C|	Ver la lista de tareas sin colocar, ordenada por prioridad.	16:42|
-|RF-21||C|	Calcular la prioridad con el tiempo (cuánto lleva abierta y cuánto falta) y la importancia.	19:06|
-|RF-22||C|	Ayudar a encontrar un hueco libre para una tarea según su duración, sin pisar las clases.	16:12 · 17:23|
-|RF-23||C|	Añadir imprevistos (tutorías, reuniones) y recolocar lo que se ha movido.	14:32 · 16:12|
-|RF-24||C|	Si algo no cabe en la semana, pasarlo a la siguiente.	15:20|
+| RF-01 | C | Guardar el calendario con el tipo de cada día: festivo, no lectivo o lectivo. | 01:29 · 04:35 |
+| RF-02 | P | Meter el calendario a mano o desde un archivo. | 04:56 |
+| RF-03 | C | Cada profesor mete su horario de trabajo de cada día. | 06:40 |
+| RF-04 | C | Meter el horario de clases una vez por cuatrimestre. | 07:59 |
+| RF-05 | C | Cancelar las clases de los días no lectivos y no poner nada en festivos. | 01:54 · 05:17 |
+| RF-06 | Q | Marcar las clases que hay que recuperar. Falta saber cómo. | 07:45 |
+| RF-07 | C | Indicar el tipo de cada clase y qué tipo de aula necesita. | 09:03 · 11:12 |
+| RF-08 | C | Separar las tareas de dentro y de fuera del aula, y relacionar una tarea con una clase (antes, durante o después). | 08:24 · 12:04 |
+| RF-09 | C | Anotar los recursos que necesita una clase o tarea, con enlace a Drive si hace falta. | 10:32 · 24:26 |
+| RF-10 | C | Crear tareas de distintos tipos: docencia, investigación, emails, tutorías, reuniones, exámenes, Campus… | 03:44 · 13:48 |
+| RF-11 | C | Cada tarea tiene título y una descripción de una línea. | 19:26 · 21:54 |
+| RF-12 | C | Cada tarea tiene un tiempo estimado. | 17:14 |
+| RF-13 | C | Cada tarea tiene una importancia que pone el profesor. | 19:06 |
+| RF-14 | Q | Cada tarea tiene fecha límite y un contador del tiempo que queda. Falta saber si la fecha es obligatoria. | 17:04 |
+| RF-15 | C | Avisar de las tareas que llevan mucho tiempo sin hacerse. | 18:41 |
+| RF-16 | C | Dividir una tarea en subtareas, y esas en otras, con varios niveles. | 20:01 · 21:34 |
+| RF-17 | C | Marcar tareas como terminadas. Al terminar una tarea, se marcan sus subtareas. | 22:06 · 22:43 |
+| RF-18 | C | Ver la lista de tareas hechas y archivar las que ya no sirven. | 22:16 · 22:20 |
+| RF-19 | C | Ver la agenda del día con las tareas en orden. | 02:56 |
+| RF-20 | C | Ver la lista de tareas sin colocar, ordenada por prioridad. | 16:42 |
+| RF-21 | C | Calcular la prioridad con el tiempo (cuánto lleva abierta y cuánto falta) y la importancia. | 19:06 |
+| RF-22 | C | Ayudar a encontrar un hueco libre para una tarea según su duración, sin pisar las clases. | 16:12 · 17:23 |
+| RF-23 | C | Añadir imprevistos (tutorías, reuniones) y recolocar lo que se ha movido. | 14:32 · 16:12 |
+| RF-24 | C | Si algo no cabe en la semana, pasarlo a la siguiente. | 15:20 |
 
 #### Requisitos no funcionales (cómo tiene que ser el sistema)
 
@@ -371,6 +371,7 @@ No aplica: es la primera sesión.
 --- 
 
 #### Sobre las clases
+
 1. **¿Hay horas fijas de tutoría en su horario, o todas las tutorías son imprevistas?** 
 2. **Si una clase cae en un día no lectivo:** ¿Se pierde o hay que recuperarla? ¿Quién elige el día de recuperación? 
 3. **Al crear una clase:** ¿Quiere que aparezcan solas las tareas de "preparar", "revisar material" y "subir a Campus"? 
@@ -380,6 +381,7 @@ No aplica: es la primera sesión.
 ## 10. Acuerdos y tareas del grupo
 
 <!-- Quién hace qué antes de la próxima sesión. Marcar [x] al terminar. -->
+
 ### Tareas Pendientes y Realizadas
 
 | Tarea | Responsable | Fecha límite |
