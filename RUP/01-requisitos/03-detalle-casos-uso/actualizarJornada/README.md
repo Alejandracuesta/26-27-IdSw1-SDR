@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `actualizarJornada()` (lote `L2`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `actualizarJornada()` (lote `L2`, estado: `✅ completado`).
 
 <div align="center">
 
