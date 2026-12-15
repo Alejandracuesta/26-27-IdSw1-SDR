@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `actualizarDia()` (lote `2`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `actualizarDia()` (lote `L2`, estado: `🟡 en curso`).
 
 <div align="center">
 
