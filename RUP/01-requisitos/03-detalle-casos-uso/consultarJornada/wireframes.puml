@@ -1,0 +1,25 @@
+@startsalt consultarJornada-wireframe
+{
+    {<b>Planificador docente · Jornada</b> | [Inicio]}
+    { [Actualizar jornada] | [Terminar jornada] }
+    ====
+    <b>Jornada de hoy</b>
+    {
+        Fecha: | 15/12/2026
+        Tipo de Día: | Lectivo
+        Hora de inicio: | 08:00
+        Hora de fin: | 16:00
+    }
+    --
+    <b>Planificación del día</b>
+    <i>Datos de ejemplo</i>
+    {#
+        <b>Hora | <b>Tipo | <b>Elemento
+        08:00 - 10:00 | Sesión | Ingeniería del Software I (teoría)
+        10:00 - 11:00 | Tarea · docencia | Corregir prácticas
+        11:00 - 12:00 | Tarea · docencia | Tutoría
+        12:00 - 14:00 | Sesión | Programación (laboratorio)
+        14:30 - 16:00 | Tarea · investigación | Revisar artículo
+    }
+}
+@endsalt
