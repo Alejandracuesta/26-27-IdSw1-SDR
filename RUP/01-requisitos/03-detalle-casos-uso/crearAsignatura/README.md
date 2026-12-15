@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `crearAsignatura()` (lote `2`, estado: `🟡 En curso`).
+Especificación y prototipado del caso de uso `crearAsignatura()` (lote `2`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -81,4 +81,4 @@ Especificación y prototipado del caso de uso `crearAsignatura()` (lote `2`, est
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>

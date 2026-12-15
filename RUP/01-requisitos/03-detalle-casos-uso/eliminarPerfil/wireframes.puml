@@ -1,0 +1,28 @@
+@startsalt eliminarPerfil-wireframe
+{
+    {+ Vista de Docente · confirmación }
+    ====
+    <b>Planificador docente · Eliminar perfil</b> · Jose Manuel Breñosa
+    ====
+    <color:DarkOrange><b>¿Seguro que quieres eliminar tu cuenta?</b></color>
+    Se eliminarán tu perfil y todos tus datos: agendas, jornada,
+    asignaturas, sesiones y tareas. No se puede deshacer.
+    ====
+    <b>Nombre:</b> Jose Manuel Breñosa
+    <b>Correo:</b> josemanuel.brenosa@uneatlantico.es
+    --
+    {[Confirmar eliminación] | [Cancelar]}
+}
+@endsalt
+
+@startsalt eliminarPerfil-wireframe-bloqueada
+{
+    {+ Vista de Admin · único administrador }
+    ====
+    <b>Planificador docente · Eliminar perfil</b> · Alejandra Cuesta
+    ====
+    <color:red><b>No se puede eliminar la cuenta.</b></color>
+    Eres el único administrador: tiene que haber al menos uno
+    para gestionar el calendario académico y los docentes.
+}
+@endsalt

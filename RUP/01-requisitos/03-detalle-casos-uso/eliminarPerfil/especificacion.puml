@@ -1,0 +1,63 @@
+@startuml eliminarPerfil
+
+skinparam linetype polyline
+
+state PERFIL_ABIERTO
+state SESION_CERRADA
+state PERFIL_ABIERTO_SALIDA as "PERFIL_ABIERTO"
+
+PERFIL_ABIERTO -[#green]-> eliminarPerfil
+note on link
+<b>Docente</b> solicita eliminar Perfil
+end note
+
+state eliminarPerfil as "eliminarPerfil()" {
+
+    state " " as SolicitandoConfirmacion
+    state c <<choice>>
+
+    [*] -[#green]-> c
+
+    c -[#green]-> SolicitandoConfirmacion
+    note on link
+    [no es el único administrador]
+    <b>Sistema</b> presenta advertencia de eliminación de la cuenta
+    y de todos sus datos (agendas, jornada, asignaturas, sesiones y tareas)
+    <b>Sistema</b> permite solicitar confirmar/cancelar eliminación
+    end note
+
+    c -[#red]-> [*]
+    note on link
+    [es el único administrador]
+    <b>Sistema</b> presenta mensaje de bloqueo:
+    tiene que haber al menos un administrador
+    end note
+
+    SolicitandoConfirmacion -[#green]-> [*]
+    note on link
+    <b>Docente</b> solicita confirmar eliminación
+    <b>Sistema</b> presenta confirmación de cuenta eliminada
+    end note
+
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar eliminación
+    end note
+}
+
+eliminarPerfil -[#green]-> SESION_CERRADA
+note on link
+Cuenta eliminada, sesión cerrada
+end note
+
+eliminarPerfil -[#red]-> PERFIL_ABIERTO_SALIDA
+note on link
+Bloqueada, sin cambios
+end note
+
+eliminarPerfil -[#blue]-> PERFIL_ABIERTO_SALIDA
+note on link
+Eliminación cancelada, sin cambios
+end note
+
+@enduml
