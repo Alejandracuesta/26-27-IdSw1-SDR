@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `planificarTarea()` (lote `0`, estado: `⏳ pendiente`).
+Especificación y prototipado del caso de uso `planificarTarea()` (lote `0`, estado: `🟡En curso`).
 
 <div align="center">
 
@@ -68,8 +68,7 @@ Especificación y prototipado del caso de uso `planificarTarea()` (lote `0`, est
 
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificación del caso de uso.
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidades y relaciones implicadas.
-- [Diagrama de especificación](especificacion.puml) — interacción entre el docente y el sistema.
-- [Wireframe](wireframes.puml) — representación de la interfaz de planificación de tareas.
+- [Diagrama de especificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/planificarTarea/especificacion.svg) — interacción entre el docente y el sistema.
 
 ---
 
