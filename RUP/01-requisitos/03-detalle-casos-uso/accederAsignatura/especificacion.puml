@@ -1,0 +1,41 @@
+@startuml accederAsignatura
+skinparam linetype polyline
+
+state ASIGNATURAS_ABIERTA
+state SESIONES_ABIERTA
+state ASIGNATURA_ABIERTA
+
+ASIGNATURAS_ABIERTA -[#green]-> accederAsignatura
+note on link
+<b>Docente</b> selecciona una asignatura del listado
+end note
+
+SESIONES_ABIERTA -[#green]-> accederAsignatura : [sesión asociada no cancelada]
+note on link
+<b>Docente</b> selecciona una asignatura
+end note
+
+SESIONES_ABIERTA -[#red]-> SESIONES_ABIERTA : [sesión asociada cancelada]
+note on link
+El sistema no permite acceder a la asignatura
+asociada a una sesión cancelada
+end note
+
+state accederAsignatura as "accederAsignatura()" {
+    state " " as MostrandoAsignatura
+
+    [*] -[#green]-> MostrandoAsignatura
+    note on link
+    <b>Sistema</b> obtiene la información de la asignatura
+    <b>Sistema</b> presenta la información de la asignatura
+    end note
+
+    MostrandoAsignatura -[#green]-> [*]
+}
+
+accederAsignatura -[#green]-> ASIGNATURA_ABIERTA
+note on link
+La información de la asignatura se ha presentado
+end note
+
+@enduml

@@ -64,8 +64,8 @@ No se contemplan flujos alternativos ni excepciones específicas para este caso 
 
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificación del caso de uso.
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidades y relaciones implicadas.
-- [Diagrama de especificación](especificacion.svg) — interacción entre el docente y el sistema.
-
+- [Diagrama de especificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/accederAsignaturas/especificacion.svg) — interacción entre el docente y el sistema.
+- [Diagrama de contexto](../../01-actores-casos-uso/diagramaContextoDocente.puml) — estados y transiciones asociados al acceso a una asignatura.
 ---
 
 <div align="center">
