@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `crearAsignatura()` (lote `2`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, estado: `🟡 en curso`).
 
 <div align="center">
 
@@ -21,7 +21,6 @@ Especificación y prototipado del caso de uso `crearAsignatura()` (lote `2`, est
 | <div align="right"><sup>Código fuente: [especificacion.puml](especificacion.puml)</sup></div> |
 
 </div>
-
 
 ## Información del caso de uso
 
