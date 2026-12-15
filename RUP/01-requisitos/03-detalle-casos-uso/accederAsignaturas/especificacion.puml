@@ -1,0 +1,37 @@
+@startuml accederAsignaturas
+
+skinparam linetype polyline
+
+state SESION_INICIADA
+state ASIGNATURA_ABIERTA
+state ASIGNATURAS_ABIERTA
+
+SESION_INICIADA -[#green]-> accederAsignaturas
+note on link
+<b>Docente</b> solicita acceder a Asignaturas
+end note
+
+ASIGNATURA_ABIERTA -[#green]-> accederAsignaturas
+note on link
+<b>Docente</b> solicita volver al listado de Asignaturas
+end note
+
+state accederAsignaturas as "accederAsignaturas()" {
+
+    state " " as MostrandoAsignaturas
+
+    [*] -[#green]-> MostrandoAsignaturas
+    note on link
+    <b>Sistema</b> presenta el apartado de Asignaturas
+    <b>Sistema</b> muestra el listado de asignaturas disponibles
+    end note
+
+    MostrandoAsignaturas -[#green]-> [*]
+}
+
+accederAsignaturas -[#green]-> ASIGNATURAS_ABIERTA
+note on link
+listado de asignaturas presentado
+end note
+
+@enduml
