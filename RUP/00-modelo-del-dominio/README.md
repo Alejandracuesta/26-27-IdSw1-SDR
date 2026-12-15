@@ -68,8 +68,8 @@ Entidades del dominio cuyo ciclo de vida cambia a lo largo del tiempo:
 
 | Entidad | Estados modelados |
 |-|-|
-| **`Sesión`** ([pizarra](../../images/pizarras/diagramaEstadosSesion.png)) | `PROGRAMADA` · `EN CURSO` · `IMPARTIDA` · `CANCELADA` |
-| **`Tarea`** ([pizarra](../../images/pizarras/diagramaEstadosTarea.png)) | `TAREA ACTIVA` (`TAREA NO PLANIFICADA` · `TAREA PLANIFICADA` · `EN CURSO` · `TAREA NO TERMINADA`) · `TAREA COMPLETADA` · `TAREA ARCHIVADA` |
+| **`Sesión`** | `PROGRAMADA` · `EN CURSO` · `IMPARTIDA` · `CANCELADA` |
+| **`Tarea`** | `TAREA ACTIVA` (`TAREA NO PLANIFICADA` · `TAREA PLANIFICADA` · `EN CURSO` · `TAREA NO TERMINADA`) · `TAREA COMPLETADA` · `TAREA ARCHIVADA` |
 
 ## Decisiones y evolución
 
@@ -96,14 +96,10 @@ Entidades del dominio cuyo ciclo de vida cambia a lo largo del tiempo:
 
 </details>
 
-<div align="center">
-
-[⬅ RUP](../README.md) &nbsp;·&nbsp; [🏠 Inicio](../../README.md) &nbsp;·&nbsp; [Casos de uso ➡](../01-requisitos/01-actores-casos-uso/README.md)
-
-</div>
-
 ---
 
 <div align="center">
+
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+
 </div>

@@ -85,7 +85,7 @@ Modelan los estados de disponibilidad de casos de uso de cada actor (independien
 
 <a href="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg"><img src="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg" width="100%" alt="Diagrama de contexto · Docente"></a>
 
-<sub>Código fuente: [diagramaContextoDocente.puml](diagramaContextoDocente.puml) · [Pizarra](../../../images/pizarras/diagramaContextoDocenteV3.png)</sub>
+<sub>Código fuente: [diagramaContextoDocente.puml](diagramaContextoDocente.puml)</sub>
 
 </div>
 
@@ -97,7 +97,7 @@ Hereda todo lo del `Docente` y añade `definirCalendarioAcademico()`, `actualiza
 
 <a href="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoAdmin.svg"><img src="../../../images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoAdmin.svg" width="100%" alt="Diagrama de contexto · Admin"></a>
 
-<sub>Código fuente: [diagramaContextoAdmin.puml](diagramaContextoAdmin.puml) · [Pizarra](../../../images/pizarras/diagramaContextoAdmin.png)</sub>
+<sub>Código fuente: [diagramaContextoAdmin.puml](diagramaContextoAdmin.puml)</sub>
 
 </div>
 
@@ -128,14 +128,10 @@ Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_A
 
 </details>
 
-<div align="center">
-
-[⬅ Modelo del dominio](../../00-modelo-del-dominio/README.md) &nbsp;·&nbsp; [🏠 Inicio](../../../README.md) &nbsp;·&nbsp; [Priorización ➡](../02-priorizar-casos-uso/README.md)
-
-</div>
-
 ---
 
 <div align="center">
+
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
+
 </div>

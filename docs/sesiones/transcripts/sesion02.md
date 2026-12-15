@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesión 01](../sesion01.md) · [Sesión 02](../sesion02.md) [ **Transcripción** ] · [Uso de IA](../../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) · [Sesion 02](../sesion02.md) [ **Transcript** ] · [Uso de IA](../../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -23,7 +23,7 @@
 | Identificador | Participante | Rol / Función |
 | :--- | :--- | :--- |
 | **[CLI]** | **Cliente** | Profesor universitario e investigador / Solicitante del sistema |
-| **[OR-2]** | **José Luis** | Miembro del equipo de desarrollo |
+| **[OR-2]** | **Jose Luis** | Miembro del equipo de desarrollo |
 | **[OR-3]** | **Alejandra** | Miembro del equipo de desarrollo |
 
 ---
