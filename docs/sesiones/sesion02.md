@@ -4,8 +4,7 @@
 
 </div>
 
-# SESIÓN 02:
-### 12/11/2026
+# SESIÓN 02 · 12/11/2026
 
 <div align=center>
 
@@ -31,8 +30,7 @@
 6. [Cambios en el alcance](#6-cambios-en-el-alcance)
 7. [Modelado](#7-modelado)
 8. [Glosario: términos nuevos o corregidos](#8-glosario-términos-nuevos-o-corregidos)
-9. [Preguntas para la próxima sesión](#9-preguntas-para-la-próxima-sesión)
-10. [Acuerdos y tareas del grupo](#10-acuerdos-y-tareas-del-grupo)
+9. [Acuerdos y tareas del grupo](#9-acuerdos-y-tareas-del-grupo)
 
 ---
 
