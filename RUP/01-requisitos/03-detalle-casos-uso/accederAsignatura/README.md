@@ -12,7 +12,7 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `accederAsignatura()` (lote `1`, estado: `🟡 En curso`).
+Especificación y prototipado del caso de uso `accederAsignatura()` (lote `2`, estado: `🟡 En curso`).
 
 <div align="center">
 
