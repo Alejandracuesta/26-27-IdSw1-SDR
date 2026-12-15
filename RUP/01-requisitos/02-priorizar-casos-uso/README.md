@@ -8,7 +8,7 @@
 
 <div align="center">
 
-**[Criterios](#criterios-de-priorización)** &nbsp;·&nbsp; **[Priorización por lotes](#priorización-por-lotes)** &nbsp;·&nbsp; **[Siguientes pasos](#siguientes-pasos)**
+**[Criterios](#criterios-de-priorización)** &nbsp;·&nbsp; **[Priorización por lotes](#priorización-por-lotes)**
 
 </div>
 
