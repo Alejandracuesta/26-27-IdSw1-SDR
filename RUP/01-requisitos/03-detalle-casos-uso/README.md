@@ -25,6 +25,8 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L0` | `borrarAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](borrarAsignatura/README.md) |
 | `L0` | `planificarTarea()` | `Docente`, `Admin` | 🟡 | [Ver detalle](planificarTarea/README.md) |
 | `L2` | `definirDia()` | `Docente` | 🟡 | [Ver detalle](definirDia/README.md) |
+| `L2` | `consultarDia()` | `Docente` | 🟡 | [Ver detalle](consultarDia/README.md) |
+| `L2` | `actualizarDia()` | `Docente` | 🟡 | [Ver detalle](actualizarDia/README.md) |
 
 ## Estructura por caso de uso
 

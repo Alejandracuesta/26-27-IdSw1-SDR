@@ -1,0 +1,31 @@
+@startuml consultarJornada
+
+skinparam linetype polyline
+
+state SESION_INICIADA
+state JORNADA_ABIERTA_SALIDA as "JORNADA_ABIERTA"
+
+SESION_INICIADA -[#green]-> consultarJornada
+note on link
+<b>Docente</b> solicita consultar jornada
+end note
+
+state consultarJornada as "consultarJornada()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta la Jornada del Día actual (fecha, tipo de Día, hora de inicio y hora de fin)
+    <b>Sistema</b> presenta la planificación del Día actual dentro de la Jornada (Sesiones y Tareas planificadas en orden horario)
+    <b>Sistema</b> permite solicitar:
+    • actualizarJornada()
+    • terminarJornada()
+    • abrirInicio()
+    end note
+}
+
+consultarJornada -[#green]-> JORNADA_ABIERTA_SALIDA
+note on link
+Se muestra la jornada del Docente en JORNADA_ABIERTA
+end note
+
+@enduml
