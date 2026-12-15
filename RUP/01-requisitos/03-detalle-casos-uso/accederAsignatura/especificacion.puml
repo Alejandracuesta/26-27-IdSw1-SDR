@@ -1,4 +1,5 @@
 @startuml accederAsignatura
+
 skinparam linetype polyline
 
 state ASIGNATURAS_ABIERTA
@@ -7,18 +8,12 @@ state ASIGNATURA_ABIERTA
 
 ASIGNATURAS_ABIERTA -[#green]-> accederAsignatura
 note on link
-<b>Docente</b> selecciona una asignatura del listado
+<b>Docente</b> selecciona la asignatura
 end note
 
-SESIONES_ABIERTA -[#green]-> accederAsignatura : [sesión asociada no cancelada]
+SESIONES_ABIERTA -[#green]-> accederAsignatura
 note on link
-<b>Docente</b> selecciona una asignatura
-end note
-
-SESIONES_ABIERTA -[#red]-> SESIONES_ABIERTA : [sesión asociada cancelada]
-note on link
-El sistema no permite acceder a la asignatura
-asociada a una sesión cancelada
+<b>Docente</b> selecciona la asignatura
 end note
 
 state accederAsignatura as "accederAsignatura()" {
