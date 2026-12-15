@@ -1,0 +1,39 @@
+@startsalt actualizarJornada-wireframe
+{
+    {+ Vista de Docente · actualizar jornada }
+    ====
+    {<b>Planificador docente</b> | [Inicio] | [Agenda] | [Tareas] | [Perfil] | [Cerrar sesión]}
+    ====
+    <b>Actualizar jornada</b>
+    ====
+    {
+        <b>Día:</b>              | Martes 15/12/2026 · Lectivo
+        <b>Hora de inicio (*):</b> | "08:30      "
+        <b>Hora de fin (*):</b>    | "16:30      "
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Actualizar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt actualizarJornada-wireframe-error
+{
+    {+ Vista de Docente · hora no válida }
+    ====
+    {<b>Planificador docente</b> | [Inicio] | [Agenda] | [Tareas] | [Perfil] | [Cerrar sesión]}
+    ====
+    <b>Actualizar jornada</b>
+    ====
+    <color:red><b>Error: la hora de fin debe ser posterior a la hora de inicio.</b></color>
+    ====
+    {
+        <b>Día:</b>              | Martes 15/12/2026 · Lectivo
+        <b>Hora de inicio (*):</b> | "17:00      "
+        <b>Hora de fin (*):</b>    | "16:30      "
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Actualizar] | [Cancelar]}
+}
+@endsalt
