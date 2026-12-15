@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) [ **Transcript** ] · [Sesion 02](../sesion02.md) · [Uso de IA](../../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesión 01](../sesion01.md) [ **Transcripción** ] · [Sesión 02](../sesion02.md) · [Uso de IA](../../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -24,7 +24,7 @@
 | :--- | :--- | :--- |
 | **[CLI]** | **Cliente** | Profesor universitario e investigador / Solicitante del sistema |
 | **[OR-2]** | **Juan Carlos** | Miembro del equipo de desarrollo |
-| **[OR-3]** | **Jose Luis** | Miembro del equipo de desarrollo |
+| **[OR-3]** | **José Luis** | Miembro del equipo de desarrollo |
 
 ---
 
@@ -42,7 +42,7 @@
 
 `[00:01:13]` **Cliente:** Sí. `[00:01:17]` Entonces, también los festivos algunos los elige la empresa.
 
-`[00:01:22]` **Jose Luis:** Una pregunta, ¿hace falta diferenciar entre festivo o día de la universidad? `[00:01:27]` ¿O entre no lectivo y lectivo?
+`[00:01:22]` **José Luis:** Una pregunta, ¿hace falta diferenciar entre festivo o día de la universidad? `[00:01:27]` ¿O entre no lectivo y lectivo?
 
 `[00:01:29]` **Cliente:** Hace falta, para explicar a los profesores: festivo, no lectivo y laborable. `[00:01:43]` Porque en los no lectivos laborables, yo tengo que venir a trabajar y tendré otras tareas que no serán dar clases. `[00:01:54]` Y las clases de ese día se me cancelarán. 
 
@@ -52,7 +52,7 @@
 
 `[00:03:18]` **Cliente:** Entonces, os voy diciendo todo lo que implica ser docente y me vais haciendo preguntas. `[00:03:29]` La idea es que este sistema lo puedan usar profesores para organizar su día a día entre todas las tareas que tengan que hacer. `[00:03:39]` El profesor en universidad no es solo profesor, es profesor investigador. `[00:03:44]` Entonces, tendrá tareas que sean respecto a la docencia y tareas que sean respecto a proyectos o a investigación.
 
-`[00:03:55]` **Jose Luis:** ¿Pueden haber investigadores solos, tal cual, o solo profesor investigador y profesor tal cual?
+`[00:03:55]` **José Luis:** ¿Pueden haber investigadores solos, tal cual, o solo profesor investigador y profesor tal cual?
 
 `[00:04:01]` **Cliente:** Podría haberlos, pero no es el caso de esta universidad, que yo sepa. `[00:04:08]` Aquí todo el mundo da clases. `[00:04:11]` ¿Alguna?
 
@@ -80,7 +80,7 @@
 
 `[00:07:41]` **Cliente:** Eso es. `[00:07:42]` Tienes que estar aquí y dar clases. `[00:07:45]` Puede ocurrir que alguna vez estés enfermo o tengas un accidente o lo que sea y no puedas venir.
 
-`[00:07:51]` **Jose Luis:** Entonces tendrás que recuperarlo. `[00:07:52]` ¿Tienes posibilidad de importar también las clases, los horarios dentro de cualquier calendario?
+`[00:07:51]` **José Luis:** Entonces tendrás que recuperarlo. `[00:07:52]` ¿Tienes posibilidad de importar también las clases, los horarios dentro de cualquier calendario?
 
 `[00:07:59]` **Cliente:** Sí, pero mirándolo como que lo va a hacer una vez al cuatrimestre, lo puede hacer el docente a mano y no tenéis que implementar nada especial.
 
@@ -90,7 +90,7 @@
 
 `[00:09:03]` **Cliente:** Dentro de la parte de sesiones: `[00:09:07]` pueden ser teóricas, como clases de ejercicios; `[00:09:12]` pueden ser sesiones teórico-prácticas; `[00:09:17]` pueden ser prácticas de laboratorio; `[00:09:21]` o pueden ser prácticas como las vuestras, con ordenador, en un laboratorio informático.
 
-`[00:09:29]` **Jose Luis:** ¿Quiere decir que pueden ser entre una práctica con ordenadores y un laboratorio?
+`[00:09:29]` **José Luis:** ¿Quiere decir que pueden ser entre una práctica con ordenadores y un laboratorio?
 
 `[00:09:32]` **Cliente:** Sí, es necesario por el tipo de... O igual no, como lo creáis vosotros. `[00:09:40]` Pero en cada clase, en cada sesión, necesitas ciertos recursos.
 
@@ -108,11 +108,11 @@
 
 `[00:10:52]` **Juan Carlos:** Es casi algo que puedes hacer en local prácticamente: `[00:10:55]` la carga de clases que te viene fija desde fuera, `[00:10:58]` y todo lo demás va a ser casi configurable por ti, `[00:11:00]` porque tú vas a tener que subir las tareas y asignarte las horas como las quieras distribuir. Y poco más.
 
-`[00:11:07]` **Jose Luis:** Eso es. `[00:11:09]` ¿Entonces qué tipos de aula hay?
+`[00:11:07]` **José Luis:** Eso es. `[00:11:09]` ¿Entonces qué tipos de aula hay?
 
 `[00:11:12]` **Cliente:** Aula como esta que ves, con proyector; `[00:11:19]` aula de ordenadores; y laboratorio.
 
-`[00:11:22]` **Jose Luis:** ¿No hay campus...?
+`[00:11:22]` **José Luis:** ¿No hay campus...?
 
 `[00:11:27]` **Juan Carlos:** Ya, ¿pero otros profesores de CAFYD también, no?
 
@@ -130,11 +130,11 @@
 
 `[00:14:10]` **Juan Carlos:** Vale, puedes decirlas todas: emails, tutorías, reuniones, encuestas... Es que hace falta tenerlo todo para modelar esto.
 
-`[00:14:17]` **Jose Luis:** Reuniones.
+`[00:14:17]` **José Luis:** Reuniones.
 
 `[00:14:20]` **Juan Carlos:** Encuestas, tareas, quizzes...
 
-`[00:14:29]` **Jose Luis:** Las tutorías supongo que contarían también. Exámenes.
+`[00:14:29]` **José Luis:** Las tutorías supongo que contarían también. Exámenes.
 
 `[00:14:32]` **Cliente:** Las tutorías, como no están establecidas a priori, son imprevistos que te caen, que no están considerados en la planificación inicial. `[00:14:46]` Pero si tú tienes una planificación inicial y cuentas con ciertos huecos, de repente te cae una tutoría y la tienes que encajar.
 
@@ -142,7 +142,7 @@
 
 `[00:15:00]` **Cliente:** Sí, todo lo que se planifique tiene que estar dentro de las horas computables. `[00:15:09]` Es decir, hay algunas que ya están cerradas como horas de docencia y otras que van por tareas varias que pueden caer en cualquier momento.
 
-`[00:15:20]` **Jose Luis:** Si te pasas, es imposible en esa semana volver a poner una tarea; tendría que pasar a la siguiente semana.
+`[00:15:20]` **José Luis:** Si te pasas, es imposible en esa semana volver a poner una tarea; tendría que pasar a la siguiente semana.
 
 `[00:15:27]` **Cliente:** Claro. Y ahí se necesita un organizador de tareas por prioridades, que es lo complicado de este caso.
 
@@ -150,7 +150,7 @@
 
 `[00:15:36]` **Cliente:** Claro, porque habrá tareas que sean más prioritarias. Imagínate: `[00:15:47]` estoy preparando la clase de mañana y la de esta tarde; `[00:15:57]` y de repente me viene un director de grado y me dice que tenemos reunión. Me secuestra, me lleva a una reunión, me quita una hora y la preparación de clases ya no la he podido hacer. `[00:16:12]` Entonces tendré que recolocarla y ver los huecos disponibles. `[00:16:20]` Para ver exactamente dónde colocarla necesitaré prioridades en las tareas: `[00:16:27]` la próxima clase será la prioritaria, después la siguiente. Y si tengo alguna otra reunión ya planificada, igual la puedo mover o no, dependiendo de la prioridad.
 
-`[00:16:42]` **Jose Luis:** ¿Quieres, aparte de eso, un listado en el organizador con todas las tareas que todavía no tienes encajadas, `[00:16:49]` ordenadas con prioridad para que al principio te aparezca la más prioritaria y la puedas encajar tú?
+`[00:16:42]` **José Luis:** ¿Quieres, aparte de eso, un listado en el organizador con todas las tareas que todavía no tienes encajadas, `[00:16:49]` ordenadas con prioridad para que al principio te aparezca la más prioritaria y la puedas encajar tú?
 
 `[00:16:54]` **Cliente:** Eso es.
 
@@ -166,7 +166,7 @@
 
 `[00:17:41]` **Cliente:** Pero os lo estoy planteando en versión fácil.
 
-`[00:17:47]` **Jose Luis:** Hacer este sistema automático es bastante complejo. Hay que tener en cuenta el tiempo de finalización y el de realización. `[00:18:02]` ¿Quieres que haya un indicador propio de qué tarea es más prioritaria que otra?
+`[00:17:47]` **José Luis:** Hacer este sistema automático es bastante complejo. Hay que tener en cuenta el tiempo de finalización y el de realización. `[00:18:02]` ¿Quieres que haya un indicador propio de qué tarea es más prioritaria que otra?
 
 `[00:18:08]` **Cliente:** Sí. Igual hay algunas tareas que pueda procrastinar más. Imagínate: mejorar un ejercicio de una asignatura para el curso que viene. `[00:18:20]` Llega el curso que viene, aún no lo he mejorado y estoy hasta arriba de tareas, con lo que se va quedando al final de la cola. `[00:18:34]` Esas tareas son menos relevantes. Algún tipo de indicador vendría bien.
 
@@ -174,7 +174,7 @@
 
 `[00:18:43]` **Cliente:** Por ejemplo. Pero si la tarea tiene una prioridad baja asignada, va a seguir así.
 
-`[00:18:52]` **Jose Luis:** Se le puede sumar puntuación manual por tu parte, o que sea un cálculo automático en base a fechas.
+`[00:18:52]` **José Luis:** Se le puede sumar puntuación manual por tu parte, o que sea un cálculo automático en base a fechas.
 
 `[00:19:06]` **Cliente:** Creo que debería haber un parámetro temporal —cuánto tiempo lleva abierta y cuánto falta para la entrega— y otro de importancia asignado directamente por mí.
 
@@ -194,21 +194,21 @@
 
 `[00:21:41]` **Juan Carlos:** Siempre se puede ramificar mediante un árbol.
 
-`[00:21:43]` **Jose Luis:** No hay problema con eso. Respecto al descriptor corto, ¿quieres otro campo para una descripción extensa?
+`[00:21:43]` **José Luis:** No hay problema con eso. Respecto al descriptor corto, ¿quieres otro campo para una descripción extensa?
 
 `[00:21:54]` **Cliente:** No, con un descriptor corto de una sola línea es suficiente. `[00:22:02]` Cuanto más rápida sea la lectura, mejor. 
 
 `[00:22:06]` **Cliente:** Cuando se concluya una tarea, marcar un checkbox. `[00:22:16]` Las tareas concluidas deberían moverse a una lista secundaria de tareas terminadas. `[00:22:20]` Y para tareas descartadas o erróneas, una opción de archivar o papelera, similar a la función de archivar en Google.
 
-`[00:22:37]` **Jose Luis:** Dentro de la jerarquía, si completas una tarea padre, ¿deben marcarse automáticamente las subtareas dependientes?
+`[00:22:37]` **José Luis:** Dentro de la jerarquía, si completas una tarea padre, ¿deben marcarse automáticamente las subtareas dependientes?
 
 `[00:22:43]` **Cliente:** Sí, que aparezcan como completadas.
 
-`[00:22:49]` **Jose Luis:** Y si quedan subtareas pendientes, que se indique visualmente.
+`[00:22:49]` **José Luis:** Y si quedan subtareas pendientes, que se indique visualmente.
 
 `[00:22:52]` **Cliente:** Exacto. Con un check o mediante código de color, me es indiferente.
 
-`[00:23:02]` **Jose Luis:** ¿Quieres ordenación por etiquetas de colores?
+`[00:23:02]` **José Luis:** ¿Quieres ordenación por etiquetas de colores?
 
 `[00:23:06]` **Cliente:** No es indispensable; los de letras son más susceptibles a eso [risas].
 

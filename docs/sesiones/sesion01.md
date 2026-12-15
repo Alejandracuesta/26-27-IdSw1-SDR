@@ -1,11 +1,10 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ **Sesion 01** [ [Transcript](transcripts/sesion01.md) ] · [Sesion 02](sesion02.md) · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ **Sesión 01** [ [Transcripción](transcripts/sesion01.md) ] · [Sesión 02](sesion02.md) · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
-# SESIÓN 01:
-### 27/10/2026
+# Sesión 01 · 27/10/2026
 
 <div align=center>
 
@@ -17,7 +16,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta |
 | **Duración** | 12:15 – 13:30 |
-| **Grabación** | Sí  · [transcript](transcripts/sesion01.md) |
+| **Grabación** | Sí  · [transcripción](transcripts/sesion01.md) |
 
 </div>
 
@@ -72,7 +71,7 @@ Escuchar y tomar apuntes de los requisitos del cliente.
   Impacto: qué requisito, regla o clase cambia por la respuesta.
 -->
 
-| Nº | Pregunta (sesión <NN-1>) | Respuesta del cliente | Estado | Impacto |
+| Nº | Pregunta | Respuesta del cliente | Estado | Impacto |
 |:-:|-|-|:-:|-|
 | 1 | ¿Cuál es el proyecto que nos planteas? | Planificación de Tareas | ✅ | Ninguno |
 | 2 | ¿Hace falta diferenciar entre festivo o día de la universidad? ¿O entre no lectivo y lectivo? | Hace falta, para explicar a los profesores: festivo, no lectivo y laborable.| ✅ | Ninguno |
@@ -233,54 +232,54 @@ Leyenda:
 
 ### 5.1. Nuevos
 
-| ID | | Requisito | Evidencia |
+| ID | | Requisito | Minuto |
 |-|:-:|-|-|
-|RF-01| |C|	Guardar el calendario con el tipo de cada día: festivo, no lectivo o lectivo.	01:29 · 04:35|
-|RF-02|	|P|	Meter el calendario a mano o desde un archivo.	04:56|
-|RF-03||C|	Cada profesor mete su horario de trabajo de cada día.	06:40|
-|RF-04||C|	Meter el horario de clases una vez por cuatrimestre.	07:59|
-|RF-05||C|	Cancelar las clases de los días no lectivos y no poner nada en festivos.	01:54 · 05:17|
-|RF-06||Q|	Marcar las clases que hay que recuperar. Falta saber cómo.	07:45|
-|RF-07||C|	Indicar el tipo de cada clase y qué tipo de aula necesita.	09:03 · 11:12|
-|RF-08||C|	Separar las tareas de dentro y de fuera del aula, y relacionar una tarea con una clase |(antes, durante o después).	08:24 · 12:04
-|RF-09||C|	Anotar los recursos que necesita una clase o tarea, con enlace a Drive si hace falta.	10:32 · 24:26|
-|RF-10||C|	Crear tareas de distintos tipos: docencia, investigación, emails, tutorías, reuniones, exámenes, Campus…	03:44 · 13:48|
-|RF-11||C|	Cada tarea tiene título y una descripción de una línea.	19:26 · 21:54|
-|RF-12||C|	Cada tarea tiene un tiempo estimado.	17:14|
-|RF-13||C|Cada tarea tiene una importancia que pone el profesor.	19:06|
-|RF-14||Q|	Cada tarea tiene fecha límite y un contador del tiempo que queda. Falta saber si la fecha es obligatoria.	17:04|
-|RF-15||C|	Avisar de las tareas que llevan mucho tiempo sin hacerse.	18:41|
-|RF-16||C|	Dividir una tarea en subtareas, y esas en otras, con varios niveles.	20:01 · 21:34|
-|RF-17||C	|Marcar tareas como terminadas. Al terminar una tarea, se marcan sus subtareas.	22:06 · 22:43|
-|RF-18|	|C|	Ver la lista de tareas hechas y archivar las que ya no sirven.	22:16 · 22:20|
-|RF-19||C|	Ver la agenda del día con las tareas en orden.	02:56|
-|RF-20||C|	Ver la lista de tareas sin colocar, ordenada por prioridad.	16:42|
-|RF-21||C|	Calcular la prioridad con el tiempo (cuánto lleva abierta y cuánto falta) y la importancia.	19:06|
-|RF-22||C|	Ayudar a encontrar un hueco libre para una tarea según su duración, sin pisar las clases.	16:12 · 17:23|
-|RF-23||C|	Añadir imprevistos (tutorías, reuniones) y recolocar lo que se ha movido.	14:32 · 16:12|
-|RF-24||C|	Si algo no cabe en la semana, pasarlo a la siguiente.	15:20|
+| RF-01 | C | Guardar el calendario con el tipo de cada día: festivo, no lectivo o lectivo. | 01:29 · 04:35 |
+| RF-02 | P | Meter el calendario a mano o desde un archivo. | 04:56 |
+| RF-03 | C | Cada profesor mete su horario de trabajo de cada día. | 06:40 |
+| RF-04 | C | Meter el horario de clases una vez por cuatrimestre. | 07:59 |
+| RF-05 | C | Cancelar las clases de los días no lectivos y no poner nada en festivos. | 01:54 · 05:17 |
+| RF-06 | Q | Marcar las clases que hay que recuperar. Falta saber cómo. | 07:45 |
+| RF-07 | C | Indicar el tipo de cada clase y qué tipo de aula necesita. | 09:03 · 11:12 |
+| RF-08 | C | Separar las tareas de dentro y de fuera del aula, y relacionar una tarea con una clase (antes, durante o después). | 08:24 · 12:04 |
+| RF-09 | C | Anotar los recursos que necesita una clase o tarea, con enlace a Drive si hace falta. | 10:32 · 24:26 |
+| RF-10 | C | Crear tareas de distintos tipos: docencia, investigación, emails, tutorías, reuniones, exámenes, Campus… | 03:44 · 13:48 |
+| RF-11 | C | Cada tarea tiene título y una descripción de una línea. | 19:26 · 21:54 |
+| RF-12 | C | Cada tarea tiene un tiempo estimado. | 17:14 |
+| RF-13 | C | Cada tarea tiene una importancia que pone el profesor. | 19:06 |
+| RF-14 | Q | Cada tarea tiene fecha límite y un contador del tiempo que queda. Falta saber si la fecha es obligatoria. | 17:04 |
+| RF-15 | C | Avisar de las tareas que llevan mucho tiempo sin hacerse. | 18:41 |
+| RF-16 | C | Dividir una tarea en subtareas, y esas en otras, con varios niveles. | 20:01 · 21:34 |
+| RF-17 | C | Marcar tareas como terminadas. Al terminar una tarea, se marcan sus subtareas. | 22:06 · 22:43 |
+| RF-18 | C | Ver la lista de tareas hechas y archivar las que ya no sirven. | 22:16 · 22:20 |
+| RF-19 | C | Ver la agenda del día con las tareas en orden. | 02:56 |
+| RF-20 | C | Ver la lista de tareas sin colocar, ordenada por prioridad. | 16:42 |
+| RF-21 | C | Calcular la prioridad con el tiempo (cuánto lleva abierta y cuánto falta) y la importancia. | 19:06 |
+| RF-22 | C | Ayudar a encontrar un hueco libre para una tarea según su duración, sin pisar las clases. | 16:12 · 17:23 |
+| RF-23 | C | Añadir imprevistos (tutorías, reuniones) y recolocar lo que se ha movido. | 14:32 · 16:12 |
+| RF-24 | C | Si algo no cabe en la semana, pasarlo a la siguiente. | 15:20 |
 
 #### Requisitos no funcionales (cómo tiene que ser el sistema)
 
-| ID | Requisito | Minuto |
-| :--- | :--- | :--- |
-| RNF-01C | Que se lea rápido: textos de una línea. | 22:02 |
-| RNF-02C | Aplicación web para ordenador, móvil y tablet. | 13:16 |
-| RNF-03C | Que cada profesor pueda configurar su horario. | 07:04 |
-| RNF-04C | Sencillo y centrado en Informática. | 11:46 |
+| ID | | Requisito | Minuto |
+|-|:-:|-|-|
+| RNF-01 | C | Que se lea rápido: textos de una línea. | 22:02 |
+| RNF-02 | C | Aplicación web para ordenador, móvil y tablet. | 13:16 |
+| RNF-03 | C | Que cada profesor pueda configurar su horario. | 07:04 |
+| RNF-04 | C | Sencillo y centrado en Informática. | 11:46 |
 
 #### Reglas de negocio (normas que el sistema debe respetar)
 
-| ID | Regla | Minuto |
-| :--- | :--- | :--- |
-| RN-01C | En un día festivo no se planifica nada. | 05:17 |
-| RN-02C | En un día no lectivo se trabaja, pero no hay clases. | 01:43 |
-| RN-03C | Las clases son fijas: ninguna tarea puede ocupar su hora. | 07:23 |
-| RN-04C | Todo se planifica dentro del horario de trabajo del profesor. | 07:12 · 15:00 |
-| RN-05C | Las tareas de investigación siempre son fuera del aula. | 08:49 |
-| RN-06C | La importancia la decide el profesor. | 19:06 |
-| RN-07C | Si se termina una tarea, se terminan sus subtareas. | 22:43 |
-| RN-08C | Archivar una tarea no la borra. | 22:20 |
+| ID | | Regla | Minuto |
+|-|:-:|-|-|
+| RN-01 | C | En un día festivo no se planifica nada. | 05:17 |
+| RN-02 | C | En un día no lectivo se trabaja, pero no hay clases. | 01:43 |
+| RN-03 | C | Las clases son fijas: ninguna tarea puede ocupar su hora. | 07:23 |
+| RN-04 | C | Todo se planifica dentro del horario de trabajo del profesor. | 07:12 · 15:00 |
+| RN-05 | C | Las tareas de investigación siempre son fuera del aula. | 08:49 |
+| RN-06 | C | La importancia la decide el profesor. | 19:06 |
+| RN-07 | C | Si se termina una tarea, se terminan sus subtareas. | 22:43 |
+| RN-08 | C | Archivar una tarea no la borra. | 22:20 |
 
 ### 5.2. Modificados
 
@@ -384,7 +383,7 @@ No aplica: es la primera sesión.
 
 | Tarea | Responsable | Fecha límite |
 | :--- | :--- | :--- |
-| ☑ Transcribir la grabación de la sesión 1 | `Jose Luis de la Asunción` `Alejandra Cuesta` | 29/10 |
+| ☑ Transcribir la grabación de la sesión 1 | `José Luis de la Asunción` `Alejandra Cuesta` | 29/10 |
 | ☑ Modelo del dominio v1 en la pizarra | Todo el grupo | 04/11 |
 
 **Próxima sesión:** 12/11/2026 · 12:15 · Clase -1,14
@@ -392,6 +391,12 @@ No aplica: es la primera sesión.
 ---
 
 **Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](transcripts/sesion01.md)
+
+<div align="center">
+
+[⬅ Documentación](../README.md) &nbsp;·&nbsp; [🏠 Inicio](../../README.md) &nbsp;·&nbsp; [Sesión 02 ➡](sesion02.md)
+
+</div>
 
 ---
 
