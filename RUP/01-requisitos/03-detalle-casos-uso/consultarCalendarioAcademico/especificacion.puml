@@ -1,10 +1,11 @@
+
 @startuml consultarCalendarioAcademico
 
 skinparam linetype polyline
 
 state SESION_INICIADA
 state DIA_ABIERTO
-state CALENDARIO_ACADEMICO_ABIERTO_SALIDA as "CALENDARIO_ACADEMICO_ABIERTO"
+state CALENDARIO_ACADEMICO_ABIERTO
 
 SESION_INICIADA -[#green]-> consultarCalendarioAcademico
 note on link
@@ -18,49 +19,12 @@ end note
 
 state consultarCalendarioAcademico as "consultarCalendarioAcademico()" {
 
-    state c <<choice>>
-
-    [*] -[#green]-> c
-
-    c -[#green]-> [*]
+    [*] -[#green]-> [*]
     note on link
-    [existe CalendarioAcad con días disponibles]
-    <b>Sistema</b> presenta el curso del CalendarioAcad
-    <b>Sistema</b> muestra las fechas y tipos de Día
-    (lectivo, no lectivo, festivo) en orden cronológico
-    <b>Sistema</b> muestra el significado de cada tipo de Día
-    <b>Sistema</b> permite solicitar consultarDia() de un Día mostrado
-    <b>Sistema</b> permite solicitar abrirInicio()
-    <b>Sistema</b> permite solicitar actualizarCalendarioAcademico()
-    [si el Docente tiene rol de Admin]
-    end note
-
-    c -[#red]-> [*]
-    note on link
-    [no existe CalendarioAcad]
-    <b>Sistema</b> presenta: No hay un calendario académico definido.
-    <b>Sistema</b> permite solicitar abrirInicio()
-    end note
-
-    c -[#red]-> [*]
-    note on link
-    [existe CalendarioAcad sin días disponibles]
-    <b>Sistema</b> muestra el curso del CalendarioAcad
-    <b>Sistema</b> presenta: El calendario académico no tiene días disponibles.
-    <b>Sistema</b> permite solicitar abrirInicio()
-    <b>Sistema</b> permite solicitar actualizarCalendarioAcademico()
-    [si el Docente tiene rol de Admin]
+    <b>Sistema</b> muestra el calendario académico
     end note
 }
 
-consultarCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO_SALIDA
-note on link
-CalendarioAcad presentado, sin cambios
-end note
-
-consultarCalendarioAcademico -[#red]-> CALENDARIO_ACADEMICO_ABIERTO_SALIDA
-note on link
-Vista sin días disponibles, sin cambios
-end note
+consultarCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO
 
 @enduml
