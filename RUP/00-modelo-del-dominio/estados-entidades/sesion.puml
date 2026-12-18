@@ -6,7 +6,7 @@ state "EN CURSO" as EnCurso
 state "CANCELADA" as Cancelada
 state "IMPARTIDA" as Impartida
 
-[*] --> Programada : crearSesion()
+[*] --> Programada : crearSesionClase()
 Programada --> EnCurso : comenzarSesionClase()
 Programada --> Cancelada : [tipoDia = no lectivo]
 Programada --> Cancelada : cancelarSesionClase()

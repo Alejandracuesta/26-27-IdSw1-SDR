@@ -49,7 +49,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | [`actualizarPerfil()`](actualizarPerfil/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | [`eliminarPerfil()`](eliminarPerfil/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `editarAsignatura()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `consultarSesiones()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarSesionesClase()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `editarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ |
@@ -58,12 +58,12 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `terminarSesionClase()` | `Docente`, `Admin`, `Tiempo` | ⏳ |
 | `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `consultarSesion()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `crearSesion()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarSesionClase()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `crearSesionClase()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `alertarTarea()` | `Tiempo` | ⏳ |
 | `L2` | `iniciarJornada()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `comenzarSesionClase()` | `Tiempo` | ⏳ |
-| `L2` | `modificarSesion()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `modificarSesionClase()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `cerrarSesion()` | `Docente`, `Admin` | ⏳ |
 | `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ |
 | `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ |

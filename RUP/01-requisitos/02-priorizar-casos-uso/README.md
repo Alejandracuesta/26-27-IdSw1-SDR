@@ -44,7 +44,7 @@ La siguiente tabla recoge la clasificación vigente de los **47 casos de uso** e
 | | `actualizarCalendarioAcademico()` | `actualizarPerfil()` | |
 | | `consultarDocentes()` | `eliminarPerfil()` | |
 | | `eliminarDocente()` | `editarAsignatura()` | |
-| | `registrarDocente()` | `consultarSesiones()` | |
+| | `registrarDocente()` | `consultarSesionesClase()` | |
 | | | `editarTarea()` | |
 | | | `archivarTarea()` | |
 | | | `dividirTarea()` | |
@@ -53,12 +53,12 @@ La siguiente tabla recoge la clasificación vigente de los **47 casos de uso** e
 | | | `editarAgenda()` | |
 | | | `terminarSesionClase()` | |
 | | | `cancelarSesionClase()` | |
-| | | `consultarSesion()` | |
-| | | `crearSesion()` | |
+| | | `consultarSesionClase()` | |
+| | | `crearSesionClase()` | |
 | | | `alertarTarea()` | |
 | | | `iniciarJornada()` | |
 | | | `comenzarSesionClase()` | |
-| | | `modificarSesion()` | |
+| | | `modificarSesionClase()` | |
 | | | `cerrarSesion()` | |
 
 | Lote | Casos de uso |

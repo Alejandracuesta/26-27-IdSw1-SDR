@@ -9,10 +9,10 @@ rectangle "Docencia" {
     usecase "accederAsignatura()" as UC3
     usecase "editarAsignatura()" as UC4
     usecase "borrarAsignatura()" as UC5
-    usecase "consultarSesiones()" as UC6
-    usecase "consultarSesion()" as UC7
-    usecase "crearSesion()" as UC8
-    usecase "modificarSesion()" as UC9
+    usecase "consultarSesionesClase()" as UC6
+    usecase "consultarSesionClase()" as UC7
+    usecase "crearSesionClase()" as UC8
+    usecase "modificarSesionClase()" as UC9
     usecase "cancelarSesionClase()" as UC10
     usecase "terminarSesionClase()" as UC11
     usecase "comenzarSesionClase()" as UC12

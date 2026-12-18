@@ -84,10 +84,10 @@ Inventario de los **47 casos de uso** recogidos actualmente en los diagramas de 
 | **Docencia** | [`accederAsignatura()`](01-requisitos/03-detalle-casos-uso/accederAsignatura/README.md) | `Docente` | ✅ | ✅ | 🟡 | — |
 | **Docencia** | `editarAsignatura()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | [`borrarAsignatura()`](01-requisitos/03-detalle-casos-uso/borrarAsignatura/README.md) | `Docente` | ✅ | ✅ | 🟡 | — |
-| **Docencia** | `consultarSesiones()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `consultarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `crearSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | `modificarSesion()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `consultarSesionesClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `consultarSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `crearSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Docencia** | `modificarSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `cancelarSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `terminarSesionClase()` | `Docente`, `Tiempo` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `comenzarSesionClase()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
