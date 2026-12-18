@@ -15,7 +15,7 @@
 
 </div>
 
-## Modelo del domino
+## Modelo del dominio
 
 <div align="center">
 
