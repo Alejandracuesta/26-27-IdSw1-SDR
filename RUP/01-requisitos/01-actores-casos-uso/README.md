@@ -12,7 +12,7 @@
 
 </div>
 
-Catálogo de actores, casos de uso agrupados por bloque funcional (**50 casos de uso**) y diagramas de contexto de `Docente` y `Admin`.
+Catálogo de actores, casos de uso agrupados por bloque funcional (**47 casos de uso**) y diagramas de contexto de `Docente` y `Admin`.
 
 ## Actores
 
@@ -20,8 +20,8 @@ Catálogo de actores, casos de uso agrupados por bloque funcional (**50 casos de
 |-|-|
 | **`No Registrado`** | El usuario antes de tener sesión o cuenta activa: puede registrarse (`registrarDocente()`) e iniciar sesión (`iniciarSesion()`). |
 | **`Docente`** | El profesor en su uso diario: gestiona su perfil, consulta su agenda/calendario/jornada, organiza sus asignaturas y sesiones, y crea, planifica o divide tareas y recursos. |
-| **`Admin`** | Hereda de `Docente` (`Admin --|> Docente`) y añade la administración del calendario académico y de los días (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()`) y de los docentes (`consultarDocentes()`, `eliminarDocente()`). |
-| **`Tiempo`** | Actor temporal que dispara acciones automáticas por el paso del tiempo, sin intervención manual (`iniciarJornada()`, `terminarJornada()`, `definirDia()`, `comenzarSesion()`, `finalizarSesion()`, `alertarTarea()`). |
+| **`Admin`** | Hereda de `Docente` (`Admin --|> Docente`) y añade la administración del calendario académico, incluido el tipo de cada día (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`) y de los docentes (`consultarDocentes()`, `eliminarDocente()`). |
+| **`Tiempo`** | Actor temporal que dispara acciones automáticas por el paso del tiempo, sin intervención manual (`terminarJornada()`, `comenzarSesionClase()`, `terminarSesionClase()`, `alertarTarea()`). |
 
 ## Diagramas de casos de uso
 
@@ -41,7 +41,7 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 ### Bloque Tiempo
 
-15 casos de uso: gestión de `Agenda`, `Jornada`, `CalendarioAcad` y `Dia`.
+12 casos de uso: gestión de `Agenda`, `Jornada` y `CalendarioAcademico`.
 
 <div align="center">
 
@@ -91,7 +91,7 @@ Modelan los estados de disponibilidad de casos de uso de cada actor (independien
 
 ### Admin
 
-Hereda todo lo del `Docente` y añade `definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`, `actualizarDia()` y el estado `DOCENTES_ABIERTO` (`consultarDocentes()`, `eliminarDocente()`).
+Hereda todo lo del `Docente` y añade `definirCalendarioAcademico()`, `actualizarCalendarioAcademico()` y el estado `DOCENTES_ABIERTO` (`consultarDocentes()`, `eliminarDocente()`).
 
 <div align="center">
 
@@ -101,7 +101,7 @@ Hereda todo lo del `Docente` y añade `definirCalendarioAcademico()`, `actualiza
 
 </div>
 
-Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_ABIERTA` · `CALENDARIO_ACADEMICO_ABIERTO` · `DIA_ABIERTO` · `ASIGNATURAS_ABIERTA` · `ASIGNATURA_ABIERTA` · `SESIONES_ABIERTA` · `SESION_ABIERTA` · `TAREAS_ABIERTA` · `TAREA_ABIERTA` · `RECURSOS_ABIERTO` · `RECURSO_ABIERTO` · `JORNADA_ABIERTA` · `PERFIL_ABIERTO` · `DOCENTES_ABIERTO` (solo Admin).
+Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_ABIERTA` · `CALENDARIO_ACADEMICO_ABIERTO` · `ASIGNATURAS_ABIERTA` · `ASIGNATURA_ABIERTA` · `SESIONES_ABIERTA` · `SESION_ABIERTA` · `TAREAS_ABIERTA` · `TAREA_ABIERTA` · `RECURSOS_ABIERTO` · `RECURSO_ABIERTO` · `JORNADA_ABIERTA` · `PERFIL_ABIERTO` · `DOCENTES_ABIERTO` (solo Admin).
 
 ## Nomenclatura y criterios
 

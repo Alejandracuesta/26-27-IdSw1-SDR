@@ -1,72 +1,44 @@
 @startuml diagramaDeClases
-title Diagrama de clases · v6
+title Diagrama de clases · v7
 skinparam classAttributeIconSize 0
 skinparam packageStyle rectangle
 hide empty members
 hide circle
 left to right direction
 
-' =========================================================
-'  PERFIL Y TIEMPO
-' =========================================================
-package "Perfil y Tiempo" as P_Perfil {
-
+package "Perfil y Tiempo" {
   class Docente
-
   class Agenda
-
-
-  class "Calendario Acad." as CalendarioAcad
-
-  class "Día" as Dia
-
+  class CalendarioAcademico
   class Jornada
 }
 
-' =========================================================
-'  DOCENCIA
-' =========================================================
-package "Docencia" as P_Docencia {
-
+package "Docencia" {
   class Asignatura
-
-  class "Sesión" as Sesion
+  class Sesión
 }
 
-' =========================================================
-'  TAREA
-' =========================================================
-package "Tarea" as P_Tarea {
-
+package "Actividades" {
   class Tarea
-
   class Recurso
 }
 
-' =========================================================
-'  RELACIONES
-' =========================================================
+Docente -- CalendarioAcademico : sigue >
+Docente -- Agenda : consulta >
+Docente -- Jornada : cumple >
+CalendarioAcademico -- Agenda : se ajusta a <
+Jornada -- Agenda : organiza <
 
-' --- Perfil y Tiempo ---
-Docente -- Agenda : consulta
-Docente -- CalendarioAcad : sigue
-Docente -- Jornada : cumple
-Agenda -- Dia : muestra
-CalendarioAcad -- Dia : tiene
-Jornada --> Dia : está
+Docente -- Asignatura : imparte >
+Asignatura -- Sesión : se divide en >
+Asignatura -- Tarea : conlleva >
 
-' --- Docencia ---
-Docente -- Asignatura : imparte
-Asignatura -- Sesion : se divide
-Asignatura -- Tarea : conlleva
+Docente -- Tarea : realiza >
+Agenda -- Tarea : se planifica en <
+Agenda -- Sesión : se programa en <
+Tarea -- Recurso : tiene >
+Sesión -- Recurso : necesita >
+Tarea -- Tarea : se divide en >
+Tarea -- Tarea : precede a >
 
-' --- Tarea ---
-Docente -- Tarea : realiza
-Dia -- Tarea : se planifica en
-Dia -- Sesion : tiene
-Tarea -- Recurso : tiene
-Sesion -- Recurso : necesita
-Tarea -- Tarea : sub
-Tarea --> Tarea : prec.
-
-@enduml
+@enduml

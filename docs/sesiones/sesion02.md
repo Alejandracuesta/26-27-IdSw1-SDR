@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](transcripts/sesion02.md) ] · [Sesion 03](sesion03.md) · [Reunión 01](reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · **Sesion 02** [ [Transcript](../transcripts/sesion02.md) ] · [Sesion 03](sesion03.md) · [Reunión 01](../reuniones/reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -16,7 +16,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta y Alejandro de la Peña|
 | **Duración** | 12:15 – 12:40 |
-| **Grabación** | Sí  · [transcript](transcripts/sesion02.md) |
+| **Grabación** | Sí  · [transcript](../transcripts/sesion02.md) |
 
 </div>
 
@@ -298,7 +298,7 @@ En esta sesión enseñamos el modelo v1 (sesión 1). Con lo hablado en las dos s
 
 ---
 
-**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](transcripts/sesion01.md)).
+**Fuentes de esta sesión:** grabación de la reunión del 12/11/2026 ([transcript sesión 02](../transcripts/sesion02.md)) · transcripción anterior ([transcript sesión 01](../transcripts/sesion01.md)).
 
 ---
 

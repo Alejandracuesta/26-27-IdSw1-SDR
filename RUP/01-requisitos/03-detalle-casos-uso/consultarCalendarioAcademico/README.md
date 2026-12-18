@@ -37,13 +37,13 @@ Especificación del caso de uso `consultarCalendarioAcademico()` (lote `L1`, est
 
 ## Notas de diseño y trazabilidad
 
-- **Correspondencia con los diagramas de contexto**: acceso a `CALENDARIO_ACADEMICO_ABIERTO` desde `SESION_INICIADA` o `DIA_ABIERTO`.
-- **Información presentada**: curso del `CalendarioAcad`, fechas y tipos de `Día` (lectivo, no lectivo o festivo), conforme a `RF-01` y al modelo del dominio.
+- **Correspondencia con los diagramas de contexto**: acceso a `CALENDARIO_ACADEMICO_ABIERTO` desde `SESION_INICIADA` o `AGENDA_ABIERTA`.
+- **Información presentada**: curso del `CalendarioAcademico`, fechas y su `tipoDia` (lectivo, no lectivo o festivo), conforme a `RF-01` y al modelo del dominio.
 - **Alcance**: el sistema muestra el calendario académico sin modificarlo. No se modelan las operaciones posteriores ni flujos alternativos específicos. El prototipado queda fuera del alcance de esta revisión.
 
 ## Referencias
 
-- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA` / `DIA_ABIERTO` --> `CALENDARIO_ACADEMICO_ABIERTO` : `consultarCalendarioAcademico()`.
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA` / `AGENDA_ABIERTA` --> `CALENDARIO_ACADEMICO_ABIERTO` : `consultarCalendarioAcademico()`.
 - [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — mismas transiciones de consulta.
 - [`actoresCasosUsoTiempo.puml`](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml) — bloque `Tiempo`, generalización `Admin` → `Docente`.
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — lote `L1`.
@@ -56,4 +56,4 @@ Especificación del caso de uso `consultarCalendarioAcademico()` (lote `L1`, est
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>

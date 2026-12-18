@@ -1,7 +1,7 @@
 @startsalt consultarJornada-wireframe
 {
     {<b>Planificador docente · Jornada</b> | [Inicio]}
-    { [Actualizar jornada] | [Terminar jornada] }
+    { [Iniciar jornada] | [Actualizar jornada] | [Terminar jornada] }
     ====
     <b>Jornada de hoy</b>
     {

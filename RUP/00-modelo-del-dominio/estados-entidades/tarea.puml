@@ -8,8 +8,8 @@ state "TAREA ACTIVA" as Activa {
     state "TAREA NO TERMINADA" as NoTerminada
 
     [*] --> NoPlanificada
-    NoPlanificada --> Planificada : PlanificarTarea()
-    Planificada --> Planificada : EditarTarea()
+    NoPlanificada --> Planificada : planificarTarea()
+    Planificada --> Planificada : editarTarea()
     Planificada --> EnCurso
     EnCurso --> NoTerminada
     NoTerminada --> Planificada
@@ -19,9 +19,9 @@ state "TAREA ACTIVA" as Activa {
 state "TAREA COMPLETADA" as Completada
 state "TAREA ARCHIVADA" as Archivada
 
-[*] --> Activa : CREAR TAREA()
-EnCurso --> Completada : CompletarTarea()
-Activa --> Archivada : ArchivarTarea()
+[*] --> Activa : crearTarea()
+EnCurso --> Completada : completarTarea()
+Activa --> Archivada : archivarTarea()
 Completada --> [*]
 Archivada --> [*]
 @enduml

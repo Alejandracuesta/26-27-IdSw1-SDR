@@ -1,0 +1,40 @@
+@startuml diaDelDocente
+title Un día normal del docente
+hide footbox
+skinparam sequenceMessageAlign center
+
+actor Docente
+participant Planificador
+actor Tiempo
+
+Docente -> Planificador : iniciarSesion()
+Planificador --> Docente : inicio
+
+Docente -> Planificador : consultarAgenda()
+Planificador --> Docente : sesiones de clase y tareas del día, en orden
+
+Docente -> Planificador : consultarJornada()
+Planificador --> Docente : hora de inicio y fin de la jornada
+Docente -> Planificador : iniciarJornada()
+
+loop durante la jornada
+  alt sesión de clase
+    Docente -> Planificador : comenzarSesionClase()
+    Docente -> Planificador : terminarSesionClase()
+  else tarea
+    Docente -> Planificador : abrirTarea()
+    Docente -> Planificador : completarTarea()
+  end
+  opt imprevisto (tutoría, reunión)
+    Docente -> Planificador : crearTarea()
+    Docente -> Planificador : planificarTarea()
+    Planificador --> Docente : la tarea afectada vuelve a planificarse
+  end
+end
+
+Tiempo -> Planificador : alertarTarea()
+Planificador --> Docente : aviso de tareas sin hacer desde hace tiempo
+
+Tiempo -> Planificador : terminarJornada()
+Docente -> Planificador : cerrarSesion()
+@enduml

@@ -12,7 +12,7 @@
     <text x="108" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#1F4E8C">Modelo v6</text>
 
     <rect x="170" y="266" width="146" height="28" rx="14" fill="#E1F3E4" stroke="#2E6B34" stroke-opacity="0.35"/>
-    <text x="243" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#2E6B34">50 casos de uso</text>
+    <text x="243" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#2E6B34">47 casos de uso</text>
 
     <rect x="326" y="266" width="108" height="28" rx="14" fill="#FFEFD2" stroke="#8A5A00" stroke-opacity="0.35"/>
     <text x="380" y="285" font-size="13" font-weight="600" text-anchor="middle" fill="#8A5A00">3 sesiones</text>

@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** [ [Sesion 01](sesiones/sesion01.md) · [Sesion 02](sesiones/sesion02.md) · [Sesion 03](sesiones/sesion03.md) · [Reunión 01](sesiones/reunion01.md) · [Uso de IA](../AI-uso.md) ]</sub>
+<sub>[Inicio](../README.md) · [Estructura](../ESTRUCTURA.md) · [RUP](../RUP/README.md) · **Documentación** [ [Sesion 01](sesiones/sesion01.md) · [Sesion 02](sesiones/sesion02.md) · [Sesion 03](sesiones/sesion03.md) · [Reunión 01](reuniones/reunion01.md) · [Uso de IA](../AI-uso.md) ]</sub>
 
 </div>
 
@@ -18,15 +18,15 @@ Material de trabajo y registro del proyecto que acompaña a los artefactos de in
 
 | Sesión | Fecha | Duración | Resumen | Acta | Transcripción |
 |:-:|-|:-:|-|:-:|:-:|
-| **01** | 27/10/2026 | 25:40 | Toma inicial de requisitos: calendario, jornada, clases, tareas, subtareas, prioridades e imprevistos | [📄 Leer](sesiones/sesion01.md) | [🎙️ Leer](sesiones/transcripts/sesion01.md) |
-| **02** | 12/11/2026 | 18:59 | Resolución de dudas y validación del primer modelo: investigador, subtareas en orden o en paralelo, tareas cortadas, exámenes y tutorías | [📄 Leer](sesiones/sesion02.md) | [🎙️ Leer](sesiones/transcripts/sesion02.md) |
-| **03** | 15/12/2026 | 08:00 | Revisión del estado del proyecto: modelo del dominio v6, casos de uso, diagramas de contexto y priorización. El cliente no pide cambios y se pasa a detallar | [📄 Leer](sesiones/sesion03.md) | [🎙️ Leer](sesiones/transcripts/sesion03.md) |
+| **01** | 27/10/2026 | 25:40 | Toma inicial de requisitos: calendario, jornada, clases, tareas, subtareas, prioridades e imprevistos | [📄 Leer](sesiones/sesion01.md) | [🎙️ Leer](transcripts/sesion01.md) |
+| **02** | 12/11/2026 | 18:59 | Resolución de dudas y validación del primer modelo: investigador, subtareas en orden o en paralelo, tareas cortadas, exámenes y tutorías | [📄 Leer](sesiones/sesion02.md) | [🎙️ Leer](transcripts/sesion02.md) |
+| **03** | 15/12/2026 | 08:00 | Revisión del estado del proyecto: modelo del dominio v6, casos de uso, diagramas de contexto y priorización. El cliente no pide cambios y se pasa a detallar | [📄 Leer](sesiones/sesion03.md) | [🎙️ Leer](transcripts/sesion03.md) |
 
 ## Reuniones con el profesor
 
 | Reunión | Fecha | Duración | Resumen | Acta | Transcripción |
 |:-:|-|:-:|-|:-:|:-:|
-| **01** | 17/12/2026 | 01:16:18 | Revisión del repositorio, modelo del dominio, diagramas de estados, contexto y detalle de casos de uso con el profesor Manuel Masías | [📄 Leer](sesiones/reunion01.md) | [🎙️ Leer](sesiones/transcripts/reunion01.md) |
+| **01** | 17/12/2026 | 01:16:18 | Revisión del repositorio, modelo del dominio, diagramas de estados, contexto y detalle de casos de uso con el profesor Manuel Masías | [📄 Leer](reuniones/reunion01.md) | [🎙️ Leer](transcripts/reunion01.md) |
 
 ## Plantilla y convenciones
 

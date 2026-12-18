@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · **Sesion 03** [ [Transcript](transcripts/sesion03.md) ] · [Reunión 01](reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · **Sesion 03** [ [Transcript](../transcripts/sesion03.md) ] · [Reunión 01](../reuniones/reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -16,7 +16,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandro De La Peña |
 | **Duración** | 00:08:00 (grabación) |
-| **Grabación** | Sí · [transcript](transcripts/sesion03.md) |
+| **Grabación** | Sí · [transcript](../transcripts/sesion03.md) |
 
 </div>
 
@@ -221,7 +221,7 @@ En esta sesión enseñamos el trabajo hecho desde la sesión 2. Todos los diagra
 
 ---
 
-**Fuentes de esta sesión:** grabación de la reunión del 15/12/2026 ([transcript sesión 03](transcripts/sesion03.md)) · actas anteriores ([sesión 01](sesion01.md) · [sesión 02](sesion02.md)) · historial del repositorio desde el 12/11/2026.
+**Fuentes de esta sesión:** grabación de la reunión del 15/12/2026 ([transcript sesión 03](../transcripts/sesion03.md)) · actas anteriores ([sesión 01](sesion01.md) · [sesión 02](sesion02.md)) · historial del repositorio desde el 12/11/2026.
 
 ---
 

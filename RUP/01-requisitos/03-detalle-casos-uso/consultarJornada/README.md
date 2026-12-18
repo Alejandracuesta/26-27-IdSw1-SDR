@@ -52,7 +52,7 @@ Especificación y prototipado del caso de uso `consultarJornada()` (lote `L1`, e
 | 1 | El `Docente` solicita consultar la jornada desde `SESION_INICIADA`. |
 | 2 | El sistema presenta la `Jornada` del `Día` actual: fecha, tipo de `Día` (lectivo, no lectivo o festivo), hora de inicio y hora de fin. |
 | 3 | El sistema presenta la planificación del `Día` actual dentro de la `Jornada`: las `Sesiones` y `Tareas` planificadas, en orden horario. |
-| 4 | El sistema permite solicitar `actualizarJornada()`, `terminarJornada()` y `abrirInicio()`. La consulta finaliza en `JORNADA_ABIERTA`, sin cambios. |
+| 4 | El sistema permite solicitar `iniciarJornada()`, `actualizarJornada()`, `terminarJornada()` y `abrirInicio()`. La consulta finaliza en `JORNADA_ABIERTA`, sin cambios. |
 
 ### Flujos alternativos y excepciones
 
@@ -62,13 +62,13 @@ La especificación no recoge flujos alternativos: es una consulta sin datos de e
 
 - **Reglas aplicadas**: `RF-03` (cada profesor tiene su horario de trabajo de cada día) da la hora de inicio y fin de la `Jornada`; `RF-19` (ver la agenda del día con las tareas en orden) da el orden horario de la planificación; `RN-04C` (todo se planifica dentro del horario de trabajo) explica que solo se muestre lo que cae dentro de la `Jornada`; `RF-26` justifica que cada `Tarea` indique si es de docencia o de investigación.
 - **Estados implicados**: `SESION_INICIADA` como origen y `JORNADA_ABIERTA` como salida.
-- **Correspondencia con el wireframe**: los botones son las transiciones salientes de `JORNADA_ABIERTA` en los diagramas de contexto: `Inicio` → `abrirInicio()`, `Actualizar jornada` → `actualizarJornada()` y `Terminar jornada` → `terminarJornada()`. Las `Sesiones` y `Tareas` se muestran solo como consulta; no se ofrece abrirlas desde aquí porque el diagrama de contexto no tiene esas transiciones desde `JORNADA_ABIERTA`.
+- **Correspondencia con el wireframe**: los botones son las transiciones salientes de `JORNADA_ABIERTA` en los diagramas de contexto: `Inicio` → `abrirInicio()`, `Iniciar jornada` → `iniciarJornada()` (lo lanza el `Docente`, no el `Tiempo`), `Actualizar jornada` → `actualizarJornada()` y `Terminar jornada` → `terminarJornada()`. Las `Sesiones` y `Tareas` se muestran solo como consulta; no se ofrece abrirlas desde aquí porque el diagrama de contexto no tiene esas transiciones desde `JORNADA_ABIERTA`.
 - **Modelo del dominio**: `Jornada` tiene `horaInicio` y `horaFin` y está en un `Día` (`Jornada --> Dia : está`); el `Docente` cumple la `Jornada`. El tipo de `Día` sale del `CalendarioAcad`.
 - **Decisiones pendientes de validación**: no se especifica qué mostrar si el `Día` actual no tiene `Jornada` definida (por ejemplo, un festivo o un día sin horario) ni si la jornada ya se ha terminado. Las fechas, horas, sesiones y tareas del wireframe son de ejemplo.
 
 ## Referencias
 
-- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()` y salidas `abrirInicio()`, `actualizarJornada()`, `terminarJornada()`.
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()` y salidas `abrirInicio()`, `iniciarJornada()`, `actualizarJornada()`, `terminarJornada()`.
 - [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — mismas transiciones.
 - [`actoresCasosUsoTiempo.puml`](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml) — bloque `Tiempo`, generalización `Admin` → `Docente`.
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — lote `L1`.

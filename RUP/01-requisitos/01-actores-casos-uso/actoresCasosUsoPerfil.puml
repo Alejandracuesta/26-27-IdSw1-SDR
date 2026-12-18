@@ -15,18 +15,18 @@ rectangle "Perfil" {
     usecase "eliminarDocente()" as UC9
 }
 ' Relaciones del No Registrado
-NR --> UC1
-NR --> UC2
+NR -- UC1
+NR -- UC2
 ' Relaciones del Docente
-D --> UC2
-D --> UC3
-D --> UC4
-D --> UC5
-D --> UC6
-D --> UC7
+D -- UC2
+D -- UC3
+D -- UC4
+D -- UC5
+D -- UC6
+D -- UC7
 ' Generalización del Administrador
 A --|> D
 ' Relaciones del Administrador
-A --> UC8
-A --> UC9
+A -- UC8
+A -- UC9
 @enduml

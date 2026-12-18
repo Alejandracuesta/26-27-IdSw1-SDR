@@ -12,7 +12,7 @@
 
 </div>
 
-Resultado preliminar de la priorización de los **50 casos de uso** del planificador docente (estado: 🟡 en curso, pendiente de cierre), trabajada en grupo durante la disciplina de requisitos de RUP. Los casos se organizan en cuatro lotes (`L0`–`L3`) para orientar el trabajo posterior de especificación y prototipado, teniendo en cuenta su importancia y sus dependencias.
+Resultado preliminar de la priorización de los **47 casos de uso** del planificador docente (estado: 🟡 en curso, pendiente de cierre), trabajada en grupo durante la disciplina de requisitos de RUP. Los casos se organizan en cuatro lotes (`L0`–`L3`) para orientar el trabajo posterior de especificación y prototipado, teniendo en cuenta su importancia y sus dependencias.
 
 ## Criterios de priorización
 
@@ -29,7 +29,7 @@ El lote `L0` se establecen como testeo, no como requisito previo de `L1`. Por ej
 
 ## Priorización por lotes
 
-La siguiente tabla recoge la clasificación vigente de los **50 casos de uso** en los cuatro lotes de prioridad, alineada con el catálogo de [`01-actores-casos-uso/`](../01-actores-casos-uso/README.md).
+La siguiente tabla recoge la clasificación vigente de los **47 casos de uso** en los cuatro lotes de prioridad, alineada con el catálogo de [`01-actores-casos-uso/`](../01-actores-casos-uso/README.md).
 
 | **`L0`** · Lote de calibración | **`L1`** · Casos raíz | **`L2`** · Dependen de `L1` | **`L3`** · Dependen de `L2` |
 |-|-|-|-|
@@ -50,27 +50,24 @@ La siguiente tabla recoge la clasificación vigente de los **50 casos de uso** e
 | | | `dividirTarea()` | |
 | | | `completarTarea()` | |
 | | | `consultarRecursos()` | |
-| | | `consultarDia()` | |
 | | | `editarAgenda()` | |
-| | | `finalizarSesion()` | |
-| | | `cancelarSesion()` | |
+| | | `terminarSesionClase()` | |
+| | | `cancelarSesionClase()` | |
 | | | `consultarSesion()` | |
 | | | `crearSesion()` | |
-| | | `actualizarDia()` | |
 | | | `alertarTarea()` | |
 | | | `iniciarJornada()` | |
-| | | `comenzarSesion()` | |
+| | | `comenzarSesionClase()` | |
 | | | `modificarSesion()` | |
 | | | `cerrarSesion()` | |
-| | | `definirDia()` | |
 
 | Lote | Casos de uso |
 |:-:|-:|
 | `L0` | 4 |
 | `L1` | 12 |
-| `L2` | 30 |
+| `L2` | 27 |
 | `L3` | 4 |
-| **Total** | **50** |
+| **Total** | **47** |
 
 <details>
 <summary><b>Pizarra original</b></summary>

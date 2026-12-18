@@ -8,7 +8,6 @@ state SESION_INICIADA
 state AGENDAS_ABIERTA
 state AGENDA_ABIERTA
 state CALENDARIO_ACADEMICO_ABIERTO
-state DIA_ABIERTO
 state ASIGNATURAS_ABIERTA
 state ASIGNATURA_ABIERTA
 state SESIONES_ABIERTA
@@ -28,7 +27,7 @@ SESION_CERRADA --> SESION_CERRADA : iniciarSesion()
 SESION_CERRADA --> SESION_INICIADA : iniciarSesion()
 SESION_INICIADA --> SESION_CERRADA : cerrarSesion()
 
-' === Flujo de agendas y dia ===
+' === Flujo de agendas ===
 SESION_INICIADA --> AGENDAS_ABIERTA : consultarAgendas()
 AGENDAS_ABIERTA --> SESION_INICIADA : abrirInicio()
 AGENDAS_ABIERTA --> AGENDAS_ABIERTA : eliminarAgenda()
@@ -37,16 +36,14 @@ AGENDAS_ABIERTA --> AGENDA_ABIERTA : crearAgenda()\nconsultarAgenda()
 AGENDA_ABIERTA --> AGENDAS_ABIERTA : consultarAgendas()\neliminarAgenda()
 AGENDA_ABIERTA --> AGENDA_ABIERTA : editarAgenda()
 
-AGENDA_ABIERTA --> DIA_ABIERTO : consultarDia()
-DIA_ABIERTO --> AGENDA_ABIERTA : consultarAgenda()
 
 ' === Flujo de calendario academico ===
 SESION_INICIADA --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendarioAcademico()\ndefinirCalendarioAcademico()
 CALENDARIO_ACADEMICO_ABIERTO --> SESION_INICIADA : abrirInicio()
 CALENDARIO_ACADEMICO_ABIERTO --> CALENDARIO_ACADEMICO_ABIERTO : actualizarCalendarioAcademico()
 
-CALENDARIO_ACADEMICO_ABIERTO --> DIA_ABIERTO : consultarDia()
-DIA_ABIERTO --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendarioAcademico()
+CALENDARIO_ACADEMICO_ABIERTO --> AGENDA_ABIERTA : consultarAgenda()
+AGENDA_ABIERTA --> CALENDARIO_ACADEMICO_ABIERTO : consultarCalendarioAcademico()
 
 ' === Flujo de asignaturas y sesiones ===
 SESION_INICIADA --> ASIGNATURAS_ABIERTA : accederAsignaturas()
@@ -60,18 +57,17 @@ ASIGNATURA_ABIERTA --> ASIGNATURA_ABIERTA : editarAsignatura()
 
 ASIGNATURA_ABIERTA --> SESIONES_ABIERTA : consultarSesiones()
 SESIONES_ABIERTA --> ASIGNATURA_ABIERTA : accederAsignatura()
-SESIONES_ABIERTA --> SESIONES_ABIERTA : finalizarSesion()\ncancelarSesion()
+SESIONES_ABIERTA --> SESIONES_ABIERTA : terminarSesionClase()\ncancelarSesionClase()
 
 
 SESIONES_ABIERTA --> SESION_ABIERTA : consultarSesion()\ncrearSesion()
 SESION_ABIERTA --> SESIONES_ABIERTA : consultarSesiones()
 
-' === Conexion entre dia, sesion y tareas ===
-DIA_ABIERTO --> SESION_ABIERTA : consultarSesion()
-SESION_ABIERTA --> DIA_ABIERTO : consultarDia()
-DIA_ABIERTO --> DIA_ABIERTO : actualizarDia()
+' === Conexion entre agenda, sesion y tareas ===
+AGENDA_ABIERTA --> SESION_ABIERTA : consultarSesion()
+SESION_ABIERTA --> AGENDA_ABIERTA : consultarAgenda()
 
-SESION_ABIERTA --> SESION_ABIERTA : finalizarSesion()\ncancelarSesion()\nmodificarSesion()
+SESION_ABIERTA --> SESION_ABIERTA : terminarSesionClase()\ncancelarSesionClase()\nmodificarSesion()
 
 ' === Flujo de tareas y recursos ===
 SESION_INICIADA --> TAREAS_ABIERTA : abrirTareas()
@@ -85,8 +81,8 @@ SESION_INICIADA --> TAREA_ABIERTA : abrirTarea()
 
 
 ASIGNATURA_ABIERTA --> TAREA_ABIERTA : crearTarea()
-TAREA_ABIERTA --> DIA_ABIERTO : consultarDia()
-DIA_ABIERTO --> TAREA_ABIERTA : abrirTarea()
+TAREA_ABIERTA --> AGENDA_ABIERTA : consultarAgenda()
+AGENDA_ABIERTA --> TAREA_ABIERTA : abrirTarea()
 
 TAREA_ABIERTA --> TAREA_ABIERTA : editarTarea()\ncompletarTarea()\ndividirTarea()\narchivarTarea()\nplanificarTarea()
 
@@ -102,7 +98,7 @@ RECURSO_ABIERTO --> RECURSO_ABIERTO : editarRecurso()
 ' === Flujo de jornada ===
 SESION_INICIADA --> JORNADA_ABIERTA : consultarJornada()
 JORNADA_ABIERTA --> SESION_INICIADA : abrirInicio()
-JORNADA_ABIERTA --> JORNADA_ABIERTA : terminarJornada()\nactualizarJornada()
+JORNADA_ABIERTA --> JORNADA_ABIERTA : iniciarJornada()\nterminarJornada()\nactualizarJornada()
 
 ' === Flujo de perfil ===
 SESION_INICIADA --> PERFIL_ABIERTO : abrirPerfil()

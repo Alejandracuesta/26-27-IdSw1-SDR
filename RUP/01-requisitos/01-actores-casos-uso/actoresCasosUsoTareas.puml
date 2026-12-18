@@ -20,21 +20,21 @@ rectangle "Tareas" {
     usecase "alertarTarea()" as UC14
 }
 ' Relaciones del Docente
-D --> UC1
-D --> UC2
-D --> UC3
-D --> UC4
-D --> UC5
-D --> UC6
-D --> UC7
-D --> UC8
-D --> UC9
-D --> UC10
-D --> UC11
-D --> UC12
-D --> UC13
+D -- UC1
+D -- UC2
+D -- UC3
+D -- UC4
+D -- UC5
+D -- UC6
+D -- UC7
+D -- UC8
+D -- UC9
+D -- UC10
+D -- UC11
+D -- UC12
+D -- UC13
 ' Generalización del Administrador
 A --|> D
 ' Relaciones del Tiempo
-T --> UC14
+T -- UC14
 @enduml

@@ -55,19 +55,16 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ | — |
 | `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ | — |
 | `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `consultarDia()` | `Docente`, `Admin` | 🟡 | [Ver detalle](consultarDia/README.md) |
 | `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `finalizarSesion()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
-| `L2` | `cancelarSesion()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `terminarSesionClase()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
+| `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ | — |
 | `L2` | `consultarSesion()` | `Docente`, `Admin` | ⏳ | — |
 | `L2` | `crearSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `actualizarDia()` | `Admin` | 🟡 | [Ver detalle](actualizarDia/README.md) |
 | `L2` | `alertarTarea()` | `Tiempo` | ⏳ | — |
-| `L2` | `iniciarJornada()` | `Tiempo` | ⏳ | — |
-| `L2` | `comenzarSesion()` | `Tiempo` | ⏳ | — |
+| `L2` | `iniciarJornada()` | `Docente`, `Admin` | ⏳ | — |
+| `L2` | `comenzarSesionClase()` | `Tiempo` | ⏳ | — |
 | `L2` | `modificarSesion()` | `Docente`, `Admin` | ⏳ | — |
 | `L2` | `cerrarSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `definirDia()` | `Tiempo` | 🟡 | [Ver detalle](definirDia/README.md) |
 | `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 | `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ | — |
 | `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ | — |
@@ -75,7 +72,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 
 </div>
 
-**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **8 completados**, **11 en curso** y **31 pendientes** de 50.
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **7 completados**, **9 en curso** y **31 pendientes** de 47.
 
 ## Estructura por caso de uso
 

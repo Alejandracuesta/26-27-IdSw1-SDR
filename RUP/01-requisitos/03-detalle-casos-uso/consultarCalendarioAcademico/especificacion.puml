@@ -4,7 +4,7 @@
 skinparam linetype polyline
 
 state SESION_INICIADA
-state DIA_ABIERTO
+state AGENDA_ABIERTA
 state CALENDARIO_ACADEMICO_ABIERTO
 
 SESION_INICIADA -[#green]-> consultarCalendarioAcademico
@@ -12,7 +12,7 @@ note on link
 <b>Docente</b> solicita consultar calendario académico
 end note
 
-DIA_ABIERTO -[#green]-> consultarCalendarioAcademico
+AGENDA_ABIERTA -[#green]-> consultarCalendarioAcademico
 note on link
 <b>Docente</b> solicita consultar calendario académico
 end note
@@ -27,4 +27,4 @@ state consultarCalendarioAcademico as "consultarCalendarioAcademico()" {
 
 consultarCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO
 
-@enduml
+@enduml

@@ -48,7 +48,7 @@
     <text x="563.4" y="182" font-size="14" font-weight="700" text-anchor="middle" fill="#E6EAF0">casos de uso</text>
     <rect x="523.4" y="196" width="80" height="22" rx="11" fill="#173323"/>
     <text x="563.4" y="211" font-size="11.5" font-weight="600" text-anchor="middle" fill="#9AD3A3">hecho</text>
-    <text x="563.4" y="240" font-size="12" text-anchor="middle" fill="#93A0B3">50 CdU · contextos</text>
+    <text x="563.4" y="240" font-size="12" text-anchor="middle" fill="#93A0B3">47 CdU · contextos</text>
 
     <!-- 5. Priorizar -->
     <circle cx="716.6" cy="124" r="18" fill="#173323" stroke="#9AD3A3" stroke-width="2.5"/>

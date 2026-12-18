@@ -13,25 +13,25 @@ rectangle "Docencia" {
     usecase "consultarSesion()" as UC7
     usecase "crearSesion()" as UC8
     usecase "modificarSesion()" as UC9
-    usecase "cancelarSesion()" as UC10
-    usecase "finalizarSesion()" as UC11
-    usecase "comenzarSesion()" as UC12
+    usecase "cancelarSesionClase()" as UC10
+    usecase "terminarSesionClase()" as UC11
+    usecase "comenzarSesionClase()" as UC12
 }
 ' Relaciones del Docente
-D --> UC1
-D --> UC2
-D --> UC3
-D --> UC4
-D --> UC5
-D --> UC6
-D --> UC7
-D --> UC8
-D --> UC9
-D --> UC10
-D --> UC11
+D -- UC1
+D -- UC2
+D -- UC3
+D -- UC4
+D -- UC5
+D -- UC6
+D -- UC7
+D -- UC8
+D -- UC9
+D -- UC10
+D -- UC11
 ' Generalización del Administrador
 A --|> D
 ' Relaciones del Tiempo
-T --> UC11
-T --> UC12
+T -- UC11
+T -- UC12
 @enduml

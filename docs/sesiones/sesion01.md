@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ **Sesion 01** [ [Transcript](transcripts/sesion01.md) ] · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · [Reunión 01](reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ **Sesion 01** [ [Transcript](../transcripts/sesion01.md) ] · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · [Reunión 01](../reuniones/reunion01.md) · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -16,7 +16,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Alejandra Cuesta |
 | **Duración** | 12:15 – 13:30 |
-| **Grabación** | Sí  · [transcript](transcripts/sesion01.md) |
+| **Grabación** | Sí  · [transcript](../transcripts/sesion01.md) |
 
 </div>
 
@@ -393,7 +393,7 @@ No aplica: es la primera sesión.
 
 ---
 
-**Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](transcripts/sesion01.md)
+**Fuentes de esta sesión:** [transcripción de la reunión del 27/10/2026](../transcripts/sesion01.md)
 
 ---
 

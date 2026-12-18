@@ -43,7 +43,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 ├── RUP/                                       # Artefactos de ingeniería organizados por disciplina RUP
 │   ├── README.md                              # Concentrador de fases y matriz de trazabilidad
 │   ├── 00-modelo-del-dominio/                 # Disciplina de Modelado del Negocio / Dominio
-│   │   ├── README.md                          # Explicación del modelo v6, estados y decisiones
+│   │   ├── README.md                          # Explicación del modelo v7, estados y decisiones
 │   │   ├── diagramaDeClases.puml              # Diagrama de clases (sin atributos)
 │   │   ├── diagramaDeClasesFormal.puml        # Diagrama de clases formal (con atributos)
 │   │   └── estados-entidades/                 # Máquinas de estados de entidades vivas
@@ -59,7 +59,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │       │   ├── diagramaContextoAdmin.puml     # Diagrama de contexto del actor Admin
 │       │   └── diagramaContextoDocente.puml   # Diagrama de contexto del actor Docente
 │       ├── 02-priorizar-casos-uso/            # Priorización por lotes (L0–L3)
-│       │   └── README.md                      # Criterios, clasificación de los 50 CdU y ajustes
+│       │   └── README.md                      # Criterios, clasificación de los 47 CdU y ajustes
 │       └── 03-detalle-casos-uso/              # Detalle y prototipado (pendiente de iniciar)
 │           ├── README.md                      # Convenciones y estructura por caso de uso
 │           └── plantillaFolder/               # Plantilla base (README.md, especificacion.puml, wireframes.puml)
@@ -67,13 +67,16 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 ├── docs/                                      # Documentación de apoyo fuera de RUP
 │   ├── README.md                              # Índice de documentación y sesiones
 │   ├── plantilla-md.md                        # Plantilla oficial para nuevos documentos .md
-│   └── sesiones/                              # Actas y transcripciones de reuniones con el cliente
-│       ├── README.md                          # Plantilla oficial para nuevas actas (sesionNN.md)
-│       ├── sesion01.md                        # Acta de la sesión 1
-│       ├── sesion02.md                        # Acta de la sesión 2
-│       └── transcripts/                       # Transcripciones literales con marcas de tiempo
-│           ├── sesion01.md
-│           └── sesion02.md
+│   ├── sesiones/                              # Actas de las sesiones con el cliente
+│   │   ├── README.md                          # Plantilla oficial para nuevas actas (sesionNN.md)
+│   │   ├── sesion01.md                        # Acta de la sesión 1
+│   │   └── ...
+│   ├── reuniones/                             # Actas de las reuniones con el profesor
+│   │   └── reunion01.md                       # Acta de la reunión 1
+│   └── transcripts/                           # Transcripciones literales con marcas de tiempo
+│       ├── sesion01.md                        # De las sesiones (sesionNN.md)
+│       ├── ...
+│       └── reunion01.md                       # Y de las reuniones (reunionNN.md)
 │
 └── images/                                    # Todos los recursos visuales del repositorio
     ├── portada/                               # Portada, estado y mapa (tema claro y oscuro)
@@ -123,10 +126,10 @@ Sigue directamente la numeración y jerarquía de `pyCelda`:
 
 | Carpeta | Contenido y reglas |
 |-|-|
-| [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **50 casos de uso** identificados. |
+| [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **47 casos de uso** identificados. |
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene el modelo del dominio vigente en dos diagramas con las mismas clases y relaciones: `diagramaDeClases.puml` (sin atributos) y `diagramaDeClasesFormal.puml` (con atributos), sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar, y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Contiene los diagramas de actores y casos de uso (`actoresCasosUso<Bloque>.puml`) y los diagramas de contexto por actor (`diagramaContexto<Actor>.puml`). Los diagramas de contexto fijan en qué estado está disponible cada transición y con qué nombre exacto de caso de uso. |
-| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Contiene la priorización de los 50 casos de uso por lotes (`L0`–`L3`) de acuerdo a como se hace en `pyCelda`. Determina qué casos de uso son prioritarios para el cliente y sus dependencias. |
+| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Contiene la priorización de los 47 casos de uso por lotes (`L0`–`L3`) de acuerdo a como se hace en `pyCelda`. Determina qué casos de uso son prioritarios para el cliente y sus dependencias. |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Alojará una carpeta por cada caso de uso detallado (`<nombreCasoUso>/`), con exactamente tres ficheros por caso: `especificacion.puml`, `wireframes.puml` y `README.md`. |
 
 <details>
@@ -154,7 +157,8 @@ En `pyCelda`, la carpeta `RUP/` crece de forma natural sin mover nada de lo ante
 | [`docs/plantilla-md.md`](docs/plantilla-md.md) | Plantilla común que debe copiarse al crear cualquier nuevo documento `.md` general o índice `README.md`. |
 | [`docs/sesiones/README.md`](docs/sesiones/README.md) | Plantilla común que debe copiarse al crear un nuevo acta (`sesionNN.md`). |
 | [`docs/sesiones/sesion01.md`](docs/sesiones/sesion01.md), [`sesion02.md`](docs/sesiones/sesion02.md) | Actas formales de cada reunión con asistencia, respuestas a dudas, requisitos incrementales, alcance, decisiones `D-xx` y glosario. |
-| [`docs/sesiones/transcripts/`](docs/sesiones/transcripts/sesion01.md) | Transcripciones literales de las grabaciones con marcas de tiempo para verificar cada cita. |
+| [`docs/reuniones/reunion01.md`](docs/reuniones/reunion01.md) | Actas de las reuniones con el profesor (`reunionNN.md`). |
+| [`docs/transcripts/`](docs/transcripts/sesion01.md) | Transcripciones literales de las grabaciones de sesiones y reuniones, con marcas de tiempo para verificar cada cita. |
 
 ### 4. `images/` — Recursos gráficos
 
@@ -184,7 +188,7 @@ Todo recurso visual vive bajo `images/`, dividido por su origen y función:
 ### Cómo añadir trabajo nuevo sin romper enlaces
 
 1. **Después de una reunión con el cliente:**
-   - Guarda la transcripción en `docs/sesiones/transcripts/sesionNN.md`.
+   - Guarda la transcripción en `docs/transcripts/sesionNN.md` (o `reunionNN.md` si es una reunión con el profesor, con su acta en `docs/reuniones/`).
    - Copia [`docs/sesiones/README.md`](docs/sesiones/README.md) como `docs/sesiones/sesionNN.md` continuando los IDs (`RF-xx`, `RNF-xx`, `RN-xx`, `D-xx`).
    - Sube las fotos de pizarra a `images/pizarras/` y actualiza la tabla de sesiones del [`README.md`](README.md) y de [`docs/README.md`](docs/README.md).
 2. **Al actualizar un diagrama ya existente (diagramas de clases, estados, casos de uso o contexto):**
@@ -294,7 +298,7 @@ Contenido estructurado.
 |-|-|-|
 | **Documento general o índice (`README.md`, guías, notas)** | Índices de carpeta en `RUP/` o `docs/`, documentos raíz y cualquier `.md` nuevo | [`docs/plantilla-md.md`](docs/plantilla-md.md) |
 | **Acta de sesión (`sesionNN.md`)** | Actas formales de reuniones con el cliente en `docs/sesiones/` | [`docs/sesiones/README.md`](docs/sesiones/README.md) |
-| **Transcripción (`transcripts/sesionNN.md`)** | Transcripciones literales con marcas temporales `[hh:mm:ss]` | [`docs/sesiones/transcripts/sesion01.md`](docs/sesiones/transcripts/sesion01.md) *(referencia)* |
+| **Transcripción (`transcripts/sesionNN.md`)** | Transcripciones literales con marcas temporales `[hh:mm:ss]` | [`docs/transcripts/sesion01.md`](docs/transcripts/sesion01.md) *(referencia)* |
 | **Ficha de caso de uso (`<casoUso>/`)** | Carpeta plantilla con `especificacion.puml`, `wireframes.puml` y `README.md` | [`RUP/01-requisitos/03-detalle-casos-uso/plantillaFolder/`](RUP/01-requisitos/03-detalle-casos-uso/plantillaFolder/README.md) *(reglas en [`03-detalle-casos-uso/README.md`](RUP/01-requisitos/03-detalle-casos-uso/README.md))* |
 
 Para crear un documento general nuevo, copia [`docs/plantilla-md.md`](docs/plantilla-md.md), sustituye los marcadores entre `<...>` y elimina los bloques opcionales que no necesites manteniendo siempre la barra de navegación superior, el título `# H1`, el resumen introductorio y el pie de página.

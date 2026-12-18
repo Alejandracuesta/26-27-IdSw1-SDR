@@ -1,15 +1,12 @@
 @startuml diagramaDeClasesFormal
-title Diagrama de clases formal · v6 (con atributos)
+title Diagrama de clases formal · v7 (con atributos)
 skinparam classAttributeIconSize 0
 skinparam packageStyle rectangle
 hide empty methods
 hide circle
 left to right direction
 
-' =========================================================
-'  PERFIL Y TIEMPO
-' =========================================================
-package "Perfil y Tiempo" as P_Perfil {
+package "Perfil y Tiempo" {
 
   class Docente {
     nombre
@@ -22,17 +19,14 @@ package "Perfil y Tiempo" as P_Perfil {
   }
 
   class Agenda {
+    fecha
     vista : día, semana
   }
 
-
-  class "Calendario Acad." as CalendarioAcad {
+  class CalendarioAcademico {
     curso
-  }
-
-  class "Día" as Dia {
     fecha
-    tipo : festivo, no lectivo, lectivo
+    tipoDia : festivo, no lectivo, lectivo
   }
 
   class Jornada {
@@ -41,17 +35,14 @@ package "Perfil y Tiempo" as P_Perfil {
   }
 }
 
-' =========================================================
-'  DOCENCIA
-' =========================================================
-package "Docencia" as P_Docencia {
+package "Docencia" {
 
   class Asignatura {
     nombreAsignatura
     cuatrimestre
   }
 
-  class "Sesión" as Sesion {
+  class Sesión {
     horaInicio
     horaFin
     tipo : teórica, práctica, examen
@@ -59,10 +50,7 @@ package "Docencia" as P_Docencia {
   }
 }
 
-' =========================================================
-'  TAREA
-' =========================================================
-package "Tarea" as P_Tarea {
+package "Actividades" {
 
   class Tarea {
     titulo
@@ -85,35 +73,27 @@ package "Tarea" as P_Tarea {
   }
 }
 
-' =========================================================
-'  RELACIONES
-' =========================================================
+Docente -- CalendarioAcademico : sigue >
+Docente -- Agenda : consulta >
+Docente -- Jornada : cumple >
+CalendarioAcademico -- Agenda : se ajusta a <
+Jornada -- Agenda : organiza <
 
-' --- Perfil y Tiempo ---
-Docente -- Agenda : consulta
-Docente -- CalendarioAcad : sigue
-Docente -- Jornada : cumple
-Agenda -- Dia : muestra
-CalendarioAcad -- Dia : tiene
-Jornada --> Dia : está
+Docente -- Asignatura : imparte >
+Asignatura -- Sesión : se divide en >
+Asignatura -- Tarea : conlleva >
 
-' --- Docencia ---
-Docente -- Asignatura : imparte
-Asignatura -- Sesion : se divide
-Asignatura -- Tarea : conlleva
-
-' --- Tarea ---
-Docente -- Tarea : realiza
-Dia -- Tarea : se planifica en
-Dia -- Sesion : tiene
-Tarea -- Recurso : tiene
-Sesion -- Recurso : necesita
-Tarea -- Tarea : sub
-Tarea --> Tarea : prec.
+Docente -- Tarea : realiza >
+Agenda -- Tarea : se planifica en <
+Agenda -- Sesión : se programa en <
+Tarea -- Recurso : tiene >
+Sesión -- Recurso : necesita >
+Tarea -- Tarea : se divide en >
+Tarea -- Tarea : precede a >
 
 note left of Tarea
   <b>momento</b> y la relación con
   <b>Asignatura</b> solo si
   modalidad = docencia
 end note
-@enduml
+@enduml

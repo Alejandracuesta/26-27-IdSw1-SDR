@@ -57,7 +57,7 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     note on link
     <b>Admin</b> solicita confirmar
     <b>Sistema</b> presenta calendario definido
-    <b>Sistema</b> permite solicitar consultarDia(),
+    <b>Sistema</b> permite solicitar consultarAgenda(),
     actualizarCalendarioAcademico() y abrirInicio()
     end note
     Revision -[#blue]-> [*]

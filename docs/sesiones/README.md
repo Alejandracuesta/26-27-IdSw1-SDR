@@ -18,7 +18,7 @@
 
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · [Reunión 01](reunion01.md) · **Sesion XX** [ [Transcript](transcripts/sesionXX.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · [Reunión 01](../reuniones/reunion01.md) · **Sesion XX** [ [Transcript](../transcripts/sesionXX.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
