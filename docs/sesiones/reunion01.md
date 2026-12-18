@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) · [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · **Reunión con el profesor 01** · [Transcript](./transcripts/reunionProfesor01.md) · [Uso de IA](../../AI-uso.md)</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) [ [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · **Reunión 01** [ [Transcript](transcripts/reunion01.md) ] · [Uso de IA](../../AI-uso.md) ]</sub>
 
 </div>
 
@@ -17,7 +17,7 @@
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Daniel Cotarelo Calderón |
 | **Duración** | 01:16:18 |
-| **Grabación** | Sí · [Transcript](./transcripts/reunionProfesor01.md) |
+| **Grabación** | Sí · [Transcript](transcripts/reunion01.md) |
 
 </div>
 
@@ -259,7 +259,7 @@ Los diagramas y sus correspondientes fuentes PlantUML se consultan desde el [ín
 
 ---
 
-**Fuente de esta sesión:** [Transcript de la reunión con el profesor](./transcripts/reunionProfesor01.md).
+**Fuente de esta sesión:** [Transcript de la reunión con el profesor](transcripts/reunion01.md).
 
 ---
 
