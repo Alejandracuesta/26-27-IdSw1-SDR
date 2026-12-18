@@ -28,7 +28,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L0` | `crearTarea()` | `Docente`, `Admin` | ✅ | [Ver detalle](crearTarea/README.md) |
 | `L1` | `accederAsignaturas()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignaturas/README.md) |
 | `L1` | `consultarAgendas()` | `Docente`, `Admin` | ⏳ | — |
-| `L1` | `consultarCalendarioAcademico()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarCalendarioAcademico/README.md) |
+| `L1` | `consultarCalendarioAcademico()` | `Docente`, `Admin` | 🟡 | [Ver detalle](consultarCalendarioAcademico/README.md) |
 | `L1` | `consultarJornada()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarJornada/README.md) |
 | `L1` | `abrirPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirPerfil/README.md) |
 | `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ | — |
