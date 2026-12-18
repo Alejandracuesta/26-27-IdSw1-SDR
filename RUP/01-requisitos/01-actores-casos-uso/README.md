@@ -63,15 +63,15 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 </div>
 
-### Bloque Tareas
+### Bloque Actividades
 
 14 casos de uso: creación, planificación, división en subtareas, alertas y recursos asociados.
 
 <div align="center">
 
-![Casos de uso · Tareas](../../../images/RUP/01-requisitos/01-actores-casos-uso/actoresCasosUsoTareas.svg)
+![Casos de uso · Tareas](../../../images/RUP/01-requisitos/01-actores-casos-uso/actoresCasosUsoActividades.svg)
 
-<sub>Código fuente: [actoresCasosUsoTareas.puml](actoresCasosUsoTareas.puml)</sub>
+<sub>Código fuente: [actoresCasosUsoActividades.puml](actoresCasosUsoActividades.puml)</sub>
 
 </div>
 

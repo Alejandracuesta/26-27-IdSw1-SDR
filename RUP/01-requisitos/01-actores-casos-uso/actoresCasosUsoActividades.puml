@@ -3,7 +3,7 @@ left to right direction
 actor Docente as D
 actor Admin as A
 actor Tiempo as T
-rectangle "Tareas" {
+rectangle "Actividades" {
     usecase "abrirTareas()" as UC1
     usecase "abrirTarea()" as UC2
     usecase "crearTarea()" as UC3
