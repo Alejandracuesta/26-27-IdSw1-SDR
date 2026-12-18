@@ -41,7 +41,7 @@ Especificación y prototipado del caso de uso `accederAsignatura()` (lote `L2`, 
 
 | Paso | Interacción Actor — Sistema |
 |:-:|:-|
-| 1 | El `Docente` selecciona la asignatura desde el estado `ASIGNATURAS_ABIERTA` o `SESIONESCLASE_ABIERTA`. |
+| 1 | El `Docente` selecciona la asignatura desde el estado `ASIGNATURAS_ABIERTA` o `SESIONES_CLASE_ABIERTA`. |
 | 2 | El sistema obtiene la información de la asignatura seleccionada. |
 | 3 | El sistema presenta la información de la asignatura al `Docente`. |
 | 4 | El sistema transiciona al estado `ASIGNATURA_ABIERTA`. |
@@ -52,11 +52,11 @@ No se contemplan flujos alternativos ni excepciones para este caso de uso.
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**: El acceso a una asignatura puede realizarse tanto desde `ASIGNATURAS_ABIERTA` como desde `SESIONESCLASE_ABIERTA`.
+- **Reglas aplicadas**: El acceso a una asignatura puede realizarse tanto desde `ASIGNATURAS_ABIERTA` como desde `SESIONES_CLASE_ABIERTA`.
 - **Correspondencia con el wireframe**: La interfaz debe mostrar la información correspondiente a la asignatura seleccionada.
 - **Estados implicados**:
   - `ASIGNATURAS_ABIERTA`: primer estado de origen.
-  - `SESIONESCLASE_ABIERTA`: segundo estado de origen.
+  - `SESIONES_CLASE_ABIERTA`: segundo estado de origen.
   - `ASIGNATURA_ABIERTA`: estado de destino cuando el acceso se realiza correctamente.
 - **Resultados posibles**:
   - Información de la asignatura presentada correctamente.

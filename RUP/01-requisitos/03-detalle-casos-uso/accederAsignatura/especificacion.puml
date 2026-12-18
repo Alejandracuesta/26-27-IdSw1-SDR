@@ -3,7 +3,7 @@
 skinparam linetype polyline
 
 state ASIGNATURAS_ABIERTA
-state SESIONESCLASE_ABIERTA
+state SESIONES_CLASE_ABIERTA
 state ASIGNATURA_ABIERTA
 
 ASIGNATURAS_ABIERTA -[#green]-> accederAsignatura
@@ -11,7 +11,7 @@ note on link
 <b>Docente</b> selecciona la asignatura
 end note
 
-SESIONESCLASE_ABIERTA -[#green]-> accederAsignatura
+SESIONES_CLASE_ABIERTA -[#green]-> accederAsignatura
 note on link
 <b>Docente</b> selecciona la asignatura
 end note

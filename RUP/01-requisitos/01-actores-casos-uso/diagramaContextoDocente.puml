@@ -11,8 +11,8 @@ state AGENDA_ABIERTA
 state CALENDARIO_ACADEMICO_ABIERTO
 state ASIGNATURAS_ABIERTA
 state ASIGNATURA_ABIERTA
-state SESIONESCLASE_ABIERTA
-state SESIONCLASE_ABIERTA
+state SESIONES_CLASE_ABIERTA
+state SESION_CLASE_ABIERTA
 state TAREAS_ABIERTA
 state TAREA_ABIERTA
 state JORNADA_ABIERTA
@@ -54,19 +54,19 @@ ASIGNATURA_ABIERTA --> ASIGNATURAS_ABIERTA : accederAsignaturas()\nborrarAsignat
 ASIGNATURA_ABIERTA --> ASIGNATURA_ABIERTA : editarAsignatura()
 
 
-ASIGNATURA_ABIERTA --> SESIONESCLASE_ABIERTA : consultarSesionesClase()
-SESIONESCLASE_ABIERTA --> ASIGNATURA_ABIERTA : accederAsignatura()
-SESIONESCLASE_ABIERTA --> SESIONESCLASE_ABIERTA : terminarSesionClase()\ncancelarSesionClase()
+ASIGNATURA_ABIERTA --> SESIONES_CLASE_ABIERTA : consultarSesionesClase()
+SESIONES_CLASE_ABIERTA --> ASIGNATURA_ABIERTA : accederAsignatura()
+SESIONES_CLASE_ABIERTA --> SESIONES_CLASE_ABIERTA : terminarSesionClase()\ncancelarSesionClase()
 
 
-SESIONESCLASE_ABIERTA --> SESIONCLASE_ABIERTA : consultarSesionClase()\ncrearSesionClase()
-SESIONCLASE_ABIERTA --> SESIONESCLASE_ABIERTA : consultarSesionesClase()
+SESIONES_CLASE_ABIERTA --> SESION_CLASE_ABIERTA : consultarSesionClase()\ncrearSesionClase()
+SESION_CLASE_ABIERTA --> SESIONES_CLASE_ABIERTA : consultarSesionesClase()
 
 ' === Conexion entre agenda, sesion y tareas ===
-AGENDA_ABIERTA --> SESIONCLASE_ABIERTA : consultarSesionClase()
-SESIONCLASE_ABIERTA --> AGENDA_ABIERTA : consultarAgenda()
+AGENDA_ABIERTA --> SESION_CLASE_ABIERTA : consultarSesionClase()
+SESION_CLASE_ABIERTA --> AGENDA_ABIERTA : consultarAgenda()
 
-SESIONCLASE_ABIERTA --> SESIONCLASE_ABIERTA : terminarSesionClase()\ncancelarSesionClase()\nmodificarSesionClase()
+SESION_CLASE_ABIERTA --> SESION_CLASE_ABIERTA : terminarSesionClase()\ncancelarSesionClase()\nmodificarSesionClase()
 
 ' === Flujo de tareas y recursos ===
 SESION_INICIADA --> TAREAS_ABIERTA : abrirTareas()
