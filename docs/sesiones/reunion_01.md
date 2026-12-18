@@ -1,23 +1,23 @@
 <div align="right">
 
-<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) · [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · **Sesion 04 Final** · [Transcript](./transcripts/sesion04_presentacion_final.md) · [Uso de IA](../../AI-uso.md)</sub>
+<sub>[Inicio](../../README.md) · [Estructura](../../ESTRUCTURA.md) · [RUP](../../RUP/README.md) · [Documentación](../README.md) · [Sesion 01](sesion01.md) · [Sesion 02](sesion02.md) · [Sesion 03](sesion03.md) · **Reunión con el profesor 01** · [Transcript](./transcripts/reunionProfesor01.md) · [Uso de IA](../../AI-uso.md)</sub>
 
 </div>
 
-# SESIÓN 04 FINAL · 17/12/2026
+# REUNIÓN CON EL PROFESOR 01 · 17/12/2026
 
 <div align="center">
 
 | | |
 |-|-|
-| **Tipo** | Presentación final del proyecto — Planificador Docente |
+| **Tipo** | Revisión del proyecto — Planificador Docente |
 | **Cliente del proyecto** | José Manuel Breñosa |
 | **Profesor** | Manuel Masías |
 | **Grupo** | 4 |
 | **Coordinación** | @Alejandracuesta |
 | **Redacta el acta** | Daniel Cotarelo Calderón |
 | **Duración** | 01:16:18 |
-| **Grabación** | Sí · [Transcript](./transcripts/sesion04_presentacion_final.md) |
+| **Grabación** | Sí · [Transcript](./transcripts/reunionProfesor01.md) |
 
 </div>
 
@@ -52,7 +52,7 @@
 
 ## 2. Objetivo de la sesión
 
-Presentar al profesor Masías el resultado final del proyecto Planificador Docente, mostrando el trabajo realizado por el Grupo 4 durante el semestre a partir de las necesidades y acuerdos establecidos en las reuniones con el cliente, José Manuel Breñosa. A través del repositorio de GitHub, el grupo expone la documentación, los modelos desarrollados, las decisiones de ingeniería adoptadas y la metodología de trabajo seguida, explicando cómo se han trasladado las necesidades del cliente al modelado del sistema y recogiendo las observaciones finales del profesor.
+Revisar con el profesor Masías el estado actual del proyecto Planificador Docente, mostrando el trabajo realizado hasta el momento por el Grupo 4 a partir de las necesidades y acuerdos establecidos en las reuniones con el cliente, José Manuel Breñosa. A través del repositorio de GitHub, el grupo presenta la documentación, los modelos desarrollados y la metodología de trabajo seguida, con el fin de recibir observaciones, resolver dudas e identificar correcciones y mejoras que permitan continuar avanzando en el desarrollo del proyecto.
 
 **Material que llevamos:**
 
@@ -259,7 +259,7 @@ Los diagramas y sus correspondientes fuentes PlantUML se consultan desde el [ín
 
 ---
 
-**Fuente de esta sesión:** [Transcript de la presentación final](./transcripts/sesion04_presentacion_final.md).
+**Fuente de esta sesión:** [Transcript de la reunión con el profesor](./transcripts/reunionProfesor01.md).
 
 ---
 
