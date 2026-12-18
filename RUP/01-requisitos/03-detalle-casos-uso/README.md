@@ -20,55 +20,55 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 ## Casos de uso detallados
 <div align="center">
    
-| Lote | Caso de uso | Actor | Estado | Ficha |
-|:-:|-|-|:-:|-|
-| `L0` | `borrarAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](borrarAsignatura/README.md) |
-| `L0` | `abrirInicio()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirInicio/README.md) |
-| `L0` | `planificarTarea()` | `Docente`, `Admin` | 🟡 | [Ver detalle](planificarTarea/README.md) |
-| `L0` | `crearTarea()` | `Docente`, `Admin` | ✅ | [Ver detalle](crearTarea/README.md) |
-| `L1` | `accederAsignaturas()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignaturas/README.md) |
-| `L1` | `consultarAgendas()` | `Docente`, `Admin` | ⏳ | — |
-| `L1` | `consultarCalendarioAcademico()` | `Docente`, `Admin` | 🟡 | [Ver detalle](consultarCalendarioAcademico/README.md) |
-| `L1` | `consultarJornada()` | `Docente`, `Admin` | ✅ | [Ver detalle](consultarJornada/README.md) |
-| `L1` | `abrirPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](abrirPerfil/README.md) |
-| `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ | — |
-| `L1` | `iniciarSesion()` | `No Registrado`, `Docente`, `Admin` | ⏳ | — |
-| `L1` | `definirCalendarioAcademico()` | `Admin` | 🟡 | [Ver detalle](definirCalendarioAcademico/README.md) |
-| `L1` | `actualizarCalendarioAcademico()` | `Admin` | ⏳ | — |
-| `L1` | `consultarDocentes()` | `Admin` | 🟡 | [Ver detalle](consultarDocentes/README.md) |
-| `L1` | `eliminarDocente()` | `Admin` | 🟡 | [Ver detalle](eliminarDocente/README.md) |
-| `L1` | `registrarDocente()` | `No Registrado` | ⏳ | — |
-| `L2` | `crearAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](crearAsignatura/README.md) |
-| `L2` | `accederAsignatura()` | `Docente`, `Admin` | 🟡 | [Ver detalle](accederAsignatura/README.md) |
-| `L2` | `crearAgenda()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `consultarAgenda()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `eliminarAgenda()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `abrirTarea()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `actualizarJornada()` | `Docente`, `Admin` | ✅ | [Ver detalle](actualizarJornada/README.md) |
-| `L2` | `terminarJornada()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
-| `L2` | `actualizarPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](actualizarPerfil/README.md) |
-| `L2` | `eliminarPerfil()` | `Docente`, `Admin` | ✅ | [Ver detalle](eliminarPerfil/README.md) |
-| `L2` | `editarAsignatura()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `consultarSesiones()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `editarTarea()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `terminarSesionClase()` | `Docente`, `Admin`, `Tiempo` | ⏳ | — |
-| `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `consultarSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `crearSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `alertarTarea()` | `Tiempo` | ⏳ | — |
-| `L2` | `iniciarJornada()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `comenzarSesionClase()` | `Tiempo` | ⏳ | — |
-| `L2` | `modificarSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L2` | `cerrarSesion()` | `Docente`, `Admin` | ⏳ | — |
-| `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ | — |
-| `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ | — |
-| `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ | — |
-| `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ | — |
+| Lote | Caso de uso | Actor | Estado |
+|:-:|-|-|:-:|
+| `L0` | [`borrarAsignatura()`](borrarAsignatura/README.md) | `Docente`, `Admin` | 🟡 |
+| `L0` | [`abrirInicio()`](abrirInicio/README.md) | `Docente`, `Admin` | ✅ |
+| `L0` | [`planificarTarea()`](planificarTarea/README.md) | `Docente`, `Admin` | 🟡 |
+| `L0` | [`crearTarea()`](crearTarea/README.md) | `Docente`, `Admin` | ✅ |
+| `L1` | [`accederAsignaturas()`](accederAsignaturas/README.md) | `Docente`, `Admin` | 🟡 |
+| `L1` | `consultarAgendas()` | `Docente`, `Admin` | ⏳ |
+| `L1` | [`consultarCalendarioAcademico()`](consultarCalendarioAcademico/README.md) | `Docente`, `Admin` | 🟡 |
+| `L1` | [`consultarJornada()`](consultarJornada/README.md) | `Docente`, `Admin` | ✅ |
+| `L1` | [`abrirPerfil()`](abrirPerfil/README.md) | `Docente`, `Admin` | ✅ |
+| `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ |
+| `L1` | `iniciarSesion()` | `No Registrado`, `Docente`, `Admin` | ⏳ |
+| `L1` | [`definirCalendarioAcademico()`](definirCalendarioAcademico/README.md) | `Admin` | 🟡 |
+| `L1` | `actualizarCalendarioAcademico()` | `Admin` | ⏳ |
+| `L1` | [`consultarDocentes()`](consultarDocentes/README.md) | `Admin` | 🟡 |
+| `L1` | [`eliminarDocente()`](eliminarDocente/README.md) | `Admin` | 🟡 |
+| `L1` | `registrarDocente()` | `No Registrado` | ⏳ |
+| `L2` | [`crearAsignatura()`](crearAsignatura/README.md) | `Docente`, `Admin` | 🟡 |
+| `L2` | [`accederAsignatura()`](accederAsignatura/README.md) | `Docente`, `Admin` | 🟡 |
+| `L2` | `crearAgenda()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarAgenda()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `eliminarAgenda()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `abrirTarea()` | `Docente`, `Admin` | ⏳ |
+| `L2` | [`actualizarJornada()`](actualizarJornada/README.md) | `Docente`, `Admin` | ✅ |
+| `L2` | `terminarJornada()` | `Docente`, `Admin`, `Tiempo` | ⏳ |
+| `L2` | [`actualizarPerfil()`](actualizarPerfil/README.md) | `Docente`, `Admin` | ✅ |
+| `L2` | [`eliminarPerfil()`](eliminarPerfil/README.md) | `Docente`, `Admin` | ✅ |
+| `L2` | `editarAsignatura()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarSesiones()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `editarTarea()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `terminarSesionClase()` | `Docente`, `Admin`, `Tiempo` | ⏳ |
+| `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `consultarSesion()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `crearSesion()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `alertarTarea()` | `Tiempo` | ⏳ |
+| `L2` | `iniciarJornada()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `comenzarSesionClase()` | `Tiempo` | ⏳ |
+| `L2` | `modificarSesion()` | `Docente`, `Admin` | ⏳ |
+| `L2` | `cerrarSesion()` | `Docente`, `Admin` | ⏳ |
+| `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ |
+| `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ |
+| `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ |
+| `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ |
 
 </div>
 
@@ -94,7 +94,8 @@ Los diagramas `.svg` exportados se guardan en espejo bajo [`images/RUP/01-requis
    - `#green` — camino de éxito.
    - `#red` — fallo de precondición o regla de negocio (`<<choice>>`).
    - `#blue` — cancelación explícita del actor (solo cuando hay confirmación intermedia).
-4. **Vocabulario cerrado** para las notas entre Actor y Sistema:
+4. **Un dato o una acción por línea** en las notas: *«Admin introduce fechas»*, *«Admin introduce tipos de día»*, *«Admin solicita revisar»*, en lugar de *«Admin introduce fechas y tipos de día y solicita revisar»*. Así se valida mejor y el wireframe sale en el mismo orden ([reunión 01](../../../docs/reuniones/reunion01.md), 01:11:09).
+5. **Vocabulario cerrado** para las notas entre Actor y Sistema:
 
 | Actor | Sistema |
 |-|-|

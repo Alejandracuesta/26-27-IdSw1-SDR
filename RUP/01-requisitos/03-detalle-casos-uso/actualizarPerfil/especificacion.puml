@@ -18,9 +18,12 @@ state actualizarPerfil as "actualizarPerfil()" {
     [*] -[#green]-> SolicitandoDatos
     note on link
     <b>Sistema</b> presenta los datos actuales del Docente
-    <b>Sistema</b> permite introducir nombre, edad y correo
+    <b>Sistema</b> permite introducir nombre
+    <b>Sistema</b> permite introducir edad
+    <b>Sistema</b> permite introducir correo
     <b>Sistema</b> presenta selección de perfil investigador (sí, no)
-    <b>Sistema</b> permite introducir sexenio e investigaciones en curso [con perfil investigador]
+    <b>Sistema</b> permite introducir sexenio [con perfil investigador]
+    <b>Sistema</b> permite introducir investigaciones en curso [con perfil investigador]
     <b>Sistema</b> permite solicitar guardar
     end note
 
@@ -30,7 +33,8 @@ state actualizarPerfil as "actualizarPerfil()" {
     <b>Docente</b> introduce edad
     <b>Docente</b> introduce correo
     <b>Docente</b> selecciona perfil investigador
-    <b>Docente</b> introduce sexenio e investigaciones en curso [con perfil investigador]
+    <b>Docente</b> introduce sexenio [con perfil investigador]
+    <b>Docente</b> introduce investigaciones en curso [con perfil investigador]
     <b>Docente</b> solicita guardar
     end note
 

@@ -41,12 +41,15 @@ state <nombreCasoUso> as "<nombreCasoUso>()" {
     note on link
     <b>Sistema</b> presenta <solicitud o datos iniciales>
     <b>Sistema</b> permite introducir <dato 1>
+    <b>Sistema</b> permite introducir <dato 2>
     <b>Sistema</b> permite solicitar <acción>
     end note
 
     SolicitandoDatos -[#green]-> c
     note on link
+    ' Un dato o una acción por línea
     <b><Actor></b> introduce <dato 1>
+    <b><Actor></b> introduce <dato 2>
     <b><Actor></b> solicita <acción>
     end note
 

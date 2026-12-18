@@ -26,17 +26,20 @@ state crearTarea as "crearTarea()" {
     [*] -[#green]-> SolicitandoDatos
     note on link
     <b>Sistema</b> presenta solicitud de datos de la Tarea
-    <b>Sistema</b> permite introducir título, descriptor corto,
-    tiempo de ejecución, importancia y fecha límite (opcional)
-    <b>Sistema</b> presenta selección de modalidad:
-    docencia, o investigación si el Docente tiene perfil investigador
-    <b>Sistema</b> presenta selección de tipo según la modalidad:
-    docencia: general, tutoría
-    investigación: general, investigación, proyecto, publicación
+    <b>Sistema</b> permite introducir título
+    <b>Sistema</b> permite introducir descriptor corto
+    <b>Sistema</b> permite introducir tiempo de ejecución
+    <b>Sistema</b> presenta selección de importancia
+    <b>Sistema</b> permite introducir fecha límite (opcional)
+    <b>Sistema</b> presenta selección de modalidad (docencia;
+    investigación solo si el Docente tiene perfil investigador)
+    <b>Sistema</b> presenta selección de tipo (docencia: general, tutoría;
+    investigación: general, investigación, proyecto, publicación)
     [modalidad docencia, desde TAREAS_ABIERTA]
     <b>Sistema</b> presenta selección de Asignatura (opcional)
     [desde ASIGNATURA_ABIERTA]
-    <b>Sistema</b> presenta la Asignatura y la modalidad docencia
+    <b>Sistema</b> presenta la Asignatura
+    <b>Sistema</b> presenta la modalidad docencia
     [con Asignatura]
     <b>Sistema</b> presenta selección de momento respecto a las clases
     de la Asignatura (antes, durante o después)
@@ -62,8 +65,8 @@ state crearTarea as "crearTarea()" {
     note on link
     [título, tiempo de ejecución, importancia y modalidad introducidos,
     tiempo de ejecución mayor que 0 y fecha límite, si la hay, no anterior a hoy]
-    <b>Sistema</b> presenta la Tarea creada como no planificada,
-    con su fecha de creación
+    <b>Sistema</b> presenta la Tarea creada como no planificada
+    <b>Sistema</b> presenta la fecha de creación
     end note
 
     c -[#red]-> SolicitandoDatos

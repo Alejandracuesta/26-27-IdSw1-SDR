@@ -23,7 +23,8 @@ state eliminarPerfil as "eliminarPerfil()" {
     [no es el único administrador]
     <b>Sistema</b> presenta advertencia de eliminación de la cuenta
     y de todos sus datos (agendas, jornada, asignaturas, sesiones y tareas)
-    <b>Sistema</b> permite solicitar confirmar/cancelar eliminación
+    <b>Sistema</b> permite solicitar confirmar eliminación
+    <b>Sistema</b> permite solicitar cancelar eliminación
     end note
 
     c -[#red]-> [*]

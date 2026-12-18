@@ -18,7 +18,8 @@ state actualizarJornada as "actualizarJornada()" {
     [*] -[#green]-> SolicitandoDatos
     note on link
     <b>Sistema</b> presenta la Jornada del Día actual
-    <b>Sistema</b> permite introducir hora de inicio y hora de fin
+    <b>Sistema</b> permite introducir hora de inicio
+    <b>Sistema</b> permite introducir hora de fin
     <b>Sistema</b> permite solicitar actualizar
     end note
 

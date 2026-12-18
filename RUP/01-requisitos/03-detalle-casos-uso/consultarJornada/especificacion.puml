@@ -14,13 +14,16 @@ state consultarJornada as "consultarJornada()" {
 
     [*] -[#green]-> [*]
     note on link
-    <b>Sistema</b> presenta la Jornada del Día actual (fecha, tipo de Día, hora de inicio y hora de fin)
-    <b>Sistema</b> presenta la planificación del Día actual dentro de la Jornada (Sesiones y Tareas planificadas en orden horario)
-    <b>Sistema</b> permite solicitar:
-    • iniciarJornada()
-    • actualizarJornada()
-    • terminarJornada()
-    • abrirInicio()
+    <b>Sistema</b> presenta la fecha de hoy
+    <b>Sistema</b> presenta el tipo de día de hoy
+    <b>Sistema</b> presenta la hora de inicio de la Jornada
+    <b>Sistema</b> presenta la hora de fin de la Jornada
+    <b>Sistema</b> presenta las Sesiones de hoy dentro de la Jornada, en orden horario
+    <b>Sistema</b> presenta las Tareas planificadas para hoy dentro de la Jornada, en orden horario
+    <b>Sistema</b> permite solicitar iniciarJornada()
+    <b>Sistema</b> permite solicitar actualizarJornada()
+    <b>Sistema</b> permite solicitar terminarJornada()
+    <b>Sistema</b> permite solicitar abrirInicio()
     end note
 }
 

@@ -42,7 +42,7 @@ Todas las clases con sus atributos.
 
 ## Un día del docente
 
-Diagrama de secuencia de un día normal del docente con el planificador, usando los casos de uso del modelo.
+Diagrama de secuencia de un día normal del docente con el planificador, contado con las palabras del cliente.
 
 <div align="center">
 

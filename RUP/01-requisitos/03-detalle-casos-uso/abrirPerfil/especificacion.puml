@@ -14,11 +14,16 @@ state abrirPerfil as "abrirPerfil()" {
 
     [*] -[#green]-> [*]
     note on link
-    <b>Sistema</b> muestra nombre, edad y correo del Docente
+    <b>Sistema</b> muestra nombre del Docente
+    <b>Sistema</b> muestra edad del Docente
+    <b>Sistema</b> muestra correo del Docente
     <b>Sistema</b> muestra si tiene perfil investigador
-    <b>Sistema</b> muestra sexenio e investigaciones en curso [con perfil investigador]
+    <b>Sistema</b> muestra sexenio [con perfil investigador]
+    <b>Sistema</b> muestra investigaciones en curso [con perfil investigador]
     <b>Sistema</b> muestra si es administrador
-    <b>Sistema</b> permite solicitar actualizar perfil, eliminar perfil y volver al inicio
+    <b>Sistema</b> permite solicitar actualizarPerfil()
+    <b>Sistema</b> permite solicitar eliminarPerfil()
+    <b>Sistema</b> permite solicitar abrirInicio()
     end note
 }
 

@@ -17,15 +17,17 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     [*] -[#green]-> Entrada
     note on link
     <b>Sistema</b> permite introducir curso
-    <b>Sistema</b> presenta selección de modalidad: manual o archivo
+    <b>Sistema</b> presenta selección de modalidad (manual o archivo)
     end note
     Entrada -[#green]-> modo
     note on link
-    <b>Admin</b> introduce curso y selecciona modalidad
+    <b>Admin</b> introduce curso
+    <b>Admin</b> selecciona modalidad
     end note
     modo -[#green]-> Manual : [manual]
     note on link
-    <b>Sistema</b> permite introducir fechas y tipos de Día
+    <b>Sistema</b> permite introducir fechas
+    <b>Sistema</b> permite introducir tipos de día
     <b>Sistema</b> permite solicitar revisar
     end note
     modo -[#green]-> Archivo : [archivo]
@@ -35,11 +37,14 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     end note
     Manual -[#green]-> valido
     note on link
-    <b>Admin</b> introduce fechas y tipos de Día y solicita revisar
+    <b>Admin</b> introduce fechas
+    <b>Admin</b> introduce tipos de día
+    <b>Admin</b> solicita revisar
     end note
     Archivo -[#green]-> valido
     note on link
-    <b>Admin</b> introduce archivo y solicita revisar
+    <b>Admin</b> introduce archivo
+    <b>Admin</b> solicita revisar
     end note
     valido -[#red]-> Entrada
     note on link
@@ -50,21 +55,25 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     valido -[#green]-> Revision
     note on link
     [datos válidos y curso no definido]
-    <b>Sistema</b> presenta curso, fechas y tipos de Día
-    <b>Sistema</b> permite solicitar confirmar o cancelar
+    <b>Sistema</b> presenta curso
+    <b>Sistema</b> presenta fechas
+    <b>Sistema</b> presenta tipos de día
+    <b>Sistema</b> permite solicitar confirmar
+    <b>Sistema</b> permite solicitar cancelar
     end note
     Revision -[#green]-> [*]
     note on link
     <b>Admin</b> solicita confirmar
     <b>Sistema</b> presenta calendario definido
-    <b>Sistema</b> permite solicitar consultarAgenda(),
-    actualizarCalendarioAcademico() y abrirInicio()
+    <b>Sistema</b> permite solicitar consultarAgenda()
+    <b>Sistema</b> permite solicitar actualizarCalendarioAcademico()
+    <b>Sistema</b> permite solicitar abrirInicio()
     end note
     Revision -[#blue]-> [*]
     note on link
     <b>Admin</b> solicita cancelar
     end note
 }
-definirCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO_SALIDA : CalendarioAcad definido
+definirCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO_SALIDA : CalendarioAcademico definido
 definirCalendarioAcademico -[#blue]-> SESION_INICIADA_SALIDA : Sin cambios
 @enduml

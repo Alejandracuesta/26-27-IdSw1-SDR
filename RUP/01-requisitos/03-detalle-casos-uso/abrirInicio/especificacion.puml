@@ -58,19 +58,21 @@ state abrirInicio as "abrirInicio()" {
     [*] -[#green]-> [*]
     note on link
     <b>Sistema</b> presenta la cabecera de inicio con los datos identificativos del Docente
-    <b>Sistema</b> permite solicitar:
-    • consultarAgendas()
-    • consultarCalendarioAcademico()
-    • accederAsignaturas()
-    • abrirTareas()
-    • consultarJornada()
-    • abrirPerfil()
-    • cerrarSesion()
-    <b>Sistema</b> permite solicitar, si el Docente tiene rol de Admin:
-    • definirCalendarioAcademico()
-    • consultarDocentes()
-    <b>Sistema</b> muestra el resumen del Día actual (fecha, tipo de Día, curso del CalendarioAcad y horario de Jornada)
-    <b>Sistema</b> presenta la planificación del Día actual (Sesiones programadas y Tareas planificadas en orden horario)
+    <b>Sistema</b> permite solicitar consultarAgendas()
+    <b>Sistema</b> permite solicitar consultarCalendarioAcademico()
+    <b>Sistema</b> permite solicitar accederAsignaturas()
+    <b>Sistema</b> permite solicitar abrirTareas()
+    <b>Sistema</b> permite solicitar consultarJornada()
+    <b>Sistema</b> permite solicitar abrirPerfil()
+    <b>Sistema</b> permite solicitar cerrarSesion()
+    <b>Sistema</b> permite solicitar definirCalendarioAcademico() [Admin]
+    <b>Sistema</b> permite solicitar consultarDocentes() [Admin]
+    <b>Sistema</b> muestra la fecha de hoy
+    <b>Sistema</b> muestra el tipo de día de hoy
+    <b>Sistema</b> muestra el curso del CalendarioAcademico
+    <b>Sistema</b> muestra el horario de la Jornada
+    <b>Sistema</b> presenta las Sesiones programadas para hoy, en orden horario
+    <b>Sistema</b> presenta las Tareas planificadas para hoy, en orden horario
     <b>Sistema</b> muestra el listado de Tareas sin planificar ordenadas por prioridad (con fecha límite opcional)
     <b>Sistema</b> presenta los avisos de Tareas activas que superan el umbral de antigüedad sin completarse
     end note
@@ -81,4 +83,4 @@ note on link
 Se muestra el panel de inicio del Docente (o Admin) en SESION_INICIADA
 end note
 
-@enduml
+@enduml

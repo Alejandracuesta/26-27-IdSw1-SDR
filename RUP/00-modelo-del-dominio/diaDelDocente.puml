@@ -7,34 +7,35 @@ actor Docente
 participant Planificador
 actor Tiempo
 
-Docente -> Planificador : iniciarSesion()
-Planificador --> Docente : inicio
+Docente -> Planificador : entra en el planificador
+Planificador --> Docente : resumen de hoy
 
-Docente -> Planificador : consultarAgenda()
-Planificador --> Docente : sesiones de clase y tareas del día, en orden
+Docente -> Planificador : abre la agenda del día
+Planificador --> Docente : clases y tareas de hoy, en orden
 
-Docente -> Planificador : consultarJornada()
-Planificador --> Docente : hora de inicio y fin de la jornada
-Docente -> Planificador : iniciarJornada()
+Docente -> Planificador : consulta su jornada
+Planificador --> Docente : hora de inicio y de fin
+Docente -> Planificador : empieza la jornada
 
 loop durante la jornada
-  alt sesión de clase
-    Docente -> Planificador : comenzarSesionClase()
-    Docente -> Planificador : terminarSesionClase()
-  else tarea
-    Docente -> Planificador : abrirTarea()
-    Docente -> Planificador : completarTarea()
+  alt toca clase
+    Docente -> Planificador : empieza la clase
+    Docente -> Planificador : termina la clase
+  else toca tarea
+    Docente -> Planificador : abre la tarea
+    Docente -> Planificador : la marca como hecha
   end
-  opt imprevisto (tutoría, reunión)
-    Docente -> Planificador : crearTarea()
-    Docente -> Planificador : planificarTarea()
-    Planificador --> Docente : la tarea afectada vuelve a planificarse
+  opt surge un imprevisto (tutoría, reunión)
+    Docente -> Planificador : lo apunta como tarea y le busca hueco
+    Planificador --> Docente : la tarea que no se ha podido hacer vuelve a planificarse
   end
 end
 
-Tiempo -> Planificador : alertarTarea()
-Planificador --> Docente : aviso de tareas sin hacer desde hace tiempo
+Tiempo -> Planificador : pasan varios días sin hacer una tarea
+Planificador --> Docente : avisa de la tarea pendiente
 
-Tiempo -> Planificador : terminarJornada()
-Docente -> Planificador : cerrarSesion()
+Tiempo -> Planificador : llega la hora de fin
+Planificador --> Docente : cierra la jornada
+
+Docente -> Planificador : sale del planificador
 @enduml

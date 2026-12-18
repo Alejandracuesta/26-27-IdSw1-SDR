@@ -19,7 +19,8 @@ state eliminarDocente as "eliminarDocente()" {
     [*] -[#green]-> SolicitandoConfirmacion
     note on link
     <b>Sistema</b> presenta información del Docente
-    <b>Sistema</b> permite solicitar confirmar/cancelar eliminación
+    <b>Sistema</b> permite solicitar confirmar eliminación
+    <b>Sistema</b> permite solicitar cancelar eliminación
     end note
 
     SolicitandoConfirmacion -[#green]-> c
@@ -60,4 +61,4 @@ note on link
 Eliminación cancelada, sin cambios
 end note
 
-@enduml
+@enduml

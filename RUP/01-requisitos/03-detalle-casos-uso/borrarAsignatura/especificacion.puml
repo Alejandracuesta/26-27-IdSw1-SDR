@@ -25,7 +25,8 @@ state borrarAsignatura as "borrarAsignatura()" {
     [*] -[#green]-> SolicitandoConfirmacion
     note on link
     <b>Sistema</b> presenta información de la Asignatura
-    <b>Sistema</b> permite solicitar confirmar/cancelar borrado
+    <b>Sistema</b> permite solicitar confirmar borrado
+    <b>Sistema</b> permite solicitar cancelar borrado
     end note
 
     SolicitandoConfirmacion -[#green]-> c
@@ -66,4 +67,4 @@ note on link
 Borrado cancelado, sin cambios
 end note
 
-@enduml
+@enduml
