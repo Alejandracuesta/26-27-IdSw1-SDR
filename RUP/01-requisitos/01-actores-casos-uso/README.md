@@ -25,7 +25,7 @@ Catálogo de actores, casos de uso agrupados por bloque funcional (**47 casos de
 
 ## Diagramas de casos de uso
 
-Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tareas`), coherentes con los paquetes del [modelo del dominio](../../00-modelo-del-dominio/README.md).
+Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Actividades`), coherentes con los paquetes del [modelo del dominio](../../00-modelo-del-dominio/README.md).
 
 ### Bloque Perfil
 
@@ -69,7 +69,7 @@ Organizados en cuatro bloques funcionales (`Perfil`, `Tiempo`, `Docencia` y `Tar
 
 <div align="center">
 
-![Casos de uso · Tareas](../../../images/RUP/01-requisitos/01-actores-casos-uso/actoresCasosUsoActividades.svg)
+![Casos de uso · Actividades](../../../images/RUP/01-requisitos/01-actores-casos-uso/actoresCasosUsoActividades.svg)
 
 <sub>Código fuente: [actoresCasosUsoActividades.puml](actoresCasosUsoActividades.puml)</sub>
 
@@ -107,7 +107,7 @@ Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_A
 
 - **Convención `verboEntidad()`**: cada caso de uso se nombra en camelCase con paréntesis (`crearTarea()`, `consultarAgenda()`, `actualizarJornada()`) usando los nombres de entidad del [modelo del dominio](../../00-modelo-del-dominio/diagramaDeClasesFormal.puml).
 - **Un actor `No Registrado` previo al login**: igual que en `pyCelda`, la validación de acceso la solicita un actor previo al rol autenticado (`No Registrado -- iniciarSesion()`), aunque `Docente` también figure asociado hasta consolidar las relaciones de apertura.
-- **Unificación de tareas de investigación**: el bloque separado de `Investigación` de la iteración inicial se integró en `Tareas` tras el modelo v6 (`casosDeUsoInvestigacion` fue retirado).
+- **Unificación de tareas de investigación**: el bloque separado de `Investigación` de la iteración inicial se integró en `Actividades` tras el modelo v6 (`casosDeUsoInvestigacion` fue retirado).
 
 > [!NOTE]
 > **Coherencia entre diagramas:** todos los casos de uso de los diagramas de contexto están en los diagramas de casos de uso, y todos los casos de uso de `Docente` y `Admin` aparecen en su diagrama de contexto. Quedan sin diagrama de contexto los de `No Registrado` (`registrarDocente()`) y los del actor `Tiempo`.
@@ -122,7 +122,7 @@ Estados: `SESION_CERRADA` · `SESION_INICIADA` · `AGENDAS_ABIERTA` · `AGENDA_A
 | Perfil | [Ver](../../../images/pizarras/casosDeUsoPerfil.png) | [Ver](../../../images/pizarras/casosDeUsoPerfilV2.png) | — |
 | Tiempo | [Ver](../../../images/pizarras/casosdeUsoTiempo.png) | [Ver](../../../images/pizarras/casosDeUsoTiempoV2.png) | — |
 | Docencia | [Ver](../../../images/pizarras/casosDeUsoDocencia.png) | [Ver](../../../images/pizarras/casosDeUsoDocenciaV2.png) | — |
-| Tareas | [Ver](../../../images/pizarras/casosDeUsoTareas.png) | [Ver](../../../images/pizarras/casosDeUsoTareasV2.png) | — |
+| Actividades | [Ver](../../../images/pizarras/casosDeUsoTareas.png) | [Ver](../../../images/pizarras/casosDeUsoTareasV2.png) | — |
 | Contexto del Docente | [Ver](../../../images/pizarras/diagramaContextoDocenteV1.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV2.png) | [Ver](../../../images/pizarras/diagramaContextoDocenteV3.png) |
 | Contexto del Admin | — | — | [Ver](../../../images/pizarras/diagramaContextoAdmin.png) |
 
