@@ -30,7 +30,7 @@ Material de trabajo y registro del proyecto que acompaña a los artefactos de in
 
 ## Plantilla y convenciones
 
-- **[Plantilla general de Markdown](plantilla-md.md)**: estructura base y bloque de navegación para redactar nuevos documentos `.md` o índices `README.md` según las normas de [`ESTRUCTURA.md`](../ESTRUCTURA.md#cómo-redactar-y-estructurar-archivos-markdown).
+- **[Plantilla general de Markdown](plantilla.md)**: estructura base y bloque de navegación para redactar nuevos documentos `.md` o índices `README.md` según las normas de [`ESTRUCTURA.md`](../ESTRUCTURA.md#cómo-redactar-y-estructurar-archivos-markdown).
 - **[Plantilla de sesión](sesiones/README.md)**: formato común para redactar nuevas actas (`sesionNN.md`), manteniendo numeración continua de requisitos (`RF-xx`, `RNF-xx`, `RN-xx`), etiquetas de origen (`C`, `P`, `Q`, `X`), decisiones del grupo (`D-xx`) y citas de minuto exacto.
 - **[Declaración de uso de IA](../AI-uso.md)**: registro del uso de herramientas de inteligencia artificial en el proyecto.
 
