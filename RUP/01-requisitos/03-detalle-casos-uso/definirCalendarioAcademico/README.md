@@ -43,7 +43,7 @@ Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estad
 |:-:|-|
 | 1 | `Admin` solicita definir calendario desde `SESION_INICIADA`. |
 | 2 | El sistema permite introducir curso y seleccionar modalidad manual o archivo. |
-| 3 | `Admin` introduce curso, selecciona manual, introduce fechas y tipos y solicita revisar. |
+| 3 | `Admin` introduce curso, selecciona manual, introduce fechas y tipos y solicita revisar. También puede solicitar cancelar. |
 | 4 | El sistema valida los datos y presenta el calendario para confirmar o cancelar. |
 | 5 | `Admin` solicita confirmar. El sistema establece el calendario y lo presenta en `CALENDARIO_ACADEMICO_ABIERTO`, con las acciones consultar día, actualizar calendario e inicio. |
 
@@ -67,7 +67,7 @@ Especificación del caso de uso `definirCalendarioAcademico()` (lote `L1`, estad
 - [Diagrama de contexto de Admin](../../01-actores-casos-uso/diagramaContextoAdmin.puml)
 - [Catálogo de Tiempo](../../01-actores-casos-uso/actoresCasosUsoTiempo.puml)
 - [Priorización](../../02-priorizar-casos-uso/README.md) — `L1`.
-- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `CalendarioAcad` y `Dia`.
+- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `CalendarioAcademico` 
 - [Sesión 01](../../../../docs/sesiones/sesion01.md) — `RF-01`, `RF-02`, `RF-05`, `RN-01C`, `RN-02C` (01:29–05:17).
 
 ---

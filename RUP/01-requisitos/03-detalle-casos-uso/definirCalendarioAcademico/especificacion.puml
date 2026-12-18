@@ -1,58 +1,69 @@
 @startuml definirCalendarioAcademico
 skinparam linetype polyline
+
 state SESION_INICIADA
-state "CALENDARIO_ACADEMICO_ABIERTO" as CALENDARIO_ACADEMICO_ABIERTO_SALIDA
-state "SESION_INICIADA" as SESION_INICIADA_SALIDA
+state CALENDARIO_ACADEMICO_ABIERTO
+
 SESION_INICIADA -[#green]-> definirCalendarioAcademico
 note on link
 <b>Admin</b> solicita definir calendario académico
 end note
-state "definirCalendarioAcademico()" as definirCalendarioAcademico {
-    state " " as Entrada
-    state " " as Manual
-    state " " as Archivo
-    state " " as Revision
-    state modo <<choice>>
-    state valido <<choice>>
-    [*] -[#green]-> Entrada
+
+state definirCalendarioAcademico as "definirCalendarioAcademico()" {
+
+    state " " as IntroduciendoDatos
+    state c <<choice>>
+    state decision <<choice>>
+
+    [*] -[#green]-> IntroduciendoDatos
     note on link
     <b>Sistema</b> permite introducir curso
     <b>Sistema</b> presenta selección de modalidad (manual o archivo)
     end note
-    Entrada -[#green]-> modo
+
+    IntroduciendoDatos -[#green]-> c
     note on link
     <b>Admin</b> introduce curso
     <b>Admin</b> selecciona modalidad
     end note
-    modo -[#green]-> Manual : [manual]
+
+    IntroduciendoDatos -[#blue]-> [*]
     note on link
+    <b>Admin</b> solicita cancelar
+    end note
+
+    c -[#green]-> Manual
+    note on link
+    [manual]
     <b>Sistema</b> permite introducir fechas
     <b>Sistema</b> permite introducir tipos de día
     <b>Sistema</b> permite solicitar revisar
     end note
-    modo -[#green]-> Archivo : [archivo]
+
+    c -[#green]-> Archivo
     note on link
+    [archivo]
     <b>Sistema</b> permite introducir archivo
     <b>Sistema</b> permite solicitar revisar
     end note
-    Manual -[#green]-> valido
+
+    state " " as Manual
+    state " " as Archivo
+
+    Manual -[#green]-> decision
     note on link
     <b>Admin</b> introduce fechas
     <b>Admin</b> introduce tipos de día
     <b>Admin</b> solicita revisar
     end note
-    Archivo -[#green]-> valido
+
+    Archivo -[#green]-> decision
     note on link
     <b>Admin</b> introduce archivo
     <b>Admin</b> solicita revisar
     end note
-    valido -[#red]-> Entrada
-    note on link
-    [curso vacío o existente, archivo ilegible,
-    fechas inválidas o repetidas, tipos inválidos o sin días]
-    <b>Sistema</b> presenta mensaje del motivo
-    end note
-    valido -[#green]-> Revision
+
+    decision -[#green]-> Confirmacion
     note on link
     [datos válidos y curso no definido]
     <b>Sistema</b> presenta curso
@@ -61,7 +72,17 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     <b>Sistema</b> permite solicitar confirmar
     <b>Sistema</b> permite solicitar cancelar
     end note
-    Revision -[#green]-> [*]
+
+    decision -[#red]-> IntroduciendoDatos
+    note on link
+    [curso vacío o existente, archivo ilegible,
+    fechas inválidas o repetidas, tipos inválidos o sin días]
+    <b>Sistema</b> presenta mensaje del motivo del error
+    end note
+
+    state " " as Confirmacion
+
+    Confirmacion -[#green]-> [*]
     note on link
     <b>Admin</b> solicita confirmar
     <b>Sistema</b> presenta calendario definido
@@ -69,11 +90,21 @@ state "definirCalendarioAcademico()" as definirCalendarioAcademico {
     <b>Sistema</b> permite solicitar actualizarCalendarioAcademico()
     <b>Sistema</b> permite solicitar abrirInicio()
     end note
-    Revision -[#blue]-> [*]
+
+    Confirmacion -[#blue]-> [*]
     note on link
     <b>Admin</b> solicita cancelar
     end note
 }
-definirCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO_SALIDA : CalendarioAcademico definido
-definirCalendarioAcademico -[#blue]-> SESION_INICIADA_SALIDA : Sin cambios
+
+definirCalendarioAcademico -[#green]-> CALENDARIO_ACADEMICO_ABIERTO
+note on link
+CalendarioAcademico definido
+end note
+
+definirCalendarioAcademico -[#blue]-> SESION_INICIADA
+note on link
+Sin cambios
+end note
+
 @enduml
