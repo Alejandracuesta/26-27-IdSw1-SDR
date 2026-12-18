@@ -1,10 +1,10 @@
 <div align="right">
 
-<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) · [Sesion 02](../sesion02.md) · [Sesion 03](../sesion03.md) · [Sesion 04 Final](../sesion04.md) [ **Transcript** ] · [Uso de IA](../../../AI-uso.md) ]</sub>
+<sub>[Inicio](../../../README.md) · [Estructura](../../../ESTRUCTURA.md) · [RUP](../../../RUP/README.md) · [Documentación](../../README.md) [ [Sesion 01](../sesion01.md) · [Sesion 02](../sesion02.md) · [Sesion 03](../sesion03.md) · [Reunión con el profesor 01](../reunionProfesor01.md) [ **Transcript** ] · [Uso de IA](../../../AI-uso.md) ]</sub>
 
 </div>
 
-# Sesión 04 Final: Presentación final del proyecto — Planificador Docente
+# Reunión con el profesor 01: Revisión del proyecto — Planificador Docente
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 
 </div>
 
-Transcripción de la presentación final del Planificador Docente ante el profesor Masías. Recoge la exposición del trabajo realizado por el Grupo 4 durante el semestre y la revisión del repositorio, la documentación y los modelos del proyecto.
+Transcripción de la reunión de revisión del proyecto Planificador Docente con el profesor Masías. Recoge el trabajo realizado hasta el momento por el Grupo 4, la revisión del repositorio, la documentación y los modelos del proyecto, así como las observaciones y recomendaciones para continuar su desarrollo.
 
 ## 1. Metadatos de la Sesión
 
@@ -20,7 +20,7 @@ Transcripción de la presentación final del Planificador Docente ante el profes
 | :--- | :--- |
 | **Fecha** | 2026-12-17 |
 | **Duración** | 01:16:18 |
-| **Contexto / Ámbito** | Reunión final del proyecto Planificador Docente: presentación del trabajo realizado a partir de las reuniones con el cliente, revisión del repositorio de GitHub y valoración de los modelos de ingeniería del software. |
+| **Contexto / Ámbito** | Reunión de revisión del estado actual del proyecto Planificador Docente con el profesor Masías: revisión del repositorio de GitHub, la documentación y los modelos de ingeniería del software, e identificación de mejoras para continuar el proyecto. |
 | **Archivo de Origen** | `Reunion_Masias.mp3` |
 | **Estado** | Transcripción estructurada y revisada |
 
@@ -32,6 +32,7 @@ Transcripción de la presentación final del Planificador Docente ante el profes
 | :------------ | :----------- | :------------ |
 | **[PROF]** | **Profesor** | Manuel Masías, profesor de Ingeniería del Software I |
 | **[GR]** | **Grupo** | Miembros del equipo de desarrollo |
+
 ---
 
 ## 3. Transcripción
@@ -521,6 +522,8 @@ Transcripción de la presentación final del Planificador Docente ante el profes
 `[01:15:10]` **Grupo:** A las dos.
 
 `[01:15:16]` **Profesor:** El texto es un problema porque está sujeto a interpretaciones y no permite que emerjan todos estos casos límite. Ya os he puesto el ejemplo de la sesión cancelada. Al leer un párrafo, no está estructurado. Como alternativa al texto admitiría una lista numerada, incluso con subniveles, pero no prosa sin estructurar. Si ya vais a hacer el esfuerzo de estructurarlo, pasad directamente al diagrama. ¿Cómo entendéis mejor un código cuando estáis aprendiendo a programar? Con pseudocódigo o con un diagrama de flujo. Pensad en Scratch, que ha tenido mucho alcance para enseñar programación: es una representación estructurada.
+
+`[01:16:19]` **Grupo:** Sí. En este caso, además, cuando seas profesor y les pidas a tus alumnos que… [La grabación termina con la frase incompleta.]
 
 ---
 
