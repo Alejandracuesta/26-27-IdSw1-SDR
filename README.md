@@ -76,8 +76,8 @@
 | [Glosario](docs/README.md) | 🟡 Incluido en las actas de cada sesión (01–03) |
 | [Encontrar actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) | ✅ 4 diagramas por bloque (47 CdU) y diagramas de contexto de `Docente` y `Admin` |
 | [Priorizar casos de uso](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | ✅ Lotes `L0`–`L3`, validados por el cliente en la sesión 3 |
-| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (7 completados, 9 en curso, 31 pendientes de 47) |
-| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 7 casos de uso) |
+| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (9 completados, 9 en curso, 29 pendientes de 47) |
+| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 9 casos de uso) |
 | [Estructurar el modelo de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | ⏳ Pendiente |
 
 </details>

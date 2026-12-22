@@ -1,0 +1,59 @@
+@startuml iniciarSesion
+
+skinparam linetype polyline
+
+state SESION_CERRADA
+state SESION_INICIADA_SALIDA as "SESION_INICIADA"
+state SESION_CERRADA_SALIDA as "SESION_CERRADA"
+
+SESION_CERRADA -[#green]-> iniciarSesion
+note on link
+<b>Docente</b> solicita iniciar sesión
+end note
+
+state iniciarSesion as "iniciarSesion()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> permite introducir correo
+    <b>Sistema</b> permite introducir contraseña
+    <b>Sistema</b> permite solicitar entrar
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce correo
+    <b>Docente</b> introduce contraseña
+    <b>Docente</b> solicita entrar
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [correo registrado y contraseña correcta]
+    <b>Sistema</b> presenta el inicio del Docente
+    end note
+
+    c -[#red]-> [*]
+    note on link
+    [falta el correo o la contraseña,
+    correo no registrado o contraseña incorrecta]
+    <b>Sistema</b> presenta mensaje de datos de acceso no válidos
+    end note
+}
+
+iniciarSesion -[#green]-> SESION_INICIADA_SALIDA
+note on link
+[datos de acceso válidos]
+Sesión iniciada
+end note
+
+iniciarSesion -[#red]-> SESION_CERRADA_SALIDA
+note on link
+[datos de acceso no válidos]
+Sin sesión, puede volver a intentarlo
+end note
+
+@enduml
