@@ -37,7 +37,7 @@ Especificación y prototipado del caso de uso `iniciarSesion()` (lote `L1`, esta
 
 | Atributo | Valor |
 |-|-|
-| **Actor** | `Docente` / `Admin` (hereda de `Docente`) · `No Registrado` (solo llega al flujo de error) |
+| **Actor** | `No Registrado` (usuario que todavía no ha iniciado sesión) |
 | **Objetivo** | Entrar en el planificador con su correo y su contraseña |
 | **Tipo** | `Primario`, `esencial` |
 | **Nivel** | `Subfunción` |
@@ -50,21 +50,21 @@ Especificación y prototipado del caso de uso `iniciarSesion()` (lote `L1`, esta
 
 | Paso | Interacción Actor — Sistema |
 |:-:|-|
-| 1 | `Docente` solicita iniciar sesión desde `SESION_CERRADA`. |
+| 1 | `No Registrado` solicita iniciar sesión desde `SESION_CERRADA`. |
 | 2 | El sistema permite introducir el correo y la contraseña, y permite solicitar entrar. |
-| 3 | `Docente` introduce su correo y su contraseña, y solicita entrar. |
-| 4 | El sistema comprueba que el correo está registrado y la contraseña es correcta, presenta el inicio del `Docente` y transiciona a `SESION_INICIADA`. |
+| 3 | `No Registrado` introduce su correo y su contraseña, y solicita entrar. |
+| 4 | El sistema comprueba que el correo está registrado y la contraseña es correcta, presenta el inicio del `Docente` y transiciona a `SESION_INICIADA`. A partir de aquí, el usuario actúa como `Docente` (o `Admin`). |
 
 ### Flujos alternativos y excepciones
 
 | Punto de desviación | Descripción y resolución del sistema |
 |-|-|
 | Paso 4 (datos de acceso no válidos) | Si falta el correo o la contraseña, el correo no está registrado o la contraseña no es correcta, el sistema presenta el mensaje «El correo o la contraseña no son correctos» y vuelve a `SESION_CERRADA`, sin sesión. Desde ahí se puede volver a intentar. |
-| Paso 4 (`No Registrado`) | Un usuario sin cuenta llega siempre al flujo anterior, porque su correo no está registrado. Para tener cuenta tiene que usar `registrarDocente()`. |
 
 ## Notas de diseño y trazabilidad
 
 - **Correspondencia con el contexto**: el éxito es `SESION_CERRADA --> SESION_INICIADA : iniciarSesion()` y el error es el bucle `SESION_CERRADA --> SESION_CERRADA : iniciarSesion()` de los dos diagramas de contexto.
+- **Actor `No Registrado`**: como en `pyCelda`, el inicio de sesión lo solicita un actor previo al usuario autenticado. El `Docente` no lanza `iniciarSesion()`: lo es cuando ya ha entrado. Si el correo no tiene cuenta, el usuario cae en el flujo de error y tiene que registrarse con `registrarDocente()`.
 - **Un solo mensaje de error**: no se dice si falla el correo o la contraseña, para no revelar qué correos tienen cuenta.
 - **Correspondencia con el wireframe**: los campos (`Correo`, `Contraseña`) y el botón `[Entrar]` son los de la especificación. El aviso en rojo corresponde a la salida `#red`.
 - **Decisiones pendientes de validación**:
@@ -76,7 +76,7 @@ Especificación y prototipado del caso de uso `iniciarSesion()` (lote `L1`, esta
 
 - [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_CERRADA --> SESION_INICIADA : iniciarSesion()` y bucle de error en `SESION_CERRADA`
 - [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — mismas transiciones
-- [`actoresCasosUsoPerfil.puml`](../../01-actores-casos-uso/actoresCasosUsoPerfil.puml) — `No Registrado` y `Docente` asociados a `iniciarSesion()`
+- [`actoresCasosUsoPerfil.puml`](../../01-actores-casos-uso/actoresCasosUsoPerfil.puml) — `No Registrado` asociado a `iniciarSesion()`
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L1`
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — atributo `correo` de `Docente`
 - [Sesión 03](../../../../docs/sesiones/sesion03.md) — glosario: el `No Registrado` solo puede registrarse o iniciar sesión

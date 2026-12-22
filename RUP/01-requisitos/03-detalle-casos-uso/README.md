@@ -32,7 +32,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L1` | [`consultarJornada()`](consultarJornada/README.md) | `Docente`, `Admin` | ✅ |
 | `L1` | [`abrirPerfil()`](abrirPerfil/README.md) | `Docente`, `Admin` | ✅ |
 | `L1` | `abrirTareas()` | `Docente`, `Admin` | ⏳ |
-| `L1` | [`iniciarSesion()`](iniciarSesion/README.md) | `No Registrado`, `Docente`, `Admin` | ✅ |
+| `L1` | [`iniciarSesion()`](iniciarSesion/README.md) | `No Registrado` | ✅ |
 | `L1` | [`definirCalendarioAcademico()`](definirCalendarioAcademico/README.md) | `Admin` | 🟡 |
 | `L1` | `actualizarCalendarioAcademico()` | `Admin` | ⏳ |
 | `L1` | [`consultarDocentes()`](consultarDocentes/README.md) | `Admin` | 🟡 |

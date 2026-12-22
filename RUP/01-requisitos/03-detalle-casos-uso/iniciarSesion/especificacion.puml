@@ -8,7 +8,7 @@ state SESION_CERRADA_SALIDA as "SESION_CERRADA"
 
 SESION_CERRADA -[#green]-> iniciarSesion
 note on link
-<b>Docente</b> solicita iniciar sesión
+<b>No Registrado</b> solicita iniciar sesión
 end note
 
 state iniciarSesion as "iniciarSesion()" {
@@ -25,9 +25,9 @@ state iniciarSesion as "iniciarSesion()" {
 
     SolicitandoDatos -[#green]-> c
     note on link
-    <b>Docente</b> introduce correo
-    <b>Docente</b> introduce contraseña
-    <b>Docente</b> solicita entrar
+    <b>No Registrado</b> introduce correo
+    <b>No Registrado</b> introduce contraseña
+    <b>No Registrado</b> solicita entrar
     end note
 
     c -[#green]-> [*]

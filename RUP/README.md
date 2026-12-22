@@ -59,7 +59,7 @@ Inventario de los **47 casos de uso** recogidos actualmente en los diagramas de 
 | Bloque | Caso de uso | Actor principal | Actores y CdU | Contexto | Detalle | Análisis / Diseño |
 |-|-|-|:-:|:-:|:-:|:-:|
 | **Perfil** | `registrarDocente()` | `No Registrado` | ✅ | ⏳ | ⏳ | — |
-| **Perfil** | [`iniciarSesion()`](01-requisitos/03-detalle-casos-uso/iniciarSesion/README.md) | `No Registrado`, `Docente` | ✅ | ✅ | ✅ | — |
+| **Perfil** | [`iniciarSesion()`](01-requisitos/03-detalle-casos-uso/iniciarSesion/README.md) | `No Registrado` | ✅ | ✅ | ✅ | — |
 | **Perfil** | [`cerrarSesion()`](01-requisitos/03-detalle-casos-uso/cerrarSesion/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
 | **Perfil** | [`abrirInicio()`](01-requisitos/03-detalle-casos-uso/abrirInicio/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
 | **Perfil** | [`abrirPerfil()`](01-requisitos/03-detalle-casos-uso/abrirPerfil/README.md) | `Docente` | ✅ | ✅ | ✅ | — |

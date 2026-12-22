@@ -1,6 +1,6 @@
 @startsalt iniciarSesion-wireframe
 {
-    {+ Vista de Docente sin sesión }
+    {+ Vista de No Registrado }
     ====
     <b>Planificador docente · Iniciar sesión</b>
     ====
@@ -15,7 +15,7 @@
 
 @startsalt iniciarSesion-wireframe-error
 {
-    {+ Vista de Docente sin sesión · datos no válidos }
+    {+ Vista de No Registrado · datos no válidos }
     ====
     <b>Planificador docente · Iniciar sesión</b>
     ====
