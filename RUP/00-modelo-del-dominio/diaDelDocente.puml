@@ -17,9 +17,16 @@ Docente -> Planificador : consulta su jornada
 Planificador --> Docente : hora de inicio y de fin
 Docente -> Planificador : empieza la jornada
 
+Tiempo -> Planificador : comienza la jornada
+Planificador --> Docente : aviso con las tareas de hoy (solo informativo)
+
 loop durante la jornada
   alt toca clase
     Docente -> Planificador : empieza la clase
+    opt la clase se interrumpe (simulacro, incidencia)
+      Planificador --> Docente : la clase sigue en curso
+      Docente -> Planificador : la retoma más tarde
+    end
     Docente -> Planificador : termina la clase
   else toca tarea
     Docente -> Planificador : abre la tarea
@@ -27,7 +34,6 @@ loop durante la jornada
   end
   opt surge un imprevisto (tutoría, reunión)
     Docente -> Planificador : lo apunta como tarea y le busca hueco
-    Planificador --> Docente : la tarea que no se ha podido hacer vuelve a planificarse
   end
 end
 
@@ -35,7 +41,9 @@ Tiempo -> Planificador : pasan varios días sin hacer una tarea
 Planificador --> Docente : avisa de la tarea pendiente
 
 Tiempo -> Planificador : llega la hora de fin
-Planificador --> Docente : cierra la jornada
+Planificador --> Docente : pide el seguimiento de la jornada
+Docente -> Planificador : indica tareas completadas y sesiones impartidas
+Planificador --> Docente : lo no completado queda pendiente
 
 Docente -> Planificador : sale del planificador
 @enduml

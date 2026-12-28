@@ -21,6 +21,7 @@ package "Perfil y Tiempo" {
   class Agenda {
     fecha
     vista : día, semana
+    
   }
 
   class CalendarioAcademico {
@@ -80,7 +81,7 @@ CalendarioAcademico -- Agenda : se ajusta a <
 Jornada -- Agenda : organiza <
 
 Docente -- Asignatura : imparte >
-Asignatura -- Sesión : se divide en >
+Asignatura -- Sesión : tiene >
 Asignatura -- Tarea : conlleva >
 
 Docente -- Tarea : realiza >
