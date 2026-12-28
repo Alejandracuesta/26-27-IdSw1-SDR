@@ -76,8 +76,8 @@
 | [Glosario](docs/README.md) | 🟡 Incluido en las actas de cada sesión (01–03) |
 | [Encontrar actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) | ✅ 4 diagramas por bloque (47 CdU) y diagramas de contexto de `Docente` y `Admin` |
 | [Priorizar casos de uso](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | ✅ Lotes `L0`–`L3`, validados por el cliente en la sesión 3 |
-| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (7 completados, 9 en curso, 31 pendientes de 47) |
-| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 7 casos de uso) |
+| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (9 completados, 9 en curso, 29 pendientes de 47) |
+| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 9 casos de uso) |
 | [Estructurar el modelo de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | ⏳ Pendiente |
 
 </details>
@@ -122,7 +122,13 @@ Se desarrolla, en un caso real, la disciplina de requisitado, que es la puerta d
 
 ---
 
-<sub>**Cliente:** Jose Manuel Breñosa · **Grupo 4:** [@Alejandracuesta](https://github.com/Alejandracuesta) (coordinadora) · [@ismaelcobo](https://github.com/ismaelcobo) · [@alejandrodelapena](https://github.com/alejandrodelapena) · [@juanquintanaing](https://github.com/juanquintanaing) · [@UNE-Jose](https://github.com/UNE-Jose) · [@Emiliomuci](https://github.com/Emiliomuci) · [@Daniel-Cotarelo](https://github.com/Daniel-Cotarelo) · [Uso de IA](AI-uso.md)</sub>
+<div align="center">
+
+**Cliente:** Jose Manuel Breñosa<br>
+**Grupo 4:** [@Alejandracuesta](https://github.com/Alejandracuesta) *(coordinadora)* · [@ismaelcobo](https://github.com/ismaelcobo) · [@alejandrodelapena](https://github.com/alejandrodelapena) · [@juanquintanaing](https://github.com/juanquintanaing)<br>
+[@UNE-Jose](https://github.com/UNE-Jose) · [@Emiliomuci](https://github.com/Emiliomuci) · [@Daniel-Cotarelo](https://github.com/Daniel-Cotarelo) · [Uso de IA](AI-uso.md)
+
+</div>
 
 <div align="center">
 <sub>Ingeniería del Software I · Universidad Europea del Atlántico · 2026–2027 · <a href="https://github.com/mmasias/idsw1">Temario de la asignatura</a></sub>

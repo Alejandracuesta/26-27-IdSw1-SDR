@@ -1,0 +1,11 @@
+@startsalt cerrarSesion-wireframe
+{
+    {+ Vista tras cerrar sesión }
+    ====
+    <b>Planificador docente</b>
+    ====
+    Has cerrado sesión.
+    --
+    [Iniciar sesión]
+}
+@endsalt
