@@ -4,7 +4,7 @@ skinparam classAttributeIconSize 0
 skinparam packageStyle rectangle
 hide empty methods
 hide circle
-left to right direction
+top to bottom direction
 
 package "Perfil y Tiempo" {
 
@@ -21,7 +21,6 @@ package "Perfil y Tiempo" {
   class Agenda {
     fecha
     vista : día, semana
-    
   }
 
   class CalendarioAcademico {
