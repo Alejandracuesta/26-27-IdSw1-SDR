@@ -122,7 +122,13 @@ Se desarrolla, en un caso real, la disciplina de requisitado, que es la puerta d
 
 ---
 
-<sub>**Cliente:** Jose Manuel Breñosa · **Grupo 4:** [@Alejandracuesta](https://github.com/Alejandracuesta) (coordinadora) · [@ismaelcobo](https://github.com/ismaelcobo) · [@alejandrodelapena](https://github.com/alejandrodelapena) · [@juanquintanaing](https://github.com/juanquintanaing) · [@UNE-Jose](https://github.com/UNE-Jose) · [@Emiliomuci](https://github.com/Emiliomuci) · [@Daniel-Cotarelo](https://github.com/Daniel-Cotarelo) · [Uso de IA](AI-uso.md)</sub>
+<div align="center">
+
+**Cliente:** Jose Manuel Breñosa<br>
+**Grupo 4:** [@Alejandracuesta](https://github.com/Alejandracuesta) *(coordinadora)* · [@ismaelcobo](https://github.com/ismaelcobo) · [@alejandrodelapena](https://github.com/alejandrodelapena) · [@juanquintanaing](https://github.com/juanquintanaing)<br>
+[@UNE-Jose](https://github.com/UNE-Jose) · [@Emiliomuci](https://github.com/Emiliomuci) · [@Daniel-Cotarelo](https://github.com/Daniel-Cotarelo) · [Uso de IA](AI-uso.md)
+
+</div>
 
 <div align="center">
 <sub>Ingeniería del Software I · Universidad Europea del Atlántico · 2026–2027 · <a href="https://github.com/mmasias/idsw1">Temario de la asignatura</a></sub>
