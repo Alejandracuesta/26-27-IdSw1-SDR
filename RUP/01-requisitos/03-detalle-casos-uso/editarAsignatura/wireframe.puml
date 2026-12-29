@@ -1,0 +1,33 @@
+@startsalt editarAsignatura-wireframe
+{
+    {+ Vista de Docente · desde una Asignatura }
+    ====
+    <b>Planificador docente · Editar asignatura</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {
+        <b>Nombre de la asignatura (*):</b> | "Ingeniería del Software I          "
+        <b>Cuatrimestre (*):</b>            | ^1º^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt editarAsignatura-wireframe-error
+{
+    {+ Vista de Docente · dato no válido }
+    ====
+    <b>Planificador docente · Editar asignatura</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    <color:red><b>Error: ya existe otra asignatura con ese nombre.</b></color>
+    ====
+    {
+        <b>Nombre de la asignatura (*):</b> | "Programación I                     "
+        <b>Cuatrimestre (*):</b>            | ^1º^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt

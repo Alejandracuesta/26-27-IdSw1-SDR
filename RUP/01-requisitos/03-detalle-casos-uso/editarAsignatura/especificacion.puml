@@ -1,0 +1,63 @@
+@startuml editarAsignatura
+
+skinparam linetype polyline
+
+state ASIGNATURA_ABIERTA
+state ASIGNATURA_ABIERTA_SALIDA as "ASIGNATURA_ABIERTA"
+
+ASIGNATURA_ABIERTA -[#green]-> editarAsignatura
+note on link
+<b>Docente</b> solicita editar Asignatura
+end note
+
+state editarAsignatura as "editarAsignatura()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta los datos actuales de la Asignatura
+    <b>Sistema</b> permite introducir nombre
+    <b>Sistema</b> presenta selección de cuatrimestre
+    <b>Sistema</b> permite solicitar guardar
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce nombre
+    <b>Docente</b> selecciona cuatrimestre
+    <b>Docente</b> solicita guardar
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [nombre y cuatrimestre introducidos
+    y nombre no usado por otra Asignatura]
+    <b>Sistema</b> presenta los datos actualizados
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [falta el nombre o el cuatrimestre,
+    o nombre ya usado por otra Asignatura]
+    <b>Sistema</b> presenta mensaje del dato que falta o no es válido
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+editarAsignatura -[#green]-> ASIGNATURA_ABIERTA_SALIDA
+note on link
+Asignatura actualizada
+end note
+
+editarAsignatura -[#blue]-> ASIGNATURA_ABIERTA_SALIDA
+note on link
+Edición cancelada, sin cambios
+end note
+
+@enduml
