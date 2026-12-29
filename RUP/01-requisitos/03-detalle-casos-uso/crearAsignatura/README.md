@@ -12,13 +12,22 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, estado: `✅ completado`).
 
 <div align="center">
 
 | ![Especificación de `crearAsignatura()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearAsignatura/especificacion.svg) |
-|:-:|
+|-|
 | <div align="right"><sup>Código fuente: [especificacion.puml](especificacion.puml)</sup></div> |
+
+</div>
+
+<div align="center">
+
+| Formulario de creación | Asignatura ya existente |
+|:-:|:-:|
+| ![Wireframe de `crearAsignatura()` con el formulario para introducir los datos de la asignatura](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearAsignatura/wireframe.svg) | ![Wireframe de `crearAsignatura()` con el aviso de asignatura ya creada](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearAsignatura/wireframe-error.svg) |
+| | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
 
@@ -27,9 +36,9 @@ Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, es
 <div align="center">
 
 | Atributo | Valor |
-|:-|:-|
-| **Actor** | `Docente` |
-| **Objetivo** | Crear una nueva asignatura introduciendo sus datos y acceder a su información. |
+|-|-|
+| **Actor** | `Docente` / `Admin` (hereda de `Docente`) |
+| **Objetivo** | Crear una nueva `Asignatura` introduciendo su nombre y su cuatrimestre, y acceder a su información |
 | **Tipo** | `Primario`, `real` |
 | **Nivel** | `Objetivo de usuario` |
 
@@ -37,42 +46,29 @@ Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, es
 
 ## Flujo de eventos
 
-### Flujo principal (*Happy Path*)
-
-| Paso | Interacción Actor — Sistema |
-|:-:|:-|
-| 1 | El `Docente` solicita crear una nueva asignatura desde el estado `ASIGNATURAS_ABIERTA`. |
-| 2 | El sistema presenta el formulario para introducir los datos de la asignatura. |
-| 3 | El `Docente` introduce los datos de la asignatura y solicita guardarla. |
-| 4 | El sistema comprueba que la asignatura no exista previamente. |
-| 5 | El sistema registra la nueva asignatura y confirma su creación. |
-| 6 | El sistema presenta la información de la asignatura y transiciona al estado `ASIGNATURA_ABIERTA`. |
-
 ### Flujos alternativos y excepciones
 
 | Punto de desviación | Descripción y resolución del sistema |
-|:-|:-|
-| Paso `4` (`Asignatura ya existente`) | Si el docente introduce una asignatura que ya tiene creada, el sistema informa de que la asignatura ya existe y solicita modificar los datos. El docente puede corregirlos y volver a solicitar el guardado. |
-| Paso `3` (`Cancelación`) | Si el `Docente` solicita cancelar la creación, el sistema no registra la asignatura y vuelve al estado `ASIGNATURAS_ABIERTA`, sin realizar cambios. |
+|-|-|
+| Al solicitar guardar (asignatura ya existente) | Si el `Docente` introduce una asignatura que ya está creada, el sistema informa de que la asignatura ya existe y solicita modificar los datos. El `Docente` puede corregirlos y volver a solicitar el guardado. |
+| Durante la introducción de datos (cancelación) | Si el `Docente` solicita cancelar la creación, el sistema no registra la asignatura y vuelve a `ASIGNATURAS_ABIERTA`, sin realizar cambios. |
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**: El sistema comprueba que la asignatura no esté creada previamente para evitar duplicados.
-- **Correspondencia con el wireframe**: La interfaz debe mostrar un formulario para introducir los datos de la asignatura, permitir guardar o cancelar la operación y mostrar un mensaje si la asignatura ya existe.
-- **Estados implicados**:
-  - `ASIGNATURAS_ABIERTA`: estado de origen.
-  - `ASIGNATURA_ABIERTA`: estado de destino cuando la creación se realiza correctamente.
-- **Resultados posibles**:
-  - Asignatura creada correctamente y acceso a `ASIGNATURA_ABIERTA`.
-  - Creación bloqueada porque la asignatura ya existe, permitiendo corregir los datos.
-  - Creación cancelada, sin cambios, y retorno a `ASIGNATURAS_ABIERTA`.
+- **Reglas aplicadas**: el nombre y el cuatrimestre son obligatorios, porque son los atributos de `Asignatura` en el modelo del dominio. El sistema comprueba que la asignatura no esté creada previamente para evitar duplicados. [`editarAsignatura()`](../editarAsignatura/README.md) aplica la misma validación.
+- **Entrada y salidas**: según el diagrama de contexto, se entra desde `ASIGNATURAS_ABIERTA` con el botón `Crear asignatura` del wireframe de [`accederAsignaturas()`](../accederAsignaturas/README.md). Si se crea, se pasa a `ASIGNATURA_ABIERTA` con la información de la nueva asignatura; si se cancela, se vuelve a `ASIGNATURAS_ABIERTA` sin cambios.
+- **Correspondencia con el wireframe**: el formulario presenta el nombre como texto y el cuatrimestre como desplegable. Los botones `Guardar` y `Cancelar` corresponden a las transiciones `#green` y `#blue`, y el aviso en rojo a la transición `#red`, que vuelve a la introducción de datos.
 
 ## Referencias
 
-- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificación del caso de uso.
-- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidades y relaciones implicadas.
-- [Diagrama de especificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearAsignatura/especificacion.svg) — interacción entre el docente y el sistema.
-- [Diagrama de contexto](../../01-actores-casos-uso/diagramaContextoDocente.puml) — estados y transiciones asociados a la creación de una asignatura.
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `ASIGNATURAS_ABIERTA --> ASIGNATURA_ABIERTA : crearAsignatura()`
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — hereda la misma transición del `Docente`
+- [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`
+- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Asignatura` (`nombreAsignatura`, `cuatrimestre`) y su relación con `Docente`
+- [`accederAsignaturas()`](../accederAsignaturas/README.md) — listado de asignaturas desde el que se crea una nueva
+- [`editarAsignatura()`](../editarAsignatura/README.md) — misma validación del nombre de la asignatura
+- [Sesión 02](../../../../docs/sesiones/sesion02.md) — glosario: la asignatura es una materia impartida en un cuatrimestre que se divide en sesiones y conlleva tareas docentes
 
 ---
 
@@ -80,4 +76,4 @@ Especificación y prototipado del caso de uso `crearAsignatura()` (lote `L2`, es
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>

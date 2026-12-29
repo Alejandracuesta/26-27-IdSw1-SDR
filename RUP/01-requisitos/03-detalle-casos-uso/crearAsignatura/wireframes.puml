@@ -1,0 +1,33 @@
+@startsalt crearAsignatura-wireframe
+{
+    {+ Vista de Docente · desde Asignaturas }
+    ====
+    <b>Planificador docente · Crear asignatura</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {
+        <b>Nombre de la asignatura (*):</b> | "Lenguajes de Programación          "
+        <b>Cuatrimestre (*):</b>            | ^2º^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt crearAsignatura-wireframe-error
+{
+    {+ Vista de Docente · asignatura ya existente }
+    ====
+    <b>Planificador docente · Crear asignatura</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    <color:red><b>La asignatura ya está creada. Modifica los datos.</b></color>
+    ====
+    {
+        <b>Nombre de la asignatura (*):</b> | "Ingeniería del Software I          "
+        <b>Cuatrimestre (*):</b>            | ^1º^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
