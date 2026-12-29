@@ -32,6 +32,5 @@ D -- UC11
 ' Generalización del Administrador
 A --|> D
 ' Relaciones del Tiempo
-T -- UC11
 T -- UC12
 @enduml

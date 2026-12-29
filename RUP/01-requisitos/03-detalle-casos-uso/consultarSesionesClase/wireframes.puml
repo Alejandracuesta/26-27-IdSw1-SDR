@@ -1,0 +1,31 @@
+@startsalt consultarSesionesClase-wireframe
+{
+    {+ Vista de Docente · sesiones de clase }
+    ====
+    { [Volver a asignatura] | [Crear sesión] }
+    ====
+    <b>Ingeniería del Software I › Sesiones de clase</b>
+    <b>Cuatrimestre:</b> 1.º · Curso 2026-2027
+    {#
+        <b>Fecha | <b>Horario | <b>Tipo | <b>Tipo de aula | <b>Estado | . | .
+        10/12/2026 | 09:00 - 11:00 | Teórica | Proyector | IMPARTIDA | [Abrir] | .
+        15/12/2026 | 09:00 - 11:00 | Teórica | Proyector | EN CURSO | [Abrir] | [Terminar]
+        17/12/2026 | 11:00 - 13:00 | Práctica | Ordenadores | PROGRAMADA | [Abrir] | [Cancelar]
+        18/12/2026 | 10:00 - 12:00 | Examen | Proyector | PROGRAMADA | [Abrir] | [Cancelar]
+        22/12/2026 | 09:00 - 11:00 | Teórica | Proyector | CANCELADA | [Abrir] | .
+    }
+}
+@endsalt
+
+@startsalt consultarSesionesClase-wireframe-sinSesiones
+{
+    {+ Vista de Docente · sin sesiones programadas }
+    ====
+    { [Volver a asignatura] | [Crear sesión] }
+    ====
+    <b>Ingeniería del Software I › Sesiones de clase</b>
+    <b>Cuatrimestre:</b> 1.º · Curso 2026-2027
+    --
+    Esta asignatura todavía no tiene sesiones de clase programadas.
+}
+@endsalt

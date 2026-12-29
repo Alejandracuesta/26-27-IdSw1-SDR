@@ -21,7 +21,7 @@ Catálogo de actores, casos de uso agrupados por bloque funcional (**47 casos de
 | **`No Registrado`** | El usuario antes de tener sesión o cuenta activa: puede registrarse (`registrarDocente()`) e iniciar sesión (`iniciarSesion()`). |
 | **`Docente`** | El profesor en su uso diario: gestiona su perfil, consulta su agenda/calendario/jornada, organiza sus asignaturas y sesiones, y crea, planifica o divide tareas y recursos. |
 | **`Admin`** | Hereda de `Docente` (`Admin --|> Docente`) y añade la administración del calendario académico, incluido el tipo de cada día (`definirCalendarioAcademico()`, `actualizarCalendarioAcademico()`) y de los docentes (`consultarDocentes()`, `eliminarDocente()`). |
-| **`Tiempo`** | Actor temporal que dispara acciones automáticas por el paso del tiempo, sin intervención manual (`terminarJornada()`, `comenzarSesionClase()`, `terminarSesionClase()`, `alertarTarea()`). |
+| **`Tiempo`** | Actor temporal que dispara acciones automáticas por el paso del tiempo, sin intervención manual (`terminarJornada()`, `comenzarSesionClase()`, `alertarTarea()`). |
 
 ## Diagramas de casos de uso
 

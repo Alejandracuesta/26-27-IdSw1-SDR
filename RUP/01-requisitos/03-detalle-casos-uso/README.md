@@ -49,16 +49,16 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | [`actualizarPerfil()`](actualizarPerfil/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | [`eliminarPerfil()`](eliminarPerfil/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `editarAsignatura()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `consultarSesionesClase()` | `Docente`, `Admin` | ⏳ |
+| `L2` | [`consultarSesionesClase()`](consultarSesionesClase/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `editarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `terminarSesionClase()` | `Docente`, `Admin`, `Tiempo` | ⏳ |
+| `L2` | [`terminarSesionClase()`](terminarSesionClase/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `consultarSesionClase()` | `Docente`, `Admin` | ⏳ |
+| `L2` | [`consultarSesionClase()`](consultarSesionClase/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `crearSesionClase()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `alertarTarea()` | `Tiempo` | ⏳ |
 | `L2` | `iniciarJornada()` | `Docente`, `Admin` | ⏳ |
@@ -72,7 +72,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 
 </div>
 
-**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **9 completados**, **9 en curso** y **29 pendientes** de 47.
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **12 completados**, **9 en curso** y **26 pendientes** de 47.
 
 ## Estructura por caso de uso
 

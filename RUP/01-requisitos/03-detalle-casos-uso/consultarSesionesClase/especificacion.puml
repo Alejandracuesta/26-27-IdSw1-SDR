@@ -1,0 +1,44 @@
+@startuml consultarSesionesClase
+
+skinparam linetype polyline
+
+state ASIGNATURA_ABIERTA
+state SESION_CLASE_ABIERTA
+state SESIONES_CLASE_ABIERTA_SALIDA as "SESIONES_CLASE_ABIERTA"
+
+ASIGNATURA_ABIERTA -[#green]-> consultarSesionesClase
+note on link
+<b>Docente</b> solicita consultar sesiones de clase de la Asignatura
+end note
+
+SESION_CLASE_ABIERTA -[#green]-> consultarSesionesClase
+note on link
+<b>Docente</b> solicita consultar sesiones de clase de la Asignatura
+end note
+
+state consultarSesionesClase as "consultarSesionesClase()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta el nombre de la Asignatura
+    <b>Sistema</b> presenta el listado de sesiones de clase de la Asignatura
+    <b>Sistema</b> muestra la fecha programada de cada sesión
+    <b>Sistema</b> muestra la hora de inicio de cada sesión
+    <b>Sistema</b> muestra la hora de fin de cada sesión
+    <b>Sistema</b> muestra el tipo de cada sesión
+    <b>Sistema</b> muestra el tipo de aula de cada sesión
+    <b>Sistema</b> muestra el estado de cada sesión
+    <b>Sistema</b> permite solicitar crearSesionClase()
+    <b>Sistema</b> permite solicitar consultarSesionClase()
+    <b>Sistema</b> permite solicitar cancelarSesionClase() [sesión PROGRAMADA]
+    <b>Sistema</b> permite solicitar terminarSesionClase() [sesión EN CURSO]
+    <b>Sistema</b> permite solicitar accederAsignatura()
+    end note
+}
+
+consultarSesionesClase -[#green]-> SESIONES_CLASE_ABIERTA_SALIDA
+note on link
+Listado de sesiones de clase presentado
+end note
+
+@enduml
