@@ -1,0 +1,26 @@
+@startsalt completarTarea-wireframe
+{
+    {+ Vista de Docente · confirmación }
+    ====
+    <b>Planificador docente · Completar tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {^"Tarea"
+        <b>Título:</b>              | Preparar clase de tarde
+        <b>Asignatura:</b>          | Lógica
+        <b>Modalidad / Tipo:</b>    | Docencia · General · Antes
+        <b>Tiempo de ejecución:</b> | 60 min
+        <b>Estado:</b>              | En curso
+    }
+    {^"Subtareas"
+        {#
+            <b>Título | <b>Tiempo | <b>Estado
+            Revisar ejercicios | 30 min | Completada
+            Grabar vídeos      | 30 min | <color:DarkOrange>Pendiente</color>
+        }
+    }
+    <color:DarkOrange><b>¿Seguro que quieres completar la tarea?</b></color>
+    Las subtareas pendientes, si las tiene, también se marcarán como completadas.
+    --
+    {[Confirmar] | [Cancelar]}
+}
+@endsalt

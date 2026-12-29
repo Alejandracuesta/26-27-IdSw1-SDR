@@ -1,0 +1,49 @@
+@startuml completarTarea
+
+skinparam linetype polyline
+
+state TAREA_ABIERTA
+state TAREA_ABIERTA_SALIDA as "TAREA_ABIERTA"
+
+TAREA_ABIERTA -[#green]-> completarTarea
+note on link
+<b>Docente</b> solicita completar Tarea
+end note
+
+state completarTarea as "completarTarea()" {
+
+    state " " as SolicitandoConfirmacion
+
+    [*] -[#green]-> SolicitandoConfirmacion
+    note on link
+    <b>Sistema</b> presenta información de la Tarea
+    <b>Sistema</b> presenta sus subtareas pendientes, si las tiene
+    <b>Sistema</b> presenta advertencia de que las subtareas
+    pendientes, si las tiene, también se completarán
+    <b>Sistema</b> permite solicitar confirmar completar
+    <b>Sistema</b> permite solicitar cancelar completar
+    end note
+
+    SolicitandoConfirmacion -[#green]-> [*]
+    note on link
+    <b>Docente</b> solicita confirmar completar
+    <b>Sistema</b> presenta la Tarea y sus subtareas como completadas
+    end note
+
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar completar
+    end note
+}
+
+completarTarea -[#green]-> TAREA_ABIERTA_SALIDA
+note on link
+Tarea y subtareas completadas
+end note
+
+completarTarea -[#blue]-> TAREA_ABIERTA_SALIDA
+note on link
+Cancelado, sin cambios
+end note
+
+@enduml
