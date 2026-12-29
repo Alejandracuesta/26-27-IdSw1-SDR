@@ -1,0 +1,39 @@
+@startsalt consultarSesionClase-wireframe
+{
+    {+ Vista de Docente · sesión en curso }
+    ====
+    { [Sesiones de clase] | [Agenda] | [Ver recursos] }
+    ====
+    {
+        <b>Asignatura:</b>   | Ingeniería del Software I
+        <b>Fecha:</b>        | Martes 15/12/2026
+        <b>Hora de inicio:</b> | 09:00
+        <b>Hora de fin:</b>    | 11:00
+        <b>Tipo:</b>         | Teórica
+        <b>Tipo de aula:</b> | Proyector
+        <b>Estado:</b>       | EN CURSO
+    }
+    --
+    { [Modificar] | [Terminar sesión] }
+}
+@endsalt
+
+@startsalt consultarSesionClase-wireframe-programada
+{
+    {+ Vista de Docente · sesión programada }
+    ====
+    { [Sesiones de clase] | [Agenda] | [Ver recursos] }
+    ====
+    {
+        <b>Asignatura:</b>   | Programación I
+        <b>Fecha:</b>        | Jueves 17/12/2026
+        <b>Hora de inicio:</b> | 12:00
+        <b>Hora de fin:</b>    | 14:00
+        <b>Tipo:</b>         | Práctica
+        <b>Tipo de aula:</b> | Ordenadores
+        <b>Estado:</b>       | PROGRAMADA
+    }
+    --
+    { [Modificar] | [Cancelar sesión] }
+}
+@endsalt

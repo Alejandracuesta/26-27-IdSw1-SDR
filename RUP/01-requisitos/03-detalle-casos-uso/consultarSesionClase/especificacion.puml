@@ -1,0 +1,52 @@
+@startuml consultarSesionClase
+
+skinparam linetype polyline
+
+state SESIONES_CLASE_ABIERTA
+state AGENDA_ABIERTA
+state RECURSOS_ABIERTO
+state SESION_CLASE_ABIERTA_SALIDA as "SESION_CLASE_ABIERTA"
+
+SESIONES_CLASE_ABIERTA -[#green]-> consultarSesionClase
+note on link
+<b>Docente</b> selecciona sesión de clase
+<b>Docente</b> solicita consultar sesión de clase
+end note
+
+AGENDA_ABIERTA -[#green]-> consultarSesionClase
+note on link
+<b>Docente</b> selecciona sesión de clase
+<b>Docente</b> solicita consultar sesión de clase
+end note
+
+RECURSOS_ABIERTO -[#green]-> consultarSesionClase
+note on link
+<b>Docente</b> solicita volver a la sesión de clase
+end note
+
+state consultarSesionClase as "consultarSesionClase()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> muestra la Asignatura de la sesión de clase
+    <b>Sistema</b> muestra la fecha programada en la Agenda
+    <b>Sistema</b> muestra la hora de inicio
+    <b>Sistema</b> muestra la hora de fin
+    <b>Sistema</b> muestra el tipo de sesión
+    <b>Sistema</b> muestra el tipo de aula
+    <b>Sistema</b> muestra el estado de la sesión de clase
+    <b>Sistema</b> permite solicitar modificarSesionClase()
+    <b>Sistema</b> permite solicitar cancelarSesionClase() [sesión PROGRAMADA]
+    <b>Sistema</b> permite solicitar terminarSesionClase() [sesión EN CURSO]
+    <b>Sistema</b> permite solicitar consultarRecursos()
+    <b>Sistema</b> permite solicitar consultarSesionesClase()
+    <b>Sistema</b> permite solicitar consultarAgenda()
+    end note
+}
+
+consultarSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Detalle de la sesión de clase presentado
+end note
+
+@enduml

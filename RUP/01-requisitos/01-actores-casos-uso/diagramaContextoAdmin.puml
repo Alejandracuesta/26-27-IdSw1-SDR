@@ -88,6 +88,8 @@ TAREA_ABIERTA --> TAREA_ABIERTA : editarTarea()\ncompletarTarea()\ndividirTarea(
 
 TAREA_ABIERTA --> RECURSOS_ABIERTO : consultarRecursos()
 RECURSOS_ABIERTO --> TAREA_ABIERTA : abrirTarea()
+SESION_CLASE_ABIERTA --> RECURSOS_ABIERTO : consultarRecursos()
+RECURSOS_ABIERTO --> SESION_CLASE_ABIERTA : consultarSesionClase()
 
 
 RECURSOS_ABIERTO --> RECURSO_ABIERTO : consultarRecurso()\nasignarRecurso()
