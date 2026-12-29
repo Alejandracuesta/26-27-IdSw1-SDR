@@ -1,0 +1,29 @@
+@startsalt accederAsignatura-wireframe
+{
+    {+ Vista de Docente }
+    ====
+    {<b>Planificador docente · Asignatura</b> · Jose Manuel Breñosa · Docente e Investigador | [Asignaturas]}
+    ====
+    {<b>Ingeniería del Software I</b> | [Editar] | [Borrar]}
+    {
+        <b>Nombre:</b>       | Ingeniería del Software I
+        <b>Cuatrimestre:</b> | 1º
+    }
+    ====
+    {<b>Sesiones de clase de la asignatura</b> | [Ver todas las sesiones]}
+    {#
+        <b>Sesión | <b>Fecha | <b>Horario | <b>Tipo | <b>Aula | <b>Estado
+        Sesión 11 · Diagramas de contexto | 10/12/2026 | 09:00 - 11:00 | Teórica | Proyector | Impartida | [Abrir]
+        Sesión 12 · Modelado de casos de uso | 15/12/2026 | 09:00 - 11:00 | Teórica | Proyector | Programada | [Abrir]
+        Sesión 13 · Práctica de especificación | 17/12/2026 | 08:30 - 10:00 | Práctica | Ordenadores | Programada | [Abrir]
+    }
+    ====
+    {<b>Tareas de la asignatura</b> | [Crear tarea]}
+    {#
+        <b>Título | <b>Momento | <b>Tiempo est. | <b>Importancia | <b>Estado
+        Preparar clase de casos de uso | Antes | 60 min | Media | Planificada | [Abrir]
+        Redactar enunciado examen parcial | Antes | 90 min | Alta | No planificada | [Abrir]
+        Corregir práctica de diagramas | Después | 120 min | Alta | No planificada | [Abrir]
+    }
+}
+@endsalt
