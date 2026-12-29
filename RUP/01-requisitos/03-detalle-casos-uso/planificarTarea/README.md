@@ -27,7 +27,7 @@ Especificación y prototipado del caso de uso `planificarTarea()` (lote `L0`, es
 | Planificación de la tarea | Tarea archivada |
 |:-:|:-:|
 | ![Wireframe de `planificarTarea()` con la fecha y la hora de comienzo editables](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/planificarTarea/wireframe.svg) | ![Wireframe de `planificarTarea()` con la tarea archivada que no se puede planificar](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/planificarTarea/wireframe-error.svg) |
-| | <div align="right"><sup>Código fuente: [wireframe.puml](wireframe.puml)</sup></div> |
+| | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
 

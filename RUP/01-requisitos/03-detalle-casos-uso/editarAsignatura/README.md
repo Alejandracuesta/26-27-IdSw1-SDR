@@ -27,7 +27,7 @@ Especificación y prototipado del caso de uso `editarAsignatura()` (lote `L2`, e
 | Formulario de edición | Nombre ya usado |
 |:-:|:-:|
 | ![Wireframe de `editarAsignatura()` con los datos actuales de la asignatura](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/editarAsignatura/wireframe.svg) | ![Wireframe de `editarAsignatura()` con el error de nombre ya usado por otra asignatura](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/editarAsignatura/wireframe-error.svg) |
-| | <div align="right"><sup>Código fuente: [wireframe.puml](wireframe.puml)</sup></div> |
+| | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
 
