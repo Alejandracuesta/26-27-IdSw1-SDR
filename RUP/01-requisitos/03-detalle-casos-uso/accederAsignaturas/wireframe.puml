@@ -1,0 +1,16 @@
+@startsalt accederAsignaturas-wireframe
+{
+    {+ Vista de Docente }
+    ====
+    {<b>Planificador docente · Asignaturas</b> · Jose Manuel Breñosa · Docente e Investigador | [Inicio]}
+    ====
+    {<b>Mis asignaturas</b> | [Crear asignatura]}
+    {#
+        <b>Asignatura | <b>Cuatrimestre
+        Ingeniería del Software I | 1º | [Acceder] | [Borrar]
+        Programación I | 1º | [Acceder] | [Borrar]
+        Lógica | 2º | [Acceder] | [Borrar]
+        Lenguajes de Programación | 2º | [Acceder] | [Borrar]
+    }
+}
+@endsalt

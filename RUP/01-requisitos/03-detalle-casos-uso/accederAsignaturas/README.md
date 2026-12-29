@@ -12,13 +12,21 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `L1`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `L1`, estado: `✅ completado`).
 
 <div align="center">
 
 | ![Especificación de `accederAsignaturas()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/accederAsignaturas/especificacion.svg) |
-|:-:|
+|-|
 | <div align="right"><sup>Código fuente: [especificacion.puml](especificacion.puml)</sup></div> |
+
+</div>
+
+<div align="center">
+
+| ![Wireframe de `accederAsignaturas()` con el listado de asignaturas del docente](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/accederAsignaturas/wireframe.svg) |
+|-|
+| <div align="right"><sup>Código fuente: [wireframe.puml](wireframe.puml)</sup></div> |
 
 </div>
 
@@ -27,9 +35,9 @@ Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `L1`,
 <div align="center">
 
 | Atributo | Valor |
-|:-|:-|
-| **Actor** | `Docente` |
-| **Objetivo** | Acceder al apartado de asignaturas para visualizar el listado de asignaturas disponibles. |
+|-|-|
+| **Actor** | `Docente` / `Admin` (hereda de `Docente`) |
+| **Objetivo** | Acceder al apartado de asignaturas para visualizar el listado de `Asignatura` disponibles |
 | **Tipo** | `Primario`, `real` |
 | **Nivel** | `Objetivo de usuario` |
 
@@ -37,35 +45,28 @@ Especificación y prototipado del caso de uso `accederAsignaturas()` (lote `L1`,
 
 ## Flujo de eventos
 
-### Flujo principal (*Happy Path*)
-
-| Paso | Interacción Actor — Sistema |
-|:-:|:-|
-| 1 | El `Docente` solicita acceder al apartado de asignaturas desde el estado `SESION_INICIADA` o `ASIGNATURA_ABIERTA`. |
-| 2 | El sistema procesa la solicitud de acceso al apartado de asignaturas. |
-| 3 | El sistema presenta el apartado de asignaturas y muestra el listado de asignaturas disponibles. |
-| 4 | El sistema transiciona al estado `ASIGNATURAS_ABIERTA`. |
-
 ### Flujos alternativos y excepciones
 
-No se contemplan flujos alternativos ni excepciones específicas para este caso de uso, ya que no están definidas en el diagrama de contexto.
+No se contemplan flujos alternativos ni excepciones: la [especificación](especificacion.puml) tiene un único camino, en el que el sistema presenta el apartado de asignaturas con el listado de asignaturas disponibles.
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**: El acceso a asignaturas permite visualizar el listado de asignaturas disponibles, sin incluir las operaciones de consulta de una asignatura concreta o creación de una nueva.
-- **Correspondencia con el wireframe**: La interfaz debe mostrar el apartado de asignaturas y el listado de asignaturas disponibles.
-- **Estados implicados**:
-  - `SESION_INICIADA`: primer estado de origen.
-  - `ASIGNATURA_ABIERTA`: segundo estado de origen.
-  - `ASIGNATURAS_ABIERTA`: estado de destino.
-- **Resultados posibles**: Apartado de asignaturas presentado correctamente.
+- **Reglas aplicadas**: el caso de uso solo presenta el listado de asignaturas. Consultar una asignatura concreta, crearla o borrarla son casos de uso distintos, a los que se llega desde este listado.
+- **Entradas**: según el diagrama de contexto, se entra desde `SESION_INICIADA`, con el módulo `Asignaturas` del wireframe de [`abrirInicio()`](../abrirInicio/README.md), o desde `ASIGNATURA_ABIERTA`, con el botón `Asignaturas` del wireframe de [`accederAsignatura()`](../accederAsignatura/README.md). En ambos casos se llega a `ASIGNATURAS_ABIERTA`.
+- **Correspondencia con el wireframe**: el listado muestra el nombre y el cuatrimestre de cada asignatura, que son los atributos de `Asignatura` en el modelo del dominio. Cada botón es una transición de salida de `ASIGNATURAS_ABIERTA` en el diagrama de contexto:
+  - `Inicio` → [`abrirInicio()`](../abrirInicio/README.md), a `SESION_INICIADA`.
+  - `Crear asignatura` → [`crearAsignatura()`](../crearAsignatura/README.md), a `ASIGNATURA_ABIERTA`.
+  - `Acceder` → [`accederAsignatura()`](../accederAsignatura/README.md), a `ASIGNATURA_ABIERTA`.
+  - `Borrar` → [`borrarAsignatura()`](../borrarAsignatura/README.md), que vuelve a `ASIGNATURAS_ABIERTA`.
 
 ## Referencias
 
-- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificación del caso de uso.
-- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidades y relaciones implicadas.
-- [Diagrama de especificación](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/accederAsignaturas/especificacion.svg) — interacción entre el docente y el sistema.
-- [Diagrama de contexto](../../01-actores-casos-uso/diagramaContextoDocente.puml) — estados y transiciones asociados al acceso a una asignatura.
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESION_INICIADA --> ASIGNATURAS_ABIERTA : accederAsignaturas()` y `ASIGNATURA_ABIERTA --> ASIGNATURAS_ABIERTA : accederAsignaturas()`
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — hereda las mismas transiciones del `Docente`
+- [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L1`
+- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Asignatura` (`nombreAsignatura`, `cuatrimestre`) y su relación con `Docente`
+- [Sesión 02](../../../../docs/sesiones/sesion02.md) — glosario: la asignatura es una materia impartida en un cuatrimestre que se divide en sesiones y conlleva tareas docentes
 
 ---
 
@@ -73,4 +74,4 @@ No se contemplan flujos alternativos ni excepciones específicas para este caso 
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>
