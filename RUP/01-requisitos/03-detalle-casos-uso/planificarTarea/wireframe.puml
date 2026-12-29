@@ -1,0 +1,51 @@
+@startsalt planificarTarea-wireframe
+{
+    {+ Vista de Docente · desde una Tarea }
+    ====
+    <b>Planificador docente · Planificar tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    {^"Tarea (solo lectura)"
+        <b>Título:</b>              | Redactar enunciado examen parcial
+        <b>Modalidad / Tipo:</b>    | Docencia · General
+        <b>Tiempo de ejecución:</b> | 90 min
+        <b>Importancia:</b>         | Alta
+        <b>Fecha límite:</b>        | 21/12/2026
+        <b>Estado:</b>              | No planificada
+    }
+    {^"Planificación (editable)"
+        <b>Fecha (*):</b>            | "17/12/2026  "
+        <b>Hora de comienzo (*):</b> | ^10:00^
+        <b>Hora de fin:</b>          | 11:30 <i>(se calcula con el tiempo de ejecución)</i>
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    <b>Agenda del 17/12/2026</b>
+    {#
+        <b>Hora | <b>Elemento | <b>Título
+        08:30 - 10:00 | Sesión | Ingeniería del Software I (teoría)
+        10:00 - 11:30 | <i>Libre</i> | —
+        11:30 - 13:00 | Tarea | Revisar artículo del proyecto
+    }
+    --
+    {[Confirmar planificación] | [Cancelar]}
+}
+@endsalt
+
+@startsalt planificarTarea-wireframe-archivada
+{
+    {+ Vista de Docente · tarea archivada }
+    ====
+    <b>Planificador docente · Planificar tarea</b> · Jose Manuel Breñosa · Docente e Investigador
+    ====
+    <color:red><b>Esta tarea está archivada y no se puede planificar.</b></color>
+    ====
+    {^"Tarea (solo lectura)"
+        <b>Título:</b>              | Actualizar temario
+        <b>Modalidad / Tipo:</b>    | Docencia · General
+        <b>Tiempo de ejecución:</b> | 240 min
+        <b>Estado:</b>              | Archivada
+    }
+    --
+    [Aceptar]
+}
+@endsalt
