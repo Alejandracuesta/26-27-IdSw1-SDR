@@ -1,118 +1,79 @@
-<!--
-  PLANTILLA DE CASO DE USO · GRUPO 4 (basada en pyCelda)
-  ======================================================
-  Cómo usarla:
-  1. Copia la carpeta `plantillaFolder/` completa dentro de `RUP/01-requisitos/03-detalle-casos-uso/`
-     y renómbrala como `<nombreCasoUso>` (en camelCase, sin paréntesis, ej. `crearTarea`).
-  2. Sustituye todo lo que va entre <ANGULOS>, incluidas las rutas relativas y los nombres de archivo SVG.
-  3. Rellena primero `especificacion.puml`, después `wireframes.puml` y por último este `README.md`.
-  4. Exporta los `.svg` a `images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/`.
-  5. Borra los bloques opcionales que no apliquen (comentarios HTML, notas o variantes de wireframe).
-  6. Marca el avance del caso en `RUP/README.md` y enlázalo en `03-detalle-casos-uso/README.md`.
-
-  Recordatorio de reglas (ver `ESTRUCTURA.md` y `03-detalle-casos-uso/README.md`):
-  - Usa siempre rutas relativas (`../../../../`); nunca rutas que empiecen por `/images/` ni URLs a ramas de GitHub.
-  - Deja una línea en blanco antes y después de encabezados, tablas, listas, citas y etiquetas `<div>`.
-  - Dentro de `<div>`, deja también una línea en blanco antes y después del contenido Markdown.
-  - Todo `.svg` debe incluir un texto alternativo (`alt`) descriptivo y enlazar a su `.puml` fuente.
--->
-
 <div align="right">
 
-<sub>[Inicio](../../../../README.md) · [Estructura](../../../../ESTRUCTURA.md) · [RUP](../../../README.md) [ [Modelo del dominio](../../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../../01-actores-casos-uso/README.md) · [Priorización](../../02-priorizar-casos-uso/README.md) · [Detalle](../README.md) [ **`<nombreCasoUso>()`** ] ] · [Documentación](../../../../docs/README.md)</sub>
+<sub>[Inicio](../../../../README.md) · [Estructura](../../../../ESTRUCTURA.md) · [RUP](../../../README.md) [ [Modelo del dominio](../../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../../01-actores-casos-uso/README.md) · [Priorización](../../02-priorizar-casos-uso/README.md) · [Detalle](../README.md) [ **`crearSesionClase()`** ] ] · [Documentación](../../../../docs/README.md)</sub>
 
 </div>
 
-# Planificador docente > `<nombreCasoUso>()`
+# Planificador docente > `crearSesionClase()`
 
-<!-- Si el documento conserva 3 o más apartados `##` (por ejemplo al incluir Flujo de eventos o Notas), mantén este índice interno; si queda en 2 (`Información del caso de uso` y `Referencias`), puedes borrarlo. -->
 <div align="center">
 
 **[Información del caso de uso](#información-del-caso-de-uso)** &nbsp;·&nbsp; **[Flujo de eventos](#flujo-de-eventos)** &nbsp;·&nbsp; **[Notas de diseño](#notas-de-diseño-y-trazabilidad)** &nbsp;·&nbsp; **[Referencias](#referencias)**
 
 </div>
 
-Especificación y prototipado del caso de uso `<nombreCasoUso>()` (lote `<L0 / L1 / L2 / L3>`, estado: `⏳ pendiente` / `🟡 en curso` / `✅ completado`).
+Especificación y prototipado del caso de uso `crearSesionClase()` (lote `L2`, estado: `✅ completado`).
 
 <div align="center">
 
-| ![Especificación de `<nombreCasoUso>()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/especificacion.svg) |
+| ![Especificación de crearSesionClase()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearSesionClase/especificacion.svg) |
 |-|
 | <div align="right"><sup>Código fuente: [especificacion.puml](especificacion.puml)</sup></div> |
 
 </div>
 
-<!-- Caso con un único wireframe (borra el bloque de múltiples variantes si solo hay una pantalla): -->
 <div align="center">
 
-| ![Wireframe de `<nombreCasoUso>()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/wireframe.svg) |
-|-|
-| <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
-
-</div>
-
-<!--
-  Caso con múltiples variantes de wireframe (por ejemplo éxito/error o bloqueada/confirmación):
-  sustituye el bloque anterior por esta tabla y ajusta los nombres `wireframe-<variante>.svg`:
-
-<div align="center">
-
-| <Variante 1 (ej. Formulario / Confirmación)> | <Variante 2 (ej. Error / Bloqueada)> |
+| Formulario de creación | Horario incorrecto |
 |:-:|:-:|
-| ![Wireframe `<variante1>` de `<nombreCasoUso>()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/wireframe-<variante1>.svg) | ![Wireframe `<variante2>` de `<nombreCasoUso>()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/<nombreCasoUso>/wireframe-<variante2>.svg) |
+| ![Wireframe del formulario de crearSesionClase()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearSesionClase/crearSesionClase-wireframe.svg) | ![Wireframe de crearSesionClase() con error de horario incorrecto](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/crearSesionClase/crearSesionClase-wireframe-error.svg) |
 | | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
--->
 
 ## Información del caso de uso
 
-<!-- Sin precondición ni postcondiciones en la tabla: ya quedan modeladas en `especificacion.puml` (entrada y salidas). -->
 <div align="center">
 
 | Atributo | Valor |
 |-|-|
-| **Actor** | `<No Registrado / Docente / Admin / Tiempo>` |
-| **Objetivo** | <Verbo en infinitivo + qué consigue el actor con la entidad del dominio> |
-| **Tipo** | `<Primario / Secundario>`, `<esencial / real>` |
-| **Nivel** | `<Objetivo de usuario / Subfunción>` |
+| **Actor** | `Docente` / `Admin` (hereda de `Docente`) |
+| **Objetivo** | Crear una nueva sesión de clase asociada a una asignatura, estableciendo su fecha, horario, tipo de sesión y tipo de aula. |
+| **Tipo** | `Primario`, `real` |
+| **Nivel** | `Objetivo de usuario` |
 
 </div>
 
 ## Flujo de eventos
 
-<!-- Bloque opcional heredado de la plantilla del grupo: en `pyCelda` se omite en casos simples porque `especificacion.puml` ya narra la conversación Actor / Sistema con vocabulario cerrado. Mantenlo si aporta claridad al equipo o bórralo si resulta redundante. -->
-
-### Flujo principal (*Happy Path*)
-
-| Paso | Interacción Actor — Sistema |
-|:-:|-|
-| 1 | `<Actor>` solicita `<acción del caso de uso>` desde `<ESTADO_ORIGEN>`. |
-| 2 | El sistema presenta `<pantalla, listado o campos a introducir>`. |
-| 3 | `<Actor>` `<introduce / selecciona>` `<datos o selección>` y solicita `<confirmar / guardar / ejecutar>`. |
-| 4 | El sistema `<valida / presenta el resultado>` y transiciona a `<ESTADO_DESTINO>`. |
-
 ### Flujos alternativos y excepciones
 
 | Punto de desviación | Descripción y resolución del sistema |
 |-|-|
-| Paso `<N>` (`<Condición de fallo o regla de negocio>`) | Si `<condición evaluada en <<choice>>>`, el sistema presenta `<mensaje de error o bloqueo>` y transiciona a `<ESTADO_SALIDA>`. |
-| Paso `<N>` (`<Cancelación explícita, solo si aplica>`) | Si `<Actor>` solicita cancelar en la confirmación, el sistema no aplica cambios y retorna a `<ESTADO_SALIDA>`. |
+| Al solicitar guardar (datos no válidos) | Si los datos introducidos no son válidos, el sistema presenta un mensaje de error y vuelve al formulario de creación, conservando los datos introducidos. |
+| Al solicitar guardar (horario incorrecto) | Si la hora de fin no es posterior a la hora de inicio, el sistema presenta un mensaje de error y vuelve al formulario de creación para corregir el horario. |
+| Al solicitar guardar (día festivo) | Si la fecha seleccionada corresponde a un día festivo, el sistema presenta un mensaje de error y vuelve al formulario de creación, conservando los datos introducidos. |
+| Al solicitar guardar (día no lectivo y no festivo) | Si los datos son válidos y la fecha corresponde a un día no lectivo que no es festivo, el sistema presenta la sesión de clase creada en estado `CANCELADA`. |
+| Durante la solicitud de datos (cancelación) | Si el `Docente` solicita cancelar la creación, el sistema no aplica cambios y retorna a `SESIONES_CLASE_ABIERTA`. |
 
 ## Notas de diseño y trazabilidad
 
-<!-- Bloque opcional (estilo `pyCelda`): bórralo si no hay decisiones particulares que documentar. -->
-- **Reglas aplicadas**: `<Criterio de validación, patrón C→U o restricción de negocio heredada del modelo del dominio>`.
-- **Correspondencia con el wireframe**: `<Aclaraciones sobre estados vacíos, campos obligatorios o botones condicionales que no quepan en Salt>`.
+- **Reglas aplicadas**: la fecha, la hora de inicio, la hora de fin, el tipo de sesión y el tipo de aula son obligatorios. La hora de fin debe ser posterior a la hora de inicio y no se permite crear sesiones en días festivos.
+- **Estado de la sesión**: las sesiones de clase se crean en estado `PROGRAMADA` cuando corresponden a un día lectivo. Si la fecha corresponde a un día no lectivo y no festivo, la sesión queda en estado `CANCELADA`.
+- **Navegabilidad**: `crearSesionClase()` se ejecuta desde `SESIONES_CLASE_ABIERTA`. Tras crear correctamente una sesión, se accede a `SESION_CLASE_ABIERTA`, desde donde se permite ejecutar `modificarSesionClase()` si la sesión está en estado `PROGRAMADA`.
+- **Correspondencia con los wireframes**: el formulario permite introducir la fecha y las horas de inicio y fin, así como seleccionar el tipo de sesión y el tipo de aula mediante desplegables. Los botones `Guardar` y `Cancelar` corresponden a las transiciones `#green` y `#blue`, respectivamente. El mensaje de error en rojo corresponde a la transición `#red`, que vuelve al formulario conservando los datos introducidos.
 
 ## Referencias
 
-- [Diagrama de contexto de `<Actor>`](../../01-actores-casos-uso/diagramaContexto<Actor>.puml) — `<ESTADO_ORIGEN> --> <ESTADO_DESTINO> : <nombreCasoUso>()`
-- [`actoresCasosUso<Bloque>.puml`](../../01-actores-casos-uso/actoresCasosUso<Bloque>.puml) — catálogo de casos de uso del bloque `<Perfil / Tiempo / Docencia / Tareas>`
-- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `<L0 / L1 / L2 / L3>`
-- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `<Entidad>` y relaciones implicadas
-- [Estados de `<Entidad>`](../../../00-modelo-del-dominio/estados-entidades/<entidad>.puml) — `<transición de estado asociada (borrar si no aplica)>`
-- [Sesión `<NN>`](../../../../docs/sesiones/sesion<NN>.md) — requisitos `<RF-xx / RNF-xx / RN-xx>` o decisión `<D-xx>` (`<mm:ss>`)
+- [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `SESIONES_CLASE_ABIERTA --> SESION_CLASE_ABIERTA : crearSesionClase()`.
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — hereda la misma transición del `Docente`.
+- [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`.
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`.
+- [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidad Sesión de clase y su relación con `Asignatura`.
+- [Estados de Sesión](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — estados `PROGRAMADA`, `IMPARTIDA` y `CANCELADA`.
+- [`consultarSesionesClase()`](../consultarSesionesClase/README.md) — listado desde el que se solicita crear una nueva sesión de clase.
+- [`consultarSesionClase()`](../consultarSesionClase/README.md) — ficha individual de la sesión creada.
+- [Issue #84](https://github.com/Alejandracuesta/26-27-IdSw1-SDR/issues/84) — simplificación del ciclo de vida de la sesión de clase.
 
 ---
 
