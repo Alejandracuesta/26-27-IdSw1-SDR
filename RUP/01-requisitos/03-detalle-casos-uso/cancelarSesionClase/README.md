@@ -1,6 +1,6 @@
 <div align="right">
 
-<sub>[Inicio](../../../../README.md) · [Estructura](../../../../ESTRUCTURA.md) · [RUP](../../../README.md) [ [Modelo del dominio](../../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../../01-actores-casos-uso/README.md) · [Priorización](../../02-priorizar-casos-de-uso/README.md) · [Detalle](../README.md) [ **`cancelarSesionClase()`** ] ] · [Documentación](../../../../docs/README.md)</sub>
+<sub>[Inicio](../../../../README.md) · [Estructura](../../../../ESTRUCTURA.md) · [RUP](../../../README.md) [ [Modelo del dominio](../../../00-modelo-del-dominio/README.md) · [Actores y casos de uso](../../01-actores-casos-uso/README.md) · [Priorización](../../02-priorizar-casos-uso/README.md) · [Detalle](../README.md) [ **`cancelarSesionClase()`** ] ] · [Documentación](../../../../docs/README.md)</sub>
 
 </div>
 
@@ -24,7 +24,7 @@ Especificación y prototipado del caso de uso `cancelarSesionClase()` (lote `L2`
 
 <div align="center">
 
-| Confirmación | Error |
+| Confirmación de cancelación | Estado no válido |
 |:-:|:-:|
 | ![Wireframe de confirmación de cancelarSesionClase()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/cancelarSesionClase/wireframe-confirmacion.svg) | ![Wireframe de error de cancelarSesionClase()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/cancelarSesionClase/wireframe-error.svg) |
 | | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
@@ -37,56 +37,42 @@ Especificación y prototipado del caso de uso `cancelarSesionClase()` (lote `L2`
 
 | Atributo | Valor |
 |-|-|
-| **Actor** | `Docente` |
-| **Objetivo** | Cancelar una sesión de clase programada que no ha podido impartirse. |
-| **Tipo** | `Primario`, `esencial` |
+| **Actor** | `Docente` / `Admin` (hereda de `Docente`) |
+| **Objetivo** | Cancelar una sesión de clase en estado `PROGRAMADA` que no va a impartirse o no ha podido impartirse. |
+| **Tipo** | `Primario`, `real` |
 | **Nivel** | `Objetivo de usuario` |
 
 </div>
 
 ## Flujo de eventos
 
-### Flujo principal (*Happy Path*)
-
-| Paso | Interacción Actor — Sistema |
-|:-:|-|
-| 1 | El `Docente` solicita cancelar una sesión de clase desde `SESIONES_CLASE_ABIERTA` o `SESION_CLASE_ABIERTA`. |
-| 2 | El sistema presenta la información de la sesión de clase y permite confirmar la cancelación o volver sin cancelar. |
-| 3 | El `Docente` solicita confirmar la cancelación. |
-| 4 | Si la sesión está en estado `PROGRAMADA`, el sistema presenta la sesión de clase en estado `CANCELADA`. |
-| 5 | El sistema retorna al estado de origen, mostrando la sesión actualizada. |
-
 ### Flujos alternativos y excepciones
 
 | Punto de desviación | Descripción y resolución del sistema |
 |-|-|
-| Paso `4` (Estado no válido) | Si la sesión está en estado `IMPARTIDA` o `CANCELADA`, el sistema presenta un mensaje de error y retorna al estado de origen sin realizar cambios. |
-| Paso `3` (Cancelación de la operación) | Si el `Docente` solicita volver sin cancelar, el sistema retorna al estado de origen sin realizar cambios. |
+| Al confirmar la cancelación (estado no válido) | Si la sesión de clase se encuentra en estado `IMPARTIDA` o `CANCELADA`, el sistema presenta un mensaje de error y retorna al estado de origen sin realizar cambios. |
+| Durante la confirmación (cancelación de la operación) | Si el `Docente` solicita volver sin cancelar, el sistema no aplica cambios y retorna a `SESIONES_CLASE_ABIERTA` o `SESION_CLASE_ABIERTA`, según el estado de origen. |
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**:
-  - Únicamente se pueden cancelar sesiones de clase en estado `PROGRAMADA`.
-  - La cancelación puede realizarse antes, durante o después de la hora prevista de la sesión, siempre que permanezca en estado `PROGRAMADA`.
-  - Las sesiones en estado `IMPARTIDA` o `CANCELADA` no pueden cancelarse.
-  - Las sesiones cuya hora prevista ha finalizado permanecen en estado `PROGRAMADA` hasta que el docente las marque como `IMPARTIDA` o `CANCELADA`.
-
-- **Navegabilidad**: el caso de uso puede ejecutarse tanto desde el listado de sesiones (`SESIONES_CLASE_ABIERTA`) como desde la ficha individual (`SESION_CLASE_ABIERTA`). Al finalizar, se retorna al estado de origen.
-
-- **Correspondencia con los wireframes**: se presenta una pantalla de confirmación de cancelación y una pantalla de error cuando el estado de la sesión no permite cancelarla.
-
-- **Alineación con el issue #84**: se adapta el caso de uso al ciclo de vida simplificado de la sesión de clase. Se elimina el estado `EN CURSO` y se mantienen los estados `PROGRAMADA`, `IMPARTIDA` y `CANCELADA`. El caso de uso `impartirSesionClase()` únicamente está disponible desde `SESION_CLASE_ABIERTA`.
+- **Reglas aplicadas**: únicamente se pueden cancelar sesiones de clase en estado `PROGRAMADA`. La cancelación puede realizarse antes, durante o después de su horario previsto, siempre que la sesión permanezca en dicho estado. Las sesiones en estado `IMPARTIDA` o `CANCELADA` no pueden cancelarse.
+- **Navegabilidad**: `cancelarSesionClase()` puede ejecutarse desde el listado de sesiones, mediante [`consultarSesionesClase()`](../consultarSesionesClase/README.md), o desde la ficha individual, mediante [`consultarSesionClase()`](../consultarSesionClase/README.md). Al finalizar la operación, el sistema retorna al estado de origen.
+- **Correspondencia con los wireframes**: la pantalla de confirmación presenta los datos de la sesión de clase y permite confirmar la cancelación o volver sin cancelar. El botón `Confirmar cancelación` da lugar a la transición `#green` si el estado es válido, el botón `Volver sin cancelar` corresponde a la transición `#blue` y el mensaje de error corresponde a la transición `#red` cuando la sesión está en estado `IMPARTIDA` o `CANCELADA`.
+- **Alineación con el issue #84**: el ciclo de vida de la sesión de clase se simplifica a los estados `PROGRAMADA`, `IMPARTIDA` y `CANCELADA`. Las sesiones cuya hora prevista ha finalizado permanecen en estado `PROGRAMADA` hasta que el docente las marque como `IMPARTIDA` o `CANCELADA`. El caso de uso `impartirSesionClase()` únicamente está disponible desde `SESION_CLASE_ABIERTA`, mientras que `cancelarSesionClase()` puede ejecutarse desde el listado o desde la ficha individual.
 
 ## Referencias
 
 - [Diagrama de contexto de `Docente`](../../01-actores-casos-uso/diagramaContextoDocente.puml) — `cancelarSesionClase()` desde `SESIONES_CLASE_ABIERTA` y `SESION_CLASE_ABIERTA`.
-- [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque de Docencia.
-- [Priorización de casos de uso](../../02-priorizar-casos-de-uso/README.md) — clasificado en el lote `L2`.
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — hereda las mismas transiciones del `Docente`.
+- [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`.
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`.
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidad Sesión de clase.
 - [Estados de Sesión](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — `PROGRAMADA --> CANCELADA : cancelarSesionClase()`.
-- [Reunión 01 con el cliente](../../../../docs/reuniones/reunion01.md).
-- [Issue #44 — Preparar y validar con el cliente las dudas y alternativas de reunion01](https://github.com/Alejandracuesta/26-27-IdSw1-SDR/issues/44).
-- [Issue #84 — Simplificar estados y casos de uso de Sesión](https://github.com/Alejandracuesta/26-27-IdSw1-SDR/issues/84).
+- [`consultarSesionesClase()`](../consultarSesionesClase/README.md) — listado desde el que se puede cancelar una sesión.
+- [`consultarSesionClase()`](../consultarSesionClase/README.md) — ficha individual desde la que se puede cancelar una sesión.
+- [`impartirSesionClase()`](../impartirSesionClase/README.md) — transición de una sesión `PROGRAMADA` a `IMPARTIDA`.
+- [Issue #44](https://github.com/Alejandracuesta/26-27-IdSw1-SDR/issues/44) — validación de las dudas y alternativas con el cliente.
+- [Issue #84](https://github.com/Alejandracuesta/26-27-IdSw1-SDR/issues/84) — simplificación de los estados y casos de uso de Sesión.
 
 ---
 
