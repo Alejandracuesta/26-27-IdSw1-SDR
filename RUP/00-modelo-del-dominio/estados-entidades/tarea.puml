@@ -9,7 +9,6 @@ state "TAREA ACTIVA" as Activa {
 
     [*] --> NoPlanificada
     NoPlanificada --> Planificada : planificarTarea()
-    Planificada --> Planificada : editarTarea()
     Planificada --> EnCurso
     EnCurso --> NoTerminada
     NoTerminada --> Planificada
@@ -20,7 +19,7 @@ state "TAREA COMPLETADA" as Completada
 state "TAREA ARCHIVADA" as Archivada
 
 [*] --> Activa : crearTarea()
-EnCurso --> Completada : completarTarea()
+Activa --> Completada : completarTarea()
 Activa --> Archivada : archivarTarea()
 Completada --> [*]
 Archivada --> [*]
