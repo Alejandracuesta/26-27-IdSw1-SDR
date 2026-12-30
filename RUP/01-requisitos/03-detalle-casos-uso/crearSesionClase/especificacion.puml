@@ -1,86 +1,72 @@
-@startuml <nombreCasoUso>
-
-' =========================================================
-' PLANTILLA DE ESPECIFICACIÓN DE CASO DE USO (estilo pyCelda)
-' =========================================================
-' Reglas clave (ver ../README.md):
-' 1. Usa los nombres exactos de estado de `diagramaContexto<Actor>.puml`.
-' 2. Declara cada estado de salida con sufijo `_SALIDA` para evitar cruces de flechas,
-'    pero muestra entre comillas el nombre real del estado en el diagrama de contexto.
-' 3. Colores obligatorios:
-'    - #green : camino de éxito
-'    - #red   : fallo de precondición o regla de negocio (<<choice>>)
-'    - #blue  : cancelación explícita del actor (solo si hay confirmación intermedia)
-' 4. Vocabulario cerrado en `note on link`:
-'    - Actor  : introduce | solicita introducir | solicita | selecciona
-'    - Sistema: permite introducir | permite solicitar | presenta / muestra / visualiza | presenta selección de
-'    (Prohibido: "decide", "piensa", "guarda en BD", "detecta", "pulsa botón").
-' 5. Si el caso es `crearX()` con patrón C->U hacia `X_ABIERTO`, añade en la salida verde:
-'    note on link
-'    editarX()
-'    end note
+@startuml crearSesionClase
 
 skinparam linetype polyline
 
-state <ESTADO_ORIGEN>
-state <ESTADO_DESTINO>_SALIDA as "<ESTADO_DESTINO>"
-' Descomenta si el fallo o cancelación vuelve a un estado distinto:
-' state <ESTADO_FALLO>_SALIDA as "<ESTADO_FALLO>"
+state SESIONES_CLASE_ABIERTA
+state SESION_CLASE_ABIERTA_SALIDA as "SESION_CLASE_ABIERTA"
+state SESIONES_CLASE_ABIERTA_SALIDA as "SESIONES_CLASE_ABIERTA"
 
-<ESTADO_ORIGEN> -[#green]-> <nombreCasoUso>
+SESIONES_CLASE_ABIERTA -[#green]-> crearSesionClase
 note on link
-<b><Actor></b> solicita <acción del caso de uso>
+<b>Docente</b> solicita crear Sesión de clase
 end note
 
-state <nombreCasoUso> as "<nombreCasoUso>()" {
+state crearSesionClase as "crearSesionClase()" {
 
     state " " as SolicitandoDatos
     state c <<choice>>
 
     [*] -[#green]-> SolicitandoDatos
     note on link
-    <b>Sistema</b> presenta <solicitud o datos iniciales>
-    <b>Sistema</b> permite introducir <dato 1>
-    <b>Sistema</b> permite introducir <dato 2>
-    <b>Sistema</b> permite solicitar <acción>
+    <b>Sistema</b> presenta formulario de creación
+    <b>Sistema</b> permite introducir fecha
+    <b>Sistema</b> permite introducir hora de inicio
+    <b>Sistema</b> permite introducir hora de fin
+    <b>Sistema</b> presenta selección de tipo de sesión
+    <b>Sistema</b> presenta selección de tipo de aula
+    <b>Sistema</b> permite solicitar guardar Sesión de clase
+    <b>Sistema</b> permite solicitar cancelar creación
     end note
 
     SolicitandoDatos -[#green]-> c
     note on link
-    ' Un dato o una acción por línea
-    <b><Actor></b> introduce <dato 1>
-    <b><Actor></b> introduce <dato 2>
-    <b><Actor></b> solicita <acción>
+    <b>Docente</b> introduce fecha
+    <b>Docente</b> introduce hora de inicio
+    <b>Docente</b> introduce hora de fin
+    <b>Docente</b> selecciona tipo de sesión
+    <b>Docente</b> selecciona tipo de aula
+    <b>Docente</b> solicita guardar Sesión de clase
     end note
 
     c -[#green]-> [*]
     note on link
-    [<condición válida / regla de negocio cumplida>]
-    <b>Sistema</b> presenta <resultado confirmado>
+    [Datos válidos, horario correcto y día no festivo]
+    <b>Sistema</b> presenta Sesión de clase creada
+    PROGRAMADA (CANCELADA si día no lectivo)
     end note
 
-    c -[#red]-> [*]
+    c -[#red]-> SolicitandoDatos
     note on link
-    [<condición inválida / precondición bloqueante>]
-    <b>Sistema</b> presenta mensaje de <motivo de bloqueo o error>
+    [Datos no válidos, horario incorrecto o día festivo]
+    <b>Sistema</b> presenta mensaje de error
+    <b>Sistema</b> presenta datos introducidos
     end note
 
-    ' Solo si el caso de uso incluye una pantalla explícita de confirmación:
-    ' SolicitandoDatos -[#blue]-> [*]
-    ' note on link
-    ' <b><Actor></b> solicita cancelar <acción>
-    ' end note
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar creación
+    end note
 }
 
-<nombreCasoUso> -[#green]-> <ESTADO_DESTINO>_SALIDA
+crearSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
 note on link
-<postcondición de éxito (o editarX() si aplica C->U)>
+Sesión de clase creada
+modificarSesionClase() (si PROGRAMADA)
 end note
 
-' Cambia a <ESTADO_FALLO>_SALIDA si el fallo vuelve a un estado distinto del éxito:
-<nombreCasoUso> -[#red]-> <ESTADO_DESTINO>_SALIDA
+crearSesionClase -[#blue]-> SESIONES_CLASE_ABIERTA_SALIDA
 note on link
-<postcondición de fallo, sin cambios>
+Creación cancelada, sin cambios
 end note
 
 @enduml
