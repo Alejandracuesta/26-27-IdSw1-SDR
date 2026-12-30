@@ -54,7 +54,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | `archivarTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `dividirTarea()` | `Docente`, `Admin` | ⏳ |
 | `L2` | `completarTarea()` | `Docente`, `Admin` | ⏳ |
-| `L2` | `consultarRecursos()` | `Docente`, `Admin` | ⏳ |
+| `L2` | [`consultarRecursos()`](consultarRecursos/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `editarAgenda()` | `Docente`, `Admin` | ⏳ |
 | `L2` | [`impartirSesionClase()`](impartirSesionClase/README.md) | `Docente`, `Admin` | ✅ |
 | `L2` | `cancelarSesionClase()` | `Docente`, `Admin` | ⏳ |
@@ -71,7 +71,7 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 
 </div>
 
-**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **17 completados**, **9 en curso** y **20 pendientes** de 46.
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **18 completados**, **9 en curso** y **19 pendientes** de 46.
 
 ## Estructura por caso de uso
 
