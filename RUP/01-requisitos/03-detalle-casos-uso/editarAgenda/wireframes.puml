@@ -1,0 +1,29 @@
+@startsalt editarAgenda-wireframe
+{
+    <b>EDITAR AGENDA</b>
+    ====
+    {
+        <b>Fecha (*):</b> | "12/01/2027         "
+        <b>Vista (*):</b>  | ^Semana^
+    }
+    <i>(*) Campo obligatorio</i>
+    ====
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt editarAgenda-wireframe-error
+{
+    <b>EDITAR AGENDA</b>
+    ====
+    <color:red><b>Error: introduce una fecha válida.</b></color>
+    ====
+    {
+        <b>Fecha (*):</b> | "31/02/2027         "
+        <b>Vista (*):</b>  | ^Semana^
+    }
+    <i>(*) Campo obligatorio</i>
+    ====
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
