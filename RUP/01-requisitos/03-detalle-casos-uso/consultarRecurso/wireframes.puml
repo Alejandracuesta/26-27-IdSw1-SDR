@@ -1,0 +1,14 @@
+@startsalt consultarRecurso-wireframe
+{
+    {+ Vista de Docente · recurso de una tarea }
+    ====
+    { <b>Planificador docente · Recurso</b> · Jose Manuel Breñosa | [Recursos] }
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    <b>Descripción:</b> Diapositivas del tema 3 en Drive
+    <b>Tipo:</b> Documento
+    --
+    {[Editar recurso] | [Borrar recurso]}
+}
+@endsalt

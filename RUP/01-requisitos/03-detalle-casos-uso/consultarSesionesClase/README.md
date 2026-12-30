@@ -47,9 +47,9 @@ Especificación y prototipado del caso de uso `consultarSesionesClase()` (lote `
 ## Notas de diseño y trazabilidad
 
 - **Correspondencia con el contexto**: modela las transiciones `ASIGNATURA_ABIERTA --> SESIONES_CLASE_ABIERTA : consultarSesionesClase()` y `SESION_CLASE_ABIERTA --> SESIONES_CLASE_ABIERTA : consultarSesionesClase()` de ambos diagramas de contexto.
-- **Acciones habilitadas desde el listado**: únicamente las transiciones que salen de `SESIONES_CLASE_ABIERTA` en los diagramas de contexto: `accederAsignatura()` (`[Volver a asignatura]`), `crearSesionClase()` (`[Crear sesión]`), `consultarSesionClase()` (`[Abrir]`), `cancelarSesionClase()` (`[Cancelar]`) y `terminarSesionClase()` (`[Terminar]`). No se incluye una barra de navegación global porque no existen salidas directas hacia inicio, agenda, tareas, perfil o cierre de sesión.
-- **Visibilidad condicional según el estado de la `Sesión`**: de acuerdo con [estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) y la respuesta del cliente en el issue `#44` (una sesión en curso no puede cancelarse), `[Cancelar]` solo aparece en sesiones `PROGRAMADA` y `[Terminar]` solo en sesiones `EN CURSO`.
-- **Atributos mostrados**: la fecha procede de la asociación de `Sesión` con `Agenda`, el horario (`horaInicio`, `horaFin`), `tipo` y `tipoAula` provienen de `Sesión`, y el estado procede de su máquina de estados (`PROGRAMADA`, `EN CURSO`, `CANCELADA`, `IMPARTIDA`).
+- **Acciones habilitadas desde el listado**: únicamente las transiciones que salen de `SESIONES_CLASE_ABIERTA` en los diagramas de contexto: `accederAsignatura()` (`[Volver a asignatura]`), `crearSesionClase()` (`[Crear sesión]`), `consultarSesionClase()` (`[Abrir]`) y `cancelarSesionClase()` (`[Cancelar]`). `impartirSesionClase()` se habilita únicamente desde `SESION_CLASE_ABIERTA` (issue `#84`), por lo que el docente debe pulsar `[Abrir]` para marcar una sesión como impartida. No se incluye una barra de navegación global porque no existen salidas directas hacia inicio, agenda, tareas, perfil o cierre de sesión.
+- **Visibilidad condicional según el estado de la `Sesión`**: de acuerdo con [estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml), el debate `#83` y el issue `#84` (sin estado `EN CURSO`), `[Cancelar]` solo aparece en sesiones `PROGRAMADA` (antes, durante o después de su hora prevista si no pudo darse, respetando `#44`: no se cancela una sesión ya impartida). Las sesiones cuya hora ya pasó y nadie ha marcado permanecen en `PROGRAMADA` («pendientes de marcar»).
+- **Atributos mostrados**: la fecha procede de la asociación de `Sesión` con `Agenda`, el horario (`horaInicio`, `horaFin`), `tipo` y `tipoAula` provienen de `Sesión`, y el estado procede de su máquina de estados (`PROGRAMADA`, `CANCELADA`, `IMPARTIDA`).
 
 ## Referencias
 
@@ -58,7 +58,7 @@ Especificación y prototipado del caso de uso `consultarSesionesClase()` (lote `
 - [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Asignatura`, `Sesión` y `Agenda`
-- [Estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — estados `PROGRAMADA`, `EN CURSO`, `CANCELADA` e `IMPARTIDA`
+- [Estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — estados `PROGRAMADA`, `CANCELADA` e `IMPARTIDA`
 - [Sesión 01](../../../../docs/sesiones/sesion01.md) — requisitos `RF-04` y `RF-07` (horario, tipo de clase y tipo de aula)
 - [Sesión 02](../../../../docs/sesiones/sesion02.md) — requisitos `RF-31`, `RF-33` y `RN-11` (exámenes, seminarios y días no lectivos)
 

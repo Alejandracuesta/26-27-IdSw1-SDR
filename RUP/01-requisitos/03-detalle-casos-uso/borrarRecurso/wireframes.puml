@@ -1,0 +1,16 @@
+@startsalt borrarRecurso-wireframe
+{
+    {+ Vista de Docente · confirmar borrado }
+    ====
+    <b>Planificador docente · Borrar recurso</b> · Jose Manuel Breñosa
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    <b>Descripción:</b> Diapositivas del tema 3 en Drive
+    <b>Tipo:</b> Documento
+    ====
+    <color:red>El recurso se quitará de la tarea. ¿Quieres borrarlo?</color>
+    --
+    {[Confirmar borrado] | [Cancelar]}
+}
+@endsalt

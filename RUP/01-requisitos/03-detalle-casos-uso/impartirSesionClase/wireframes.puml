@@ -1,0 +1,43 @@
+@startsalt impartirSesionClase-wireframe
+{
+    {+ Vista de Docente · confirmación }
+    ====
+    <b>Planificador docente · Marcar sesión como impartida</b>
+    ====
+    <color:DarkOrange><b>¿Seguro que quieres marcar esta sesión de clase como impartida?</b></color>
+    La sesión pasará a estado IMPARTIDA. Esta acción no se puede deshacer.
+    ====
+    {
+        <b>Asignatura:</b>    | Ingeniería del Software I
+        <b>Fecha:</b>         | Martes 15/12/2026
+        <b>Horario:</b>       | 09:00 - 11:00
+        <b>Tipo:</b>          | Teórica
+        <b>Tipo de aula:</b>  | Proyector
+        <b>Estado actual:</b> | PROGRAMADA
+    }
+    --
+    { [Confirmar impartición] | [Cancelar] }
+}
+@endsalt
+
+@startsalt impartirSesionClase-wireframe-bloqueada
+{
+    {+ Vista de Docente · acción bloqueada }
+    ====
+    <b>Planificador docente · Marcar sesión como impartida</b>
+    ====
+    <color:red><b>No se puede marcar la sesión de clase como impartida.</b></color>
+    Solo se puede marcar como impartida una sesión que esté en estado PROGRAMADA.
+    ====
+    {
+        <b>Asignatura:</b>    | Ingeniería del Software I
+        <b>Fecha:</b>         | Martes 22/12/2026
+        <b>Horario:</b>       | 09:00 - 11:00
+        <b>Tipo:</b>          | Teórica
+        <b>Tipo de aula:</b>  | Proyector
+        <b>Estado actual:</b> | CANCELADA
+    }
+    --
+    [Continuar]
+}
+@endsalt

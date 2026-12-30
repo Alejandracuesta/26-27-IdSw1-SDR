@@ -1,0 +1,61 @@
+@startuml editarRecurso
+
+skinparam linetype polyline
+
+state RECURSO_ABIERTO
+state RECURSO_ABIERTO_SALIDA as "RECURSO_ABIERTO"
+
+RECURSO_ABIERTO -[#green]-> editarRecurso
+note on link
+<b>Docente</b> solicita editar Recurso
+end note
+
+state editarRecurso as "editarRecurso()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta los datos actuales del Recurso
+    <b>Sistema</b> permite introducir descripción
+    <b>Sistema</b> presenta selección de tipo (documento, material, software)
+    <b>Sistema</b> permite solicitar guardar
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce descripción
+    <b>Docente</b> selecciona tipo
+    <b>Docente</b> solicita guardar
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [descripción introducida y tipo seleccionado]
+    <b>Sistema</b> presenta los datos actualizados
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [falta la descripción o el tipo]
+    <b>Sistema</b> presenta mensaje del dato que falta
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+editarRecurso -[#green]-> RECURSO_ABIERTO_SALIDA
+note on link
+Recurso actualizado
+end note
+
+editarRecurso -[#blue]-> RECURSO_ABIERTO_SALIDA
+note on link
+Edición cancelada, sin cambios
+end note
+
+@enduml

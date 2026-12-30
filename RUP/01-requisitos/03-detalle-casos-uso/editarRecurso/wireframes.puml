@@ -1,0 +1,37 @@
+@startsalt editarRecurso-wireframe
+{
+    {+ Vista de Docente · editar recurso }
+    ====
+    <b>Planificador docente · Editar recurso</b> · Jose Manuel Breñosa
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    {
+        <b>Descripción (*):</b> | "Diapositivas del tema 3 y 4 en Drive    "
+        <b>Tipo (*):</b>        | ^Documento^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt editarRecurso-wireframe-error
+{
+    {+ Vista de Docente · falta un dato }
+    ====
+    <b>Planificador docente · Editar recurso</b> · Jose Manuel Breñosa
+    ====
+    <color:red><b>Error: falta la descripción del recurso.</b></color>
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    {
+        <b>Descripción (*):</b> | "                                        "
+        <b>Tipo (*):</b>        | ^Documento^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt

@@ -59,7 +59,7 @@ Guía detallada de cómo está organizado este repositorio y qué reglas sigue c
 │       │   ├── diagramaContextoAdmin.puml     # Diagrama de contexto del actor Admin
 │       │   └── diagramaContextoDocente.puml   # Diagrama de contexto del actor Docente
 │       ├── 02-priorizar-casos-uso/            # Priorización por lotes (L0–L3)
-│       │   └── README.md                      # Criterios, clasificación de los 47 CdU y ajustes
+│       │   └── README.md                      # Criterios, clasificación de los 46 CdU y ajustes
 │       └── 03-detalle-casos-uso/              # Detalle y prototipado (pendiente de iniciar)
 │           ├── README.md                      # Convenciones y estructura por caso de uso
 │           └── plantillaFolder/               # Plantilla base (README.md, especificacion.puml, wireframes.puml)
@@ -126,10 +126,10 @@ Sigue directamente la numeración y jerarquía de `pyCelda`:
 
 | Carpeta | Contenido y reglas |
 |-|-|
-| [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **47 casos de uso** identificados. |
+| [`RUP/README.md`](RUP/README.md) | **Índice concentrador**: reúne el estado de cada fase RUP y la matriz completa de trazabilidad de los **46 casos de uso** identificados. |
 | [`RUP/00-modelo-del-dominio/`](RUP/00-modelo-del-dominio/README.md) | Contiene el modelo del dominio vigente en dos diagramas con las mismas clases y relaciones: `diagramaDeClases.puml` (sin atributos) y `diagramaDeClasesFormal.puml` (con atributos), sin sufijos de versión en el nombre del archivo para que los enlaces nunca se rompan al iterar, y la subcarpeta `estados-entidades/` con una máquina de estados `<entidad>.puml` por entidad con ciclo de vida propio (`sesion.puml`, `tarea.puml`). |
 | [`RUP/01-requisitos/01-actores-casos-uso/`](RUP/01-requisitos/01-actores-casos-uso/README.md) | Contiene los diagramas de actores y casos de uso (`actoresCasosUso<Bloque>.puml`) y los diagramas de contexto por actor (`diagramaContexto<Actor>.puml`). Los diagramas de contexto fijan en qué estado está disponible cada transición y con qué nombre exacto de caso de uso. |
-| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Contiene la priorización de los 47 casos de uso por lotes (`L0`–`L3`) de acuerdo a como se hace en `pyCelda`. Determina qué casos de uso son prioritarios para el cliente y sus dependencias. |
+| [`RUP/01-requisitos/02-priorizar-casos-uso/`](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | Contiene la priorización de los 46 casos de uso por lotes (`L0`–`L3`) de acuerdo a como se hace en `pyCelda`. Determina qué casos de uso son prioritarios para el cliente y sus dependencias. |
 | [`RUP/01-requisitos/03-detalle-casos-uso/`](RUP/01-requisitos/03-detalle-casos-uso/README.md) | Alojará una carpeta por cada caso de uso detallado (`<nombreCasoUso>/`), con exactamente tres ficheros por caso: `especificacion.puml`, `wireframes.puml` y `README.md`. |
 
 <details>

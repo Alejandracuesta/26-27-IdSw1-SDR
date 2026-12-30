@@ -41,7 +41,7 @@
 
 | [Actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) | [Contexto `Docente`](images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoDocente.svg) | [Contexto `Admin`](images/RUP/01-requisitos/01-actores-casos-uso/diagramaContextoAdmin.svg) | [Priorización](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | [Detalle de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) |
 |:-:|:-:|:-:|:-:|:-:|
-| 47 casos de uso en 4 bloques | Qué puede hacer el docente en cada momento | Lo que añade el administrador | Lotes `L0`–`L3` | Especificación y wireframes |
+| 46 casos de uso en 4 bloques | Qué puede hacer el docente en cada momento | Lo que añade el administrador | Lotes `L0`–`L3` | Especificación y wireframes |
 
 </div>
 
@@ -74,10 +74,10 @@
 | [Modelo del dominio](RUP/00-modelo-del-dominio/README.md) | ✅ v7, revisado tras la reunión 01 con el profesor |
 | [Diagramas de estados del dominio](RUP/00-modelo-del-dominio/README.md#diagramas-de-estados-de-entidades) | ✅ `Sesión` de clase y `Tarea` |
 | [Glosario](docs/README.md) | 🟡 Incluido en las actas de cada sesión (01–03) |
-| [Encontrar actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) | ✅ 4 diagramas por bloque (47 CdU) y diagramas de contexto de `Docente` y `Admin` |
+| [Encontrar actores y casos de uso](RUP/01-requisitos/01-actores-casos-uso/README.md) | ✅ 4 diagramas por bloque (46 CdU) y diagramas de contexto de `Docente` y `Admin` |
 | [Priorizar casos de uso](RUP/01-requisitos/02-priorizar-casos-uso/README.md) | ✅ Lotes `L0`–`L3`, validados por el cliente en la sesión 3 |
-| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (12 completados, 9 en curso, 26 pendientes de 47) |
-| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 12 casos de uso) |
+| [Detallar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (16 completados, 9 en curso, 21 pendientes de 46) |
+| [Prototipar casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | 🟡 En curso (wireframes completados en 16 casos de uso) |
 | [Estructurar el modelo de casos de uso](RUP/01-requisitos/03-detalle-casos-uso/README.md) | ⏳ Pendiente |
 
 </details>

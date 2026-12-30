@@ -80,7 +80,7 @@ Entidades del dominio cuyo ciclo de vida cambia a lo largo del tiempo:
 
 | Entidad | Estados modelados |
 |-|-|
-| **`Sesión`** (de clase) | `PROGRAMADA` · `EN CURSO` · `IMPARTIDA` · `CANCELADA` |
+| **`Sesión`** (de clase) | `PROGRAMADA` · `IMPARTIDA` · `CANCELADA` |
 | **`Tarea`** | `TAREA ACTIVA` (`TAREA NO PLANIFICADA` · `TAREA PLANIFICADA` · `EN CURSO` · `TAREA NO TERMINADA`) · `TAREA COMPLETADA` · `TAREA ARCHIVADA` |
 
 ## Decisiones y evolución
@@ -92,6 +92,7 @@ Entidades del dominio cuyo ciclo de vida cambia a lo largo del tiempo:
 - **Sin la clase `Día` (v7)**: un día es una fecha, no una entidad que se crea o se borra ([reunión 01](../../docs/reuniones/reunion01.md), 00:42:12–00:49:30). El tipo de día (`tipoDia`: `festivo`, `no lectivo`, `lectivo`) pasa a `CalendarioAcademico`, y la `Agenda` (calendario personal del docente) reúne sus días: en ella se planifican las `Tarea` y se programan las `Sesión`.
 - **Nombres sin abreviaturas ni alias (v7)**: `CalendarioAcademico` en lugar de `Calendario Acad.`, *package* `Actividades` en lugar de `Tarea` (para no confundirlo con la clase), relaciones con el texto completo y sentido de lectura en lugar de flechas ([reunión 01](../../docs/reuniones/reunion01.md), 00:20:00–00:30:10).
 - **Subtareas y precedencias sobre la misma entidad (`Tarea`)**: una `Tarea` puede dividirse en subtareas (`se divide en`) sin jerarquía separada y declarar dependencias secuenciales (`precede a`).
+- **Simplificación de estados de `Sesión` (sin `EN CURSO`)**: se elimina el estado intermedio `EN CURSO` y el caso de uso automático `comenzarSesionClase()` (disparado por `Tiempo`), y se sustituye `terminarSesionClase()` por `impartirSesionClase()`. Una sesión `PROGRAMADA` pasa directamente a `IMPARTIDA` o `CANCELADA` por acción del `Docente` (o a `CANCELADA` en días no lectivos); si se interrumpe, permanece en `PROGRAMADA` hasta que el docente la marque como `IMPARTIDA` (pudiendo ajustar `horaFin` con `modificarSesionClase()`; debate `#83`, issue `#84`).
 - **Decisiones iniciales documentadas en actas** (`D-01` a `D-04`): prioridad calculada a partir de fecha límite, antigüedad e importancia; recursos tipificados; separación de laboratorio y prácticas con ordenador (véanse las actas de [sesión 1](../../docs/sesiones/sesion01.md) y [sesión 2](../../docs/sesiones/sesion02.md)).
 
 <details>

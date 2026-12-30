@@ -1,6 +1,6 @@
 @startsalt consultarSesionClase-wireframe
 {
-    {+ Vista de Docente · sesión en curso }
+    {+ Vista de Docente · sesión programada }
     ====
     { [Sesiones de clase] | [Agenda] | [Ver recursos] }
     ====
@@ -11,29 +11,29 @@
         <b>Hora de fin:</b>    | 11:00
         <b>Tipo:</b>         | Teórica
         <b>Tipo de aula:</b> | Proyector
-        <b>Estado:</b>       | EN CURSO
+        <b>Estado:</b>       | PROGRAMADA
     }
     --
-    { [Modificar] | [Terminar sesión] }
+    { [Modificar] | [Impartir sesión] | [Cancelar sesión] }
 }
 @endsalt
 
-@startsalt consultarSesionClase-wireframe-programada
+@startsalt consultarSesionClase-wireframe-impartida
 {
-    {+ Vista de Docente · sesión programada }
+    {+ Vista de Docente · sesión impartida }
     ====
     { [Sesiones de clase] | [Agenda] | [Ver recursos] }
     ====
     {
         <b>Asignatura:</b>   | Programación I
-        <b>Fecha:</b>        | Jueves 17/12/2026
+        <b>Fecha:</b>        | Jueves 10/12/2026
         <b>Hora de inicio:</b> | 12:00
         <b>Hora de fin:</b>    | 14:00
         <b>Tipo:</b>         | Práctica
         <b>Tipo de aula:</b> | Ordenadores
-        <b>Estado:</b>       | PROGRAMADA
+        <b>Estado:</b>       | IMPARTIDA
     }
     --
-    { [Modificar] | [Cancelar sesión] }
+    { [Modificar] }
 }
 @endsalt

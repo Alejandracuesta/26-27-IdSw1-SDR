@@ -1,0 +1,55 @@
+@startsalt asignarRecurso-wireframe
+{
+    {+ Vista de Docente · asignar recurso a una tarea }
+    ====
+    <b>Planificador docente · Asignar recurso</b> · Jose Manuel Breñosa
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    {
+        <b>Descripción (*):</b> | "Diapositivas del tema 3 en Drive        "
+        <b>Tipo (*):</b>        | ^Documento^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Asignar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt asignarRecurso-wireframe-sesion
+{
+    {+ Vista de Docente · asignar recurso a una sesión de clase }
+    ====
+    <b>Planificador docente · Asignar recurso</b> · Jose Manuel Breñosa
+    ====
+    <b>Sesión de clase:</b> Ingeniería del Software I · práctica · jueves 10:00
+    ====
+    {
+        <b>Descripción (*):</b> | "Ordenadores con PlantUML instalado      "
+        <b>Tipo (*):</b>        | ^Software^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Asignar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt asignarRecurso-wireframe-error
+{
+    {+ Vista de Docente · falta un dato }
+    ====
+    <b>Planificador docente · Asignar recurso</b> · Jose Manuel Breñosa
+    ====
+    <color:red><b>Error: falta la descripción del recurso.</b></color>
+    ====
+    <b>Tarea:</b> Preparar clase de casos de uso
+    ====
+    {
+        <b>Descripción (*):</b> | "                                        "
+        <b>Tipo (*):</b>        | ^Material^
+    }
+    <i>(*) Campo obligatorio</i>
+    --
+    {[Asignar] | [Cancelar]}
+}
+@endsalt
