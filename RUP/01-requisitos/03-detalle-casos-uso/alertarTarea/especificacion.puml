@@ -1,0 +1,32 @@
+@startuml alertarTarea
+
+skinparam linetype polyline
+
+state TAREA_NO_TERMINADA as "TAREA NO TERMINADA"
+state TAREA_NO_TERMINADA_SALIDA as "TAREA NO TERMINADA"
+
+TAREA_NO_TERMINADA -[#green]-> alertarTarea
+note on link
+[la antigüedad de la Tarea alcanza 7, 30, 90 o 180 días]
+<b>Tiempo</b> solicita alertar Tarea
+end note
+
+state alertarTarea as "alertarTarea()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> presenta aviso de Tarea pendiente al Docente
+    <b>Sistema</b> presenta título de la Tarea
+    <b>Sistema</b> presenta fecha de creación de la Tarea
+    <b>Sistema</b> presenta antigüedad de la Tarea (7, 30, 90 o 180 días)
+    <b>Sistema</b> permite solicitar cerrar el aviso
+    end note
+}
+
+alertarTarea -[#green]-> TAREA_NO_TERMINADA_SALIDA
+note on link
+Solo avisa: la Tarea sigue no terminada
+(sin cambios de prioridad, planificación ni estado)
+end note
+
+@enduml

@@ -1,0 +1,18 @@
+@startsalt alertarTarea-wireframe
+{
+    {+ Resultado visible para el Docente · aviso de antigüedad }
+    ====
+    <b>Planificador docente</b> · Jose Manuel Breñosa
+    ====
+    {+
+        <b>Aviso · tarea pendiente desde hace 30 días</b>
+        ..
+        <b>Tarea:</b> Revisar la guía de Ingeniería del Software I
+        <b>Creada el:</b> 30/11/2026
+        <b>Antigüedad:</b> 30 días
+        ..
+        <i>Solo es un aviso: la prioridad, la planificación y el estado no cambian.</i>
+        [Cerrar aviso]
+    }
+}
+@endsalt

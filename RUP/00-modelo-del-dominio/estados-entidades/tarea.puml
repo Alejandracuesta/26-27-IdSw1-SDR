@@ -12,7 +12,7 @@ state "TAREA ACTIVA" as Activa {
     Planificada --> EnCurso
     EnCurso --> NoTerminada
     NoTerminada --> Planificada
-    NoTerminada --> NoTerminada : x días/aviso
+    NoTerminada --> NoTerminada : alertarTarea()\n[7, 30, 90 o 180 días]
 }
 
 state "TAREA COMPLETADA" as Completada
@@ -23,4 +23,4 @@ Activa --> Completada : completarTarea()
 Activa --> Archivada : archivarTarea()
 Completada --> [*]
 Archivada --> [*]
-@enduml
+@enduml
