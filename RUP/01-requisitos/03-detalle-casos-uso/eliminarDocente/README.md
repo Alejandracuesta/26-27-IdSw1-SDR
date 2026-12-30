@@ -12,11 +12,11 @@
 
 </div>
 
-Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, estado: `🟡 en curso`).
+Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L2`, estado: `✅ completado`).
 
 <div align="center">
 
-| ![Especificación de `eliminarDocente()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/eliminarDocente/especificacion.svg) |
+| ![Especificación de eliminarDocente()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/eliminarDocente/especificacion.svg) |
 |-|
 | <div align="right"><sup>Código fuente: [especificacion.puml](especificacion.puml)</sup></div> |
 
@@ -24,9 +24,10 @@ Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, es
 
 <div align="center">
 
-| ![Wireframe de `eliminarDocente()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/eliminarDocente/wireframe.svg) |
-|-|
-| <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
+| Confirmación de eliminación | Error durante la eliminación |
+|:-:|:-:|
+| ![Wireframe de confirmación de eliminarDocente()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/eliminarDocente/eliminarDocente-wireframe-confirmacion.svg) | ![Wireframe de error de eliminarDocente()](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/eliminarDocente/eliminarDocente-wireframe-error.svg) |
+| | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
 
@@ -37,45 +38,35 @@ Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, es
 | Atributo | Valor |
 |-|-|
 | **Actor** | `Admin` |
-| **Objetivo** | Eliminar un docente registrado en el sistema. |
-| **Tipo** | `Primario`, `esencial` |
+| **Objetivo** | Eliminar un docente registrado en el sistema para mantener actualizado el listado de docentes. |
+| **Tipo** | `Primario`, `real` |
 | **Nivel** | `Objetivo de usuario` |
 
 </div>
 
 ## Flujo de eventos
 
-### Flujo principal (*Happy Path*)
-
-| Paso | Interacción Actor — Sistema |
-|:-:|-|
-| 1 | `Admin` selecciona un docente y solicita su eliminación desde `DOCENTES_ABIERTO`. |
-| 2 | El sistema presenta la información del docente y permite solicitar la confirmación o cancelación de la eliminación. |
-| 3 | `Admin` solicita confirmar la eliminación. |
-| 4 | El sistema realiza la eliminación y comprueba su resultado. |
-| 5 | El sistema presenta la confirmación de eliminación. |
-| 6 | El sistema retorna a `DOCENTES_ABIERTO` con el listado de docentes actualizado. |
-
 ### Flujos alternativos y excepciones
 
 | Punto de desviación | Descripción y resolución del sistema |
 |-|-|
-| Paso `3` (`Cancelación explícita`) | Si `Admin` solicita cancelar la eliminación, el sistema no aplica cambios y retorna a `DOCENTES_ABIERTO`. |
-| Paso `4` (`Error durante la eliminación`) | Si se produce un error durante la eliminación, el sistema presenta un mensaje de error y retorna a `DOCENTES_ABIERTO` sin aplicar cambios. |
+| Al confirmar la eliminación (error durante la operación) | Si no se puede eliminar el docente, el sistema presenta un mensaje de error y retorna a `DOCENTES_ABIERTO` sin realizar cambios. |
+| Durante la confirmación (cancelación de la operación) | Si el `Admin` solicita cancelar la eliminación, el sistema no aplica cambios y retorna a `DOCENTES_ABIERTO`. |
 
 ## Notas de diseño y trazabilidad
 
-- **Reglas aplicadas**: la eliminación de un docente es una operación exclusiva del actor `Admin` y requiere una confirmación explícita antes de realizarse.
-- **Correspondencia con el wireframe**: el sistema presenta la información del docente seleccionado y permite confirmar o cancelar su eliminación.
-- **Tratamiento de errores**: si la eliminación no se realiza correctamente, el sistema presenta un mensaje de error y mantiene la información sin cambios.
-- **Estado de salida**: tanto en el recorrido esperado como en los flujos de error y cancelación, el sistema retorna a `DOCENTES_ABIERTO`.
+- **Reglas aplicadas**: la eliminación de un docente requiere la confirmación explícita del `Admin`. Si se produce un error durante la operación, el listado de docentes permanece sin cambios.
+- **Confirmación de eliminación**: antes de ejecutar la operación, el sistema presenta el nombre y el correo electrónico del docente seleccionado, permitiendo confirmar o cancelar su eliminación.
+- **Navegabilidad**: `eliminarDocente()` se ejecuta desde `DOCENTES_ABIERTO`, mediante el botón `Eliminar` del listado presentado en [`consultarDocentes()`](../consultarDocentes/README.md). Tanto si se completa la eliminación como si se produce un error o se cancela la operación, el sistema retorna al listado de docentes.
+- **Correspondencia con los wireframes**: la pantalla de confirmación presenta los datos del docente y permite confirmar o cancelar la eliminación. El botón `Confirmar eliminación` corresponde al camino de éxito `#green`, el botón `Cancelar` a la transición `#blue` y el mensaje de error a la transición `#red`.
 
 ## Referencias
 
-- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — `DOCENTES_ABIERTO --> DOCENTES_ABIERTO : eliminarDocente()`
-- [`actoresCasosUsoPerfil.puml`](../../01-actores-casos-uso/actoresCasosUsoPerfil.puml) — catálogo de casos de uso del bloque `Perfil`.
-- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L1`.
+- [Diagrama de contexto de `Admin`](../../01-actores-casos-uso/diagramaContextoAdmin.puml) — `DOCENTES_ABIERTO --> DOCENTES_ABIERTO : eliminarDocente()`.
+- [Actores y casos de uso](../../01-actores-casos-uso/README.md) — catálogo de casos de uso del planificador docente.
+- [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`.
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — entidad `Docente`.
+- [`consultarDocentes()`](../consultarDocentes/README.md) — listado desde el que se selecciona el docente que se desea eliminar.
 
 ---
 
@@ -83,4 +74,4 @@ Especificación y prototipado del caso de uso `eliminarDocente()` (lote `L1`, es
 
 <sub>Ingeniería del Software I · Grupo 4 · Universidad Europea del Atlántico · 2026–2027</sub>
 
-</div>
+</div>
