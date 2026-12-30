@@ -1,0 +1,29 @@
+@startuml consultarRecurso
+
+skinparam linetype polyline
+
+state RECURSOS_ABIERTO
+state RECURSO_ABIERTO
+
+RECURSOS_ABIERTO -[#green]-> consultarRecurso
+note on link
+<b>Docente</b> selecciona Recurso
+<b>Docente</b> solicita consultar Recurso
+end note
+
+state consultarRecurso as "consultarRecurso()" {
+
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> muestra la Tarea o la Sesión de clase del Recurso
+    <b>Sistema</b> muestra descripción del Recurso
+    <b>Sistema</b> muestra tipo del Recurso
+    <b>Sistema</b> permite solicitar editarRecurso()
+    <b>Sistema</b> permite solicitar borrarRecurso()
+    <b>Sistema</b> permite solicitar consultarRecursos()
+    end note
+}
+
+consultarRecurso -[#green]-> RECURSO_ABIERTO
+
+@enduml

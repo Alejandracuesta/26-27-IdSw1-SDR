@@ -39,7 +39,7 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 | [`00-modelo-del-dominio/`](00-modelo-del-dominio/README.md) | Modelo del dominio y estados de entidades | ✅ | `diagramaDeClases.puml` y `diagramaDeClasesFormal.puml` (v7) y máquinas de estados de `Sesión` y `Tarea` |
 | [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagramas de contexto | ✅ | 4 diagramas de casos de uso (47 CdU), `diagramaContextoDocente.puml` y `diagramaContextoAdmin.puml` |
 | [`01-requisitos/02-priorizar-casos-uso/`](01-requisitos/02-priorizar-casos-uso/README.md) | Priorización de casos de uso | ✅ | Lotes `L0`–`L3` para los 47 casos de uso, validados por el cliente en la [sesión 3](../docs/sesiones/sesion03.md) |
-| [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | 🟡 | En curso (12 completados, 9 en curso y 26 pendientes de 47) |
+| [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | 🟡 | En curso (16 completados, 9 en curso y 22 pendientes de 47) |
 
 </div>
 
@@ -100,10 +100,10 @@ Inventario de los **47 casos de uso** recogidos actualmente en los diagramas de 
 | **Tareas** | `completarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `archivarTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `consultarRecursos()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `consultarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `asignarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `editarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Tareas** | `borrarRecurso()` | `Docente` | ✅ | ✅ | ⏳ | — |
+| **Tareas** | [`consultarRecurso()`](01-requisitos/03-detalle-casos-uso/consultarRecurso/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
+| **Tareas** | [`asignarRecurso()`](01-requisitos/03-detalle-casos-uso/asignarRecurso/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
+| **Tareas** | [`editarRecurso()`](01-requisitos/03-detalle-casos-uso/editarRecurso/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
+| **Tareas** | [`borrarRecurso()`](01-requisitos/03-detalle-casos-uso/borrarRecurso/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
 | **Tareas** | `alertarTarea()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
 
 </details>

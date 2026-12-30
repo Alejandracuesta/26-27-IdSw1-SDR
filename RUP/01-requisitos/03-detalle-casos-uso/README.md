@@ -65,14 +65,14 @@ Convenciones, estructura de carpetas y reglas de especificación y prototipado p
 | `L2` | `comenzarSesionClase()` | `Tiempo` | ⏳ |
 | `L2` | `modificarSesionClase()` | `Docente`, `Admin` | ⏳ |
 | `L2` | [`cerrarSesion()`](cerrarSesion/README.md) | `Docente`, `Admin` | ✅ |
-| `L3` | `consultarRecurso()` | `Docente`, `Admin` | ⏳ |
-| `L3` | `asignarRecurso()` | `Docente`, `Admin` | ⏳ |
-| `L3` | `editarRecurso()` | `Docente`, `Admin` | ⏳ |
-| `L3` | `borrarRecurso()` | `Docente`, `Admin` | ⏳ |
+| `L3` | [`consultarRecurso()`](consultarRecurso/README.md) | `Docente`, `Admin` | ✅ |
+| `L3` | [`asignarRecurso()`](asignarRecurso/README.md) | `Docente`, `Admin` | ✅ |
+| `L3` | [`editarRecurso()`](editarRecurso/README.md) | `Docente`, `Admin` | ✅ |
+| `L3` | [`borrarRecurso()`](borrarRecurso/README.md) | `Docente`, `Admin` | ✅ |
 
 </div>
 
-**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **12 completados**, **9 en curso** y **26 pendientes** de 47.
+**Leyenda:** ✅ completado (especificación y wireframes) · 🟡 en curso (falta el wireframe o la ficha) · ⏳ pendiente (sin empezar). Llevamos **16 completados**, **9 en curso** y **22 pendientes** de 47.
 
 ## Estructura por caso de uso
 

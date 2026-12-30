@@ -1,0 +1,63 @@
+@startuml borrarRecurso
+
+skinparam linetype polyline
+
+state RECURSOS_ABIERTO
+state RECURSO_ABIERTO
+state RECURSOS_ABIERTO_SALIDA as "RECURSOS_ABIERTO"
+state RECURSO_ABIERTO_SALIDA as "RECURSO_ABIERTO"
+
+RECURSOS_ABIERTO -[#green]-> borrarRecurso
+note on link
+<b>Docente</b> selecciona Recurso
+<b>Docente</b> solicita borrar Recurso
+end note
+
+RECURSO_ABIERTO -[#green]-> borrarRecurso
+note on link
+<b>Docente</b> solicita borrar Recurso
+end note
+
+state borrarRecurso as "borrarRecurso()" {
+
+    state " " as SolicitandoConfirmacion
+
+    [*] -[#green]-> SolicitandoConfirmacion
+    note on link
+    <b>Sistema</b> presenta descripción del Recurso
+    <b>Sistema</b> presenta tipo del Recurso
+    <b>Sistema</b> presenta advertencia de que el Recurso se quita de la Tarea o de la Sesión de clase
+    <b>Sistema</b> permite solicitar confirmar borrado
+    <b>Sistema</b> permite solicitar cancelar borrado
+    end note
+
+    SolicitandoConfirmacion -[#green]-> [*]
+    note on link
+    <b>Docente</b> solicita confirmar borrado
+    <b>Sistema</b> presenta confirmación de borrado
+    end note
+
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar borrado
+    end note
+}
+
+borrarRecurso -[#green]-> RECURSOS_ABIERTO_SALIDA
+note on link
+Recurso borrado, listado actualizado
+end note
+
+borrarRecurso -[#blue]-> RECURSOS_ABIERTO_SALIDA
+note on link
+[desde RECURSOS_ABIERTO]
+Borrado cancelado, sin cambios
+end note
+
+borrarRecurso -[#blue]-> RECURSO_ABIERTO_SALIDA
+note on link
+[desde RECURSO_ABIERTO]
+Borrado cancelado, sin cambios
+end note
+
+@enduml
