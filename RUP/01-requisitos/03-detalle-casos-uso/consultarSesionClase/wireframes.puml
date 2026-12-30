@@ -33,7 +33,5 @@
         <b>Tipo de aula:</b> | Ordenadores
         <b>Estado:</b>       | IMPARTIDA
     }
-    --
-    { [Modificar] }
 }
 @endsalt
