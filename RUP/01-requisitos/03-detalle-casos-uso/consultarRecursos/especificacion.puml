@@ -1,0 +1,22 @@
+@startuml consultarRecursos
+skinparam linetype polyline
+state TAREA_ABIERTA
+state RECURSOS_ABIERTO
+TAREA_ABIERTA -[#green]-> consultarRecursos
+note on link
+<b>Docente</b> solicita consultar los recursos de la tarea
+end note
+state consultarRecursos as "consultarRecursos()" {
+    [*] -[#green]-> [*]
+    note on link
+    <b>Sistema</b> muestra la tarea seleccionada
+    <b>Sistema</b> presenta el listado de recursos asociados
+    <b>Sistema</b> muestra la descripción de cada recurso
+    <b>Sistema</b> muestra su tipo y el enlace si existe
+    end note
+}
+consultarRecursos -[#green]-> RECURSOS_ABIERTO
+note on link
+Listado abierto con cero o más recursos
+end note
+@enduml
