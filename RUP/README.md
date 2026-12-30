@@ -37,9 +37,9 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 | Carpeta | Disciplina / actividad | Estado | Contenido |
 |-|-|:-:|-|
 | [`00-modelo-del-dominio/`](00-modelo-del-dominio/README.md) | Modelo del dominio y estados de entidades | ✅ | `diagramaDeClases.puml` y `diagramaDeClasesFormal.puml` (v7) y máquinas de estados de `Sesión` y `Tarea` |
-| [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagramas de contexto | ✅ | 4 diagramas de casos de uso (47 CdU), `diagramaContextoDocente.puml` y `diagramaContextoAdmin.puml` |
-| [`01-requisitos/02-priorizar-casos-uso/`](01-requisitos/02-priorizar-casos-uso/README.md) | Priorización de casos de uso | ✅ | Lotes `L0`–`L3` para los 47 casos de uso, validados por el cliente en la [sesión 3](../docs/sesiones/sesion03.md) |
-| [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | 🟡 | En curso (16 completados, 9 en curso y 22 pendientes de 47) |
+| [`01-requisitos/01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md) | Actores, casos de uso y diagramas de contexto | ✅ | 4 diagramas de casos de uso (46 CdU), `diagramaContextoDocente.puml` y `diagramaContextoAdmin.puml` |
+| [`01-requisitos/02-priorizar-casos-uso/`](01-requisitos/02-priorizar-casos-uso/README.md) | Priorización de casos de uso | ✅ | Lotes `L0`–`L3` para los 46 casos de uso, validados por el cliente en la [sesión 3](../docs/sesiones/sesion03.md) |
+| [`01-requisitos/03-detalle-casos-uso/`](01-requisitos/03-detalle-casos-uso/README.md) | Detalle y prototipado de casos de uso | 🟡 | En curso (16 completados, 9 en curso y 21 pendientes de 46) |
 
 </div>
 
@@ -48,12 +48,12 @@ Página concentradora de los artefactos de ingeniería del proyecto, organizados
 
 ## Trazabilidad por caso de uso
 
-Inventario de los **47 casos de uso** recogidos actualmente en los diagramas de [`01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md).
+Inventario de los **46 casos de uso** recogidos actualmente en los diagramas de [`01-actores-casos-uso/`](01-requisitos/01-actores-casos-uso/README.md).
 
 `✅` incluido en el artefacto · `🟡` en curso · `⏳` pendiente de elaborar · `—` fuera del alcance de esta asignatura.
 
 <details open>
-<summary><b>Matriz completa por bloque</b> (47 casos de uso)</summary>
+<summary><b>Matriz completa por bloque</b> (46 casos de uso)</summary>
 <br>
 
 | Bloque | Caso de uso | Actor principal | Actores y CdU | Contexto | Detalle | Análisis / Diseño |
@@ -89,8 +89,7 @@ Inventario de los **47 casos de uso** recogidos actualmente en los diagramas de 
 | **Docencia** | `crearSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `modificarSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Docencia** | `cancelarSesionClase()` | `Docente` | ✅ | ✅ | ⏳ | — |
-| **Docencia** | [`terminarSesionClase()`](01-requisitos/03-detalle-casos-uso/terminarSesionClase/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
-| **Docencia** | `comenzarSesionClase()` | `Tiempo` | ✅ | ⏳ | ⏳ | — |
+| **Docencia** | [`impartirSesionClase()`](01-requisitos/03-detalle-casos-uso/impartirSesionClase/README.md) | `Docente` | ✅ | ✅ | ✅ | — |
 | **Tareas** | `abrirTareas()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | `abrirTarea()` | `Docente` | ✅ | ✅ | ⏳ | — |
 | **Tareas** | [`crearTarea()`](01-requisitos/03-detalle-casos-uso/crearTarea/README.md) | `Docente` | ✅ | ✅ | ✅ | — |

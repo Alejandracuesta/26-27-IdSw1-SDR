@@ -9,7 +9,7 @@
     {#
         <b>Fecha | <b>Horario | <b>Tipo | <b>Tipo de aula | <b>Estado | . | .
         10/12/2026 | 09:00 - 11:00 | Teórica | Proyector | IMPARTIDA | [Abrir] | .
-        15/12/2026 | 09:00 - 11:00 | Teórica | Proyector | EN CURSO | [Abrir] | [Terminar]
+        15/12/2026 | 09:00 - 11:00 | Teórica | Proyector | PROGRAMADA | [Abrir] | [Cancelar]
         17/12/2026 | 11:00 - 13:00 | Práctica | Ordenadores | PROGRAMADA | [Abrir] | [Cancelar]
         18/12/2026 | 10:00 - 12:00 | Examen | Proyector | PROGRAMADA | [Abrir] | [Cancelar]
         22/12/2026 | 09:00 - 11:00 | Teórica | Proyector | CANCELADA | [Abrir] | .

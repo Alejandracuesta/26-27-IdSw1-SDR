@@ -24,9 +24,9 @@ Especificación y prototipado del caso de uso `consultarSesionClase()` (lote `L2
 
 <div align="center">
 
-| Sesión `EN CURSO` | Sesión `PROGRAMADA` |
+| Sesión `PROGRAMADA` | Sesión `IMPARTIDA` |
 |:-:|:-:|
-| ![Wireframe de `consultarSesionClase()` en curso](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarSesionClase/wireframe.svg) | ![Wireframe de `consultarSesionClase()` programada](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarSesionClase/wireframe-programada.svg) |
+| ![Wireframe de `consultarSesionClase()` programada](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarSesionClase/wireframe.svg) | ![Wireframe de `consultarSesionClase()` impartida](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/consultarSesionClase/wireframe-impartida.svg) |
 | | <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
 
 </div>
@@ -47,8 +47,8 @@ Especificación y prototipado del caso de uso `consultarSesionClase()` (lote `L2
 ## Notas de diseño y trazabilidad
 
 - **Correspondencia con el contexto**: recoge las tres entradas hacia `SESION_CLASE_ABIERTA` en ambos diagramas de contexto: desde `SESIONES_CLASE_ABIERTA`, desde `AGENDA_ABIERTA` y desde `RECURSOS_ABIERTO` (esta última incorporada en el commit `e90ef78`).
-- **Acciones habilitadas desde la ficha**: únicamente las transiciones que salen de `SESION_CLASE_ABIERTA`: `consultarSesionesClase()` (`[Sesiones de clase]`), `consultarAgenda()` (`[Agenda]`), `consultarRecursos()` (`[Ver recursos]`), `modificarSesionClase()` (`[Modificar]`), `cancelarSesionClase()` (`[Cancelar sesión]`) y `terminarSesionClase()` (`[Terminar sesión]`). No se incluye barra de navegación global porque no existen transiciones directas hacia inicio, tareas, perfil o cierre de sesión.
-- **Acciones condicionales según el estado de la `Sesión`**: `[Cancelar sesión]` solo está disponible en sesiones `PROGRAMADA` y `[Terminar sesión]` solo en sesiones `EN CURSO`, conforme a [estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) y a la aclaración del cliente en el issue `#44`. En sesiones `IMPARTIDA` o `CANCELADA` no se muestra ninguna de las dos.
+- **Acciones habilitadas desde la ficha**: únicamente las transiciones que salen de `SESION_CLASE_ABIERTA`: `consultarSesionesClase()` (`[Sesiones de clase]`), `consultarAgenda()` (`[Agenda]`), `consultarRecursos()` (`[Ver recursos]`), `modificarSesionClase()` (`[Modificar]`), `impartirSesionClase()` (`[Impartir sesión]`) y `cancelarSesionClase()` (`[Cancelar sesión]`). No se incluye barra de navegación global porque no existen transiciones directas hacia inicio, tareas, perfil o cierre de sesión.
+- **Acciones condicionales según el estado de la `Sesión`**: tanto `[Impartir sesión]` (`impartirSesionClase()`, habilitado únicamente desde `SESION_CLASE_ABIERTA`) como `[Cancelar sesión]` (`cancelarSesionClase()`) solo están disponibles en sesiones `PROGRAMADA`, conforme a [estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml), al debate `#83` y al issue `#84`. Sin estado `EN CURSO`, `cancelarSesionClase()` permite cancelar una sesión `PROGRAMADA` antes, durante o después de su hora prevista si no pudo darse (manteniendo el criterio de `#44` de no cancelar una sesión ya impartida). En sesiones `IMPARTIDA` o `CANCELADA` no se muestra ninguna de las dos acciones.
 - **Decisión pendiente de validación**: restringir `modificarSesionClase()` únicamente a sesiones en estado `PROGRAMADA` y mantener el horario oficial en solo lectura está pendiente de validación con el cliente (véase issue `#59`). Mientras tanto, `[Modificar]` permanece disponible en ambas variantes del wireframe para mantenerse alineado con los diagramas de contexto vigentes.
 
 ## Referencias
@@ -58,7 +58,7 @@ Especificación y prototipado del caso de uso `consultarSesionClase()` (lote `L2
 - [`actoresCasosUsoDocencia.puml`](../../01-actores-casos-uso/actoresCasosUsoDocencia.puml) — catálogo de casos de uso del bloque `Docencia`
 - [Priorización de casos de uso](../../02-priorizar-casos-uso/README.md) — clasificado en el lote `L2`
 - [Modelo del dominio](../../../00-modelo-del-dominio/diagramaDeClasesFormal.puml) — `Asignatura`, `Sesión` y `Agenda`
-- [Estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — estados `PROGRAMADA`, `EN CURSO`, `CANCELADA` e `IMPARTIDA`
+- [Estados de `Sesión`](../../../00-modelo-del-dominio/estados-entidades/sesion.puml) — estados `PROGRAMADA`, `CANCELADA` e `IMPARTIDA`
 - [Sesión 01](../../../../docs/sesiones/sesion01.md) — requisito `RF-07` (tipo de clase y tipo de aula)
 - [Sesión 02](../../../../docs/sesiones/sesion02.md) — requisitos `RF-31`, `RF-33` y `RN-09` (clases fijas, exámenes y seminarios)
 

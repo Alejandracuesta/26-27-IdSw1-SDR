@@ -1,0 +1,76 @@
+@startuml impartirSesionClase
+
+skinparam linetype polyline
+
+state SESION_CLASE_ABIERTA
+state SESION_CLASE_ABIERTA_SALIDA as "SESION_CLASE_ABIERTA"
+
+SESION_CLASE_ABIERTA -[#green]-> impartirSesionClase
+note on link
+<b>Docente</b> solicita marcar sesión de clase como impartida
+end note
+
+state impartirSesionClase as "impartirSesionClase()" {
+
+    state " " as SolicitandoConfirmacion
+    state " " as NotificandoBloqueo
+    state c <<choice>>
+
+    [*] -[#green]-> c
+
+    c -[#green]-> SolicitandoConfirmacion
+    note on link
+    [sesión en estado PROGRAMADA]
+    <b>Sistema</b> presenta la Asignatura de la sesión de clase
+    <b>Sistema</b> presenta la fecha programada
+    <b>Sistema</b> presenta la hora de inicio
+    <b>Sistema</b> presenta la hora de fin
+    <b>Sistema</b> presenta el tipo de sesión de clase
+    <b>Sistema</b> presenta el tipo de aula
+    <b>Sistema</b> presenta el estado actual
+    <b>Sistema</b> presenta advertencia de paso a IMPARTIDA
+    <b>Sistema</b> permite solicitar confirmar impartición
+    <b>Sistema</b> permite solicitar cancelar
+    end note
+
+    c -[#red]-> NotificandoBloqueo
+    note on link
+    [sesión no está en estado PROGRAMADA]
+    <b>Sistema</b> presenta mensaje de bloqueo:
+    solo se puede marcar como impartida una sesión PROGRAMADA
+    <b>Sistema</b> permite solicitar continuar
+    end note
+
+    NotificandoBloqueo -[#red]-> [*]
+    note on link
+    <b>Docente</b> solicita continuar
+    end note
+
+    SolicitandoConfirmacion -[#green]-> [*]
+    note on link
+    <b>Docente</b> solicita confirmar impartición
+    <b>Sistema</b> presenta confirmación de sesión impartida
+    end note
+
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+impartirSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Sesión IMPARTIDA
+end note
+
+impartirSesionClase -[#red]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Bloqueada, sin cambios
+end note
+
+impartirSesionClase -[#blue]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Acción cancelada, sin cambios
+end note
+
+@enduml

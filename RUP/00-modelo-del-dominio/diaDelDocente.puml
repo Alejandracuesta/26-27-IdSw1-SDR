@@ -22,12 +22,15 @@ Planificador --> Docente : aviso con las tareas de hoy (solo informativo)
 
 loop durante la jornada
   alt toca clase
-    Docente -> Planificador : empieza la clase
     opt la clase se interrumpe (simulacro, incidencia)
-      Planificador --> Docente : la clase sigue en curso
-      Docente -> Planificador : la retoma más tarde
+      Planificador --> Docente : la clase sigue programada
+      Docente -> Planificador : la retoma más tarde (ajusta la hora de fin si hace falta)
     end
-    Docente -> Planificador : termina la clase
+    alt la clase se da
+      Docente -> Planificador : la marca como impartida
+    else no se puede dar
+      Docente -> Planificador : la marca como cancelada
+    end
   else toca tarea
     Docente -> Planificador : abre la tarea
     Docente -> Planificador : la marca como hecha

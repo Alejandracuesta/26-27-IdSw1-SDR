@@ -2,15 +2,13 @@
 title DIAGRAMA ESTADOS - SESIÓN DE CLASE
 
 state "PROGRAMADA" as Programada
-state "EN CURSO" as EnCurso
 state "CANCELADA" as Cancelada
 state "IMPARTIDA" as Impartida
 
 [*] --> Programada : crearSesionClase()
-Programada --> EnCurso : comenzarSesionClase()
-Programada --> Cancelada : [tipoDia = no lectivo]
+Programada --> Impartida : impartirSesionClase()
 Programada --> Cancelada : cancelarSesionClase()
-EnCurso --> Impartida : terminarSesionClase()
+Programada --> Cancelada : [tipoDia = no lectivo]
 Impartida --> [*]
 Cancelada --> [*]
 @enduml

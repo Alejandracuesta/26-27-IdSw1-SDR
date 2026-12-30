@@ -2,7 +2,6 @@
 left to right direction
 actor Docente as D
 actor Admin as A
-actor Tiempo as T
 rectangle "Docencia" {
     usecase "accederAsignaturas()" as UC1
     usecase "crearAsignatura()" as UC2
@@ -14,8 +13,7 @@ rectangle "Docencia" {
     usecase "crearSesionClase()" as UC8
     usecase "modificarSesionClase()" as UC9
     usecase "cancelarSesionClase()" as UC10
-    usecase "terminarSesionClase()" as UC11
-    usecase "comenzarSesionClase()" as UC12
+    usecase "impartirSesionClase()" as UC11
 }
 ' Relaciones del Docente
 D -- UC1
@@ -31,6 +29,4 @@ D -- UC10
 D -- UC11
 ' Generalización del Administrador
 A --|> D
-' Relaciones del Tiempo
-T -- UC12
 @enduml

@@ -37,7 +37,7 @@ state consultarSesionClase as "consultarSesionClase()" {
     <b>Sistema</b> muestra el estado de la sesión de clase
     <b>Sistema</b> permite solicitar modificarSesionClase()
     <b>Sistema</b> permite solicitar cancelarSesionClase() [sesión PROGRAMADA]
-    <b>Sistema</b> permite solicitar terminarSesionClase() [sesión EN CURSO]
+    <b>Sistema</b> permite solicitar impartirSesionClase() [sesión PROGRAMADA]
     <b>Sistema</b> permite solicitar consultarRecursos()
     <b>Sistema</b> permite solicitar consultarSesionesClase()
     <b>Sistema</b> permite solicitar consultarAgenda()
