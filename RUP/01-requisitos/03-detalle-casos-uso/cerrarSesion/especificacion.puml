@@ -14,7 +14,7 @@ state cerrarSesion as "cerrarSesion()" {
 
     [*] -[#green]-> [*]
     note on link
-    <b>Sistema</b> presenta mensaje de sesión cerrada
+    <b>Sistema</b> presenta la pantalla de inicio de sesión
     <b>Sistema</b> permite solicitar iniciarSesion()
     end note
 }

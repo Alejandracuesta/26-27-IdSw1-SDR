@@ -24,10 +24,10 @@ Especificación y prototipado del caso de uso `cerrarSesion()` (lote `L2`, estad
 
 <div align="center">
 
-| Sesión cerrada |
+| Pantalla de inicio de sesión (la misma que en `iniciarSesion()`) |
 |:-:|
-| ![Wireframe de `cerrarSesion()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/cerrarSesion/wireframe.svg) |
-| <div align="right"><sup>Código fuente: [wireframes.puml](wireframes.puml)</sup></div> |
+| ![Wireframe de inicio de sesión, reutilizado de `iniciarSesion()`](../../../../images/RUP/01-requisitos/03-detalle-casos-uso/iniciarSesion/wireframe.svg) |
+| <div align="right"><sup>Código fuente: [wireframes.puml de `iniciarSesion()`](../iniciarSesion/wireframes.puml)</sup></div> |
 
 </div>
 
@@ -51,7 +51,7 @@ Especificación y prototipado del caso de uso `cerrarSesion()` (lote `L2`, estad
 | Paso | Interacción Actor — Sistema |
 |:-:|-|
 | 1 | `Docente` solicita cerrar sesión desde `SESION_INICIADA`. |
-| 2 | El sistema presenta el mensaje de sesión cerrada y permite solicitar `iniciarSesion()`. Transiciona a `SESION_CERRADA`. |
+| 2 | El sistema presenta directamente la pantalla de inicio de sesión y permite solicitar `iniciarSesion()`. Transiciona a `SESION_CERRADA`. |
 
 ### Flujos alternativos y excepciones
 
@@ -61,7 +61,8 @@ No tiene: no pide datos ni confirmación, así que no hay errores ni cancelació
 
 - **Correspondencia con el contexto**: `SESION_INICIADA --> SESION_CERRADA : cerrarSesion()` en los dos diagramas de contexto. Solo se puede cerrar sesión desde el inicio (`SESION_INICIADA`).
 - **Sin confirmación**: cerrar sesión no borra ni cambia datos, así que no se pide confirmar. Por eso no hay salida `#blue`.
-- **Correspondencia con el wireframe**: el único botón, `[Iniciar sesión]`, es la única transición que sale de `SESION_CERRADA`.
+- **Sin mensaje propio, wireframe reutilizado**: al cerrar sesión no se muestra ningún aviso; se pasa directamente a la pantalla de inicio de sesión. Por eso este caso de uso no tiene wireframe propio y usa el de [`iniciarSesion()`](../iniciarSesion/README.md), que es la pantalla de `SESION_CERRADA`.
+- **Correspondencia con el wireframe**: el formulario de correo y contraseña con `[Entrar]` corresponde a `iniciarSesion()`, la única transición que sale de `SESION_CERRADA`.
 
 ## Referencias
 
