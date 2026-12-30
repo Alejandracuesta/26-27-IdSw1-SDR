@@ -1,0 +1,85 @@
+
+@startuml dividirTarea
+
+skinparam linetype polyline
+
+state TAREA_ABIERTA
+state TAREA_ABIERTA_SALIDA as "TAREA_ABIERTA"
+
+TAREA_ABIERTA -[#green]-> dividirTarea
+note on link
+[Tarea activa]
+<b>Docente</b> solicita dividir Tarea
+end note
+
+state dividirTarea as "dividirTarea()" {
+
+    state " " as EditandoSubtareas
+    state c <<choice>>
+
+    [*] -[#green]-> EditandoSubtareas
+    note on link
+    <b>Sistema</b> presenta la Tarea
+    <b>Sistema</b> presenta dos subtareas vacías
+    <b>Sistema</b> permite introducir título de cada subtarea
+    <b>Sistema</b> permite introducir tiempo de ejecución de cada subtarea
+    <b>Sistema</b> permite solicitar añadir subtarea
+    <b>Sistema</b> permite solicitar quitar subtarea
+    <b>Sistema</b> permite solicitar dividir
+    <b>Sistema</b> permite solicitar cancelar
+    end note
+
+    EditandoSubtareas -[#green]-> EditandoSubtareas
+    note on link
+    <b>Docente</b> solicita añadir subtarea
+    <b>Sistema</b> presenta una subtarea vacía más
+    end note
+
+    EditandoSubtareas -[#green]-> EditandoSubtareas
+    note on link
+    <b>Docente</b> solicita quitar subtarea
+    <b>Sistema</b> presenta las subtareas sin la quitada
+    end note
+
+    EditandoSubtareas -[#green]-> c
+    note on link
+    <b>Docente</b> introduce título de cada subtarea
+    <b>Docente</b> introduce tiempo de ejecución de cada subtarea
+    <b>Docente</b> solicita dividir
+    end note
+
+    c -[#red]-> EditandoSubtareas
+    note on link
+    [menos de 2 subtareas, falta un título
+    o tiempo de ejecución no válido]
+    <b>Sistema</b> presenta mensaje del dato que falta o no es válido
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [2 o más subtareas, todas con título
+    y tiempo de ejecución mayor que 0]
+    <b>Sistema</b> presenta la Tarea con sus subtareas
+    <b>Sistema</b> presenta las subtareas como no planificadas
+    <b>Sistema</b> presenta las subtareas con la modalidad
+    y la importancia de la Tarea
+    end note
+
+    EditandoSubtareas -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+dividirTarea -[#green]-> TAREA_ABIERTA_SALIDA
+note on link
+Tarea dividida
+cada subtarea se completa con abrirTarea() y editarTarea()
+end note
+
+dividirTarea -[#blue]-> TAREA_ABIERTA_SALIDA
+note on link
+Cancelado, sin cambios
+end note
+
+@enduml

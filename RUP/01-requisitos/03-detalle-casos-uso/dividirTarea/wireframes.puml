@@ -1,0 +1,55 @@
+@startsalt dividirTarea-wireframe
+{
+    {+ Vista de Docente · dividir tarea }
+    ====
+    <b>Dividir tarea:</b> Preparar clase de tarde · Lógica · 60 min
+    ====
+    {#
+        <b># | <b>Subtarea (*) | <b>Min (*) | <b>Importancia (*) | <b>Depende de
+        1 | "Revisar ejercicios    " | "20" | ^Media^ | ^—^ | [Quitar]
+        2 | "Grabar vídeos         " | "25" | ^Media^ | ^1^ | [Quitar]
+        3 | "Subir material        " | "15" | ^Baja^  | ^2^ | [Quitar]
+    }
+    [Añadir subtarea]
+    <i>(*) Obligatorio · Mínimo 2 subtareas</i>
+    --
+    {[Dividir] | [Cancelar]}
+}
+@endsalt
+
+@startsalt dividirTarea-wireframe-error
+{
+    {+ Vista de Docente · dato no válido }
+    ====
+    <b>Dividir tarea:</b> Preparar clase de tarde · Lógica · 60 min
+    ====
+    <color:red><b>Falta el tiempo de la subtarea 2.</b></color>
+    {#
+        <b># | <b>Subtarea (*) | <b>Min (*) | <b>Importancia (*) | <b>Depende de
+        1 | "Revisar ejercicios    " | "20" | ^Media^ | ^—^ | [Quitar]
+        2 | "Grabar vídeos         " | "  " | ^Media^ | ^1^ | [Quitar]
+    }
+    [Añadir subtarea]
+    <i>(*) Obligatorio · Mínimo 2 subtareas</i>
+    --
+    {[Dividir] | [Cancelar]}
+}
+@endsalt
+
+@startsalt dividirTarea-wireframe-pocas
+{
+    {+ Vista de Docente · menos de 2 subtareas }
+    ====
+    <b>Dividir tarea:</b> Preparar clase de tarde · Lógica · 60 min
+    ====
+    <color:red><b>Hacen falta al menos 2 subtareas.</b></color>
+    {#
+        <b># | <b>Subtarea (*) | <b>Min (*) | <b>Importancia (*) | <b>Depende de
+        1 | "Revisar ejercicios    " | "20" | ^Media^ | ^—^ | [Quitar]
+    }
+    [Añadir subtarea]
+    <i>(*) Obligatorio · Mínimo 2 subtareas</i>
+    --
+    {[Dividir] | [Cancelar]}
+}
+@endsalt
