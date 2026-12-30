@@ -13,14 +13,9 @@ end note
 state impartirSesionClase as "impartirSesionClase()" {
 
     state " " as SolicitandoConfirmacion
-    state " " as NotificandoBloqueo
-    state c <<choice>>
 
-    [*] -[#green]-> c
-
-    c -[#green]-> SolicitandoConfirmacion
+    [*] -[#green]-> SolicitandoConfirmacion
     note on link
-    [sesión en estado PROGRAMADA]
     <b>Sistema</b> presenta la Asignatura de la sesión de clase
     <b>Sistema</b> presenta la fecha programada
     <b>Sistema</b> presenta la hora de inicio
@@ -31,19 +26,6 @@ state impartirSesionClase as "impartirSesionClase()" {
     <b>Sistema</b> presenta advertencia de paso a IMPARTIDA
     <b>Sistema</b> permite solicitar confirmar impartición
     <b>Sistema</b> permite solicitar cancelar
-    end note
-
-    c -[#red]-> NotificandoBloqueo
-    note on link
-    [sesión no está en estado PROGRAMADA]
-    <b>Sistema</b> presenta mensaje de bloqueo:
-    solo se puede marcar como impartida una sesión PROGRAMADA
-    <b>Sistema</b> permite solicitar continuar
-    end note
-
-    NotificandoBloqueo -[#red]-> [*]
-    note on link
-    <b>Docente</b> solicita continuar
     end note
 
     SolicitandoConfirmacion -[#green]-> [*]
@@ -61,11 +43,6 @@ state impartirSesionClase as "impartirSesionClase()" {
 impartirSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
 note on link
 Sesión IMPARTIDA
-end note
-
-impartirSesionClase -[#red]-> SESION_CLASE_ABIERTA_SALIDA
-note on link
-Bloqueada, sin cambios
 end note
 
 impartirSesionClase -[#blue]-> SESION_CLASE_ABIERTA_SALIDA
