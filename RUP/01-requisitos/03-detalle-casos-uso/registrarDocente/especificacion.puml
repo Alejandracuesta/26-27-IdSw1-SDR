@@ -1,86 +1,65 @@
-@startuml <nombreCasoUso>
-
-' =========================================================
-' PLANTILLA DE ESPECIFICACIÓN DE CASO DE USO (estilo pyCelda)
-' =========================================================
-' Reglas clave (ver ../README.md):
-' 1. Usa los nombres exactos de estado de `diagramaContexto<Actor>.puml`.
-' 2. Declara cada estado de salida con sufijo `_SALIDA` para evitar cruces de flechas,
-'    pero muestra entre comillas el nombre real del estado en el diagrama de contexto.
-' 3. Colores obligatorios:
-'    - #green : camino de éxito
-'    - #red   : fallo de precondición o regla de negocio (<<choice>>)
-'    - #blue  : cancelación explícita del actor (solo si hay confirmación intermedia)
-' 4. Vocabulario cerrado en `note on link`:
-'    - Actor  : introduce | solicita introducir | solicita | selecciona
-'    - Sistema: permite introducir | permite solicitar | presenta / muestra / visualiza | presenta selección de
-'    (Prohibido: "decide", "piensa", "guarda en BD", "detecta", "pulsa botón").
-' 5. Si el caso es `crearX()` con patrón C->U hacia `X_ABIERTO`, añade en la salida verde:
-'    note on link
-'    editarX()
-'    end note
+@startuml registrarDocente
 
 skinparam linetype polyline
 
-state <ESTADO_ORIGEN>
-state <ESTADO_DESTINO>_SALIDA as "<ESTADO_DESTINO>"
-' Descomenta si el fallo o cancelación vuelve a un estado distinto:
-' state <ESTADO_FALLO>_SALIDA as "<ESTADO_FALLO>"
+state SESION_CERRADA
+state SESION_CERRADA_SALIDA as "SESION_CERRADA"
 
-<ESTADO_ORIGEN> -[#green]-> <nombreCasoUso>
+SESION_CERRADA -[#green]-> registrarDocente
 note on link
-<b><Actor></b> solicita <acción del caso de uso>
+<b>No Registrado</b> solicita registrarse como Docente
 end note
 
-state <nombreCasoUso> as "<nombreCasoUso>()" {
+state registrarDocente as "registrarDocente()" {
 
     state " " as SolicitandoDatos
     state c <<choice>>
 
     [*] -[#green]-> SolicitandoDatos
     note on link
-    <b>Sistema</b> presenta <solicitud o datos iniciales>
-    <b>Sistema</b> permite introducir <dato 1>
-    <b>Sistema</b> permite introducir <dato 2>
-    <b>Sistema</b> permite solicitar <acción>
+    <b>Sistema</b> presenta formulario de registro
+    <b>Sistema</b> permite introducir nombre
+    <b>Sistema</b> permite introducir correo
+    <b>Sistema</b> permite introducir contraseña
+    <b>Sistema</b> permite solicitar registro
+    <b>Sistema</b> permite solicitar cancelar registro
     end note
 
     SolicitandoDatos -[#green]-> c
     note on link
-    ' Un dato o una acción por línea
-    <b><Actor></b> introduce <dato 1>
-    <b><Actor></b> introduce <dato 2>
-    <b><Actor></b> solicita <acción>
+    <b>No Registrado</b> introduce nombre
+    <b>No Registrado</b> introduce correo
+    <b>No Registrado</b> introduce contraseña
+    <b>No Registrado</b> solicita registrarse como Docente
     end note
 
     c -[#green]-> [*]
     note on link
-    [<condición válida / regla de negocio cumplida>]
-    <b>Sistema</b> presenta <resultado confirmado>
+    [Datos válidos y correo no registrado]
+    <b>Sistema</b> presenta confirmación de registro
     end note
 
-    c -[#red]-> [*]
+    c -[#red]-> SolicitandoDatos
     note on link
-    [<condición inválida / precondición bloqueante>]
-    <b>Sistema</b> presenta mensaje de <motivo de bloqueo o error>
+    [Datos no válidos o correo ya registrado]
+    <b>Sistema</b> presenta mensaje de error
+    <b>Sistema</b> presenta datos introducidos salvo contraseña
     end note
 
-    ' Solo si el caso de uso incluye una pantalla explícita de confirmación:
-    ' SolicitandoDatos -[#blue]-> [*]
-    ' note on link
-    ' <b><Actor></b> solicita cancelar <acción>
-    ' end note
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>No Registrado</b> solicita cancelar registro
+    end note
 }
 
-<nombreCasoUso> -[#green]-> <ESTADO_DESTINO>_SALIDA
+registrarDocente -[#green]-> SESION_CERRADA_SALIDA
 note on link
-<postcondición de éxito (o editarX() si aplica C->U)>
+Docente registrado, sesión no iniciada
 end note
 
-' Cambia a <ESTADO_FALLO>_SALIDA si el fallo vuelve a un estado distinto del éxito:
-<nombreCasoUso> -[#red]-> <ESTADO_DESTINO>_SALIDA
+registrarDocente -[#blue]-> SESION_CERRADA_SALIDA
 note on link
-<postcondición de fallo, sin cambios>
+Registro cancelado, sin cambios
 end note
 
 @enduml
