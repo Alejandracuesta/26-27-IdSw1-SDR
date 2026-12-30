@@ -1,0 +1,28 @@
+@startsalt consultarRecursos-wireframe
+{
+    {+ Vista de Docente · Recursos de la tarea }
+    ====
+    <b>Tarea:</b> Preparar la práctica de diagramas de estados
+    ====
+    {#
+        <b>Descripción</b> | <b>Tipo</b> | <b>Enlace</b> | .
+        Guía de diagramas de estados | Documento | plantuml.com/state-diagram | [Abrir]
+        Pizarra y rotuladores | Material | — | [Abrir]
+        Editor PlantUML | Software | editor.plantuml.com | [Abrir]
+    }
+    --
+    [Atrás]
+}
+@endsalt
+
+@startsalt consultarRecursos-wireframe-vacio
+{
+    {+ Vista de Docente · Recursos de la tarea }
+    ====
+    <b>Tarea:</b> Preparar la práctica de diagramas de estados
+    ====
+    No hay recursos
+    --
+    [Atrás]
+}
+@endsalt
