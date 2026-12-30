@@ -1,0 +1,63 @@
+@startuml editarAgenda
+
+skinparam linetype polyline
+
+state AGENDA_ABIERTA
+state AGENDA_ABIERTA_SALIDA as "AGENDA_ABIERTA"
+
+AGENDA_ABIERTA -[#green]-> editarAgenda
+note on link
+<b>Docente</b> solicita editar Agenda
+end note
+
+state editarAgenda as "editarAgenda()" {
+
+    state " " as SolicitandoDatos
+    state c <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta datos actuales de la Agenda
+    <b>Sistema</b> permite introducir fecha
+    <b>Sistema</b> presenta selección de vista (día o semana)
+    <b>Sistema</b> permite solicitar guardar cambios
+    <b>Sistema</b> permite solicitar cancelar edición
+    end note
+
+    SolicitandoDatos -[#green]-> c
+    note on link
+    <b>Docente</b> introduce fecha
+    <b>Docente</b> selecciona vista (día o semana)
+    <b>Docente</b> solicita guardar cambios
+    end note
+
+    c -[#green]-> [*]
+    note on link
+    [Datos válidos]
+    <b>Sistema</b> presenta Agenda actualizada
+    end note
+
+    c -[#red]-> SolicitandoDatos
+    note on link
+    [Fecha o vista no válida]
+    <b>Sistema</b> presenta mensaje de error
+    <b>Sistema</b> presenta datos introducidos
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar edición
+    end note
+}
+
+editarAgenda -[#green]-> AGENDA_ABIERTA_SALIDA
+note on link
+Agenda actualizada
+end note
+
+editarAgenda -[#blue]-> AGENDA_ABIERTA_SALIDA
+note on link
+Edición cancelada, sin cambios
+end note
+
+@enduml
