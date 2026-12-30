@@ -1,86 +1,93 @@
-@startuml <nombreCasoUso>
-
-' =========================================================
-' PLANTILLA DE ESPECIFICACIÓN DE CASO DE USO (estilo pyCelda)
-' =========================================================
-' Reglas clave (ver ../README.md):
-' 1. Usa los nombres exactos de estado de `diagramaContexto<Actor>.puml`.
-' 2. Declara cada estado de salida con sufijo `_SALIDA` para evitar cruces de flechas,
-'    pero muestra entre comillas el nombre real del estado en el diagrama de contexto.
-' 3. Colores obligatorios:
-'    - #green : camino de éxito
-'    - #red   : fallo de precondición o regla de negocio (<<choice>>)
-'    - #blue  : cancelación explícita del actor (solo si hay confirmación intermedia)
-' 4. Vocabulario cerrado en `note on link`:
-'    - Actor  : introduce | solicita introducir | solicita | selecciona
-'    - Sistema: permite introducir | permite solicitar | presenta / muestra / visualiza | presenta selección de
-'    (Prohibido: "decide", "piensa", "guarda en BD", "detecta", "pulsa botón").
-' 5. Si el caso es `crearX()` con patrón C->U hacia `X_ABIERTO`, añade en la salida verde:
-'    note on link
-'    editarX()
-'    end note
+@startuml cancelarSesionClase
 
 skinparam linetype polyline
 
-state <ESTADO_ORIGEN>
-state <ESTADO_DESTINO>_SALIDA as "<ESTADO_DESTINO>"
-' Descomenta si el fallo o cancelación vuelve a un estado distinto:
-' state <ESTADO_FALLO>_SALIDA as "<ESTADO_FALLO>"
+state SESIONES_CLASE_ABIERTA
+state SESION_CLASE_ABIERTA
 
-<ESTADO_ORIGEN> -[#green]-> <nombreCasoUso>
+state SESIONES_CLASE_ABIERTA_SALIDA as "SESIONES_CLASE_ABIERTA"
+state SESION_CLASE_ABIERTA_SALIDA as "SESION_CLASE_ABIERTA"
+
+SESIONES_CLASE_ABIERTA -[#green]-> cancelarSesionClase
 note on link
-<b><Actor></b> solicita <acción del caso de uso>
+<b>Docente</b> selecciona Sesión de clase
+<b>Docente</b> solicita cancelar Sesión de clase
 end note
 
-state <nombreCasoUso> as "<nombreCasoUso>()" {
+SESION_CLASE_ABIERTA -[#green]-> cancelarSesionClase
+note on link
+<b>Docente</b> solicita cancelar Sesión de clase
+end note
 
-    state " " as SolicitandoDatos
+state cancelarSesionClase as "cancelarSesionClase()" {
+
+    state " " as SolicitandoConfirmacion
     state c <<choice>>
 
-    [*] -[#green]-> SolicitandoDatos
+    [*] -[#green]-> SolicitandoConfirmacion
     note on link
-    <b>Sistema</b> presenta <solicitud o datos iniciales>
-    <b>Sistema</b> permite introducir <dato 1>
-    <b>Sistema</b> permite introducir <dato 2>
-    <b>Sistema</b> permite solicitar <acción>
+    <b>Sistema</b> presenta información de la Sesión de clase
+    <b>Sistema</b> permite solicitar confirmar cancelación
+    <b>Sistema</b> permite solicitar volver sin cancelar
     end note
 
-    SolicitandoDatos -[#green]-> c
+    SolicitandoConfirmacion -[#green]-> c
     note on link
-    ' Un dato o una acción por línea
-    <b><Actor></b> introduce <dato 1>
-    <b><Actor></b> introduce <dato 2>
-    <b><Actor></b> solicita <acción>
+    <b>Docente</b> solicita confirmar cancelación
     end note
 
     c -[#green]-> [*]
     note on link
-    [<condición válida / regla de negocio cumplida>]
-    <b>Sistema</b> presenta <resultado confirmado>
+    [Estado = PROGRAMADA]
+    <b>Sistema</b> presenta Sesión de clase CANCELADA
     end note
 
     c -[#red]-> [*]
     note on link
-    [<condición inválida / precondición bloqueante>]
-    <b>Sistema</b> presenta mensaje de <motivo de bloqueo o error>
+    [Estado = IMPARTIDA o CANCELADA]
+    <b>Sistema</b> presenta mensaje de error
     end note
 
-    ' Solo si el caso de uso incluye una pantalla explícita de confirmación:
-    ' SolicitandoDatos -[#blue]-> [*]
-    ' note on link
-    ' <b><Actor></b> solicita cancelar <acción>
-    ' end note
+    SolicitandoConfirmacion -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita volver sin cancelar
+    end note
 }
 
-<nombreCasoUso> -[#green]-> <ESTADO_DESTINO>_SALIDA
+cancelarSesionClase -[#green]-> SESIONES_CLASE_ABIERTA_SALIDA
 note on link
-<postcondición de éxito (o editarX() si aplica C->U)>
+[Desde listado]
+Sesión CANCELADA
 end note
 
-' Cambia a <ESTADO_FALLO>_SALIDA si el fallo vuelve a un estado distinto del éxito:
-<nombreCasoUso> -[#red]-> <ESTADO_DESTINO>_SALIDA
+cancelarSesionClase -[#red]-> SESIONES_CLASE_ABIERTA_SALIDA
 note on link
-<postcondición de fallo, sin cambios>
+[Desde listado]
+Error, sin cambios
+end note
+
+cancelarSesionClase -[#blue]-> SESIONES_CLASE_ABIERTA_SALIDA
+note on link
+[Desde listado]
+Operación cancelada, sin cambios
+end note
+
+cancelarSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+[Desde sesión abierta]
+Sesión CANCELADA
+end note
+
+cancelarSesionClase -[#red]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+[Desde sesión abierta]
+Error, sin cambios
+end note
+
+cancelarSesionClase -[#blue]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+[Desde sesión abierta]
+Operación cancelada, sin cambios
 end note
 
 @enduml
