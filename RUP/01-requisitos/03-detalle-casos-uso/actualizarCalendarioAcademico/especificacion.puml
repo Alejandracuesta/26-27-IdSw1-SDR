@@ -1,0 +1,78 @@
+@startuml actualizarCalendarioAcademico
+skinparam linetype polyline
+state CALENDARIO_ACADEMICO_ABIERTO
+state Salida as "CALENDARIO_ACADEMICO_ABIERTO"
+CALENDARIO_ACADEMICO_ABIERTO -[#green]-> actualizarCalendarioAcademico
+note on link
+<b>Admin</b> solicita actualizar el calendario académico
+end note
+
+state actualizarCalendarioAcademico as "actualizarCalendarioAcademico()" {
+    state " " as Edicion
+    state datosValidos <<choice>>
+    state " " as Revision
+
+    [*] -[#green]-> Edicion
+    note on link
+    <b>Sistema</b> muestra el curso y el mes completo
+    <b>Sistema</b> indica el tipo de cada día
+    <b>Sistema</b> destaca las fechas modificadas
+    end note
+
+    Edicion -[#green]-> datosValidos
+    note on link
+    <b>Admin</b> selecciona una fecha
+    <b>Admin</b> elige lectivo, no lectivo o festivo
+    <b>Admin</b> solicita añadir o actualizar el cambio
+    end note
+
+    datosValidos -[#green]-> Edicion
+    note on link
+    [fecha del curso y tipo válido distinto del original]
+    <b>Sistema</b> añade o actualiza la propuesta de esa fecha
+    <b>Sistema</b> conserva los demás cambios pendientes
+    end note
+
+    datosValidos -[#red]-> Edicion
+    note on link
+    [fecha ausente o fuera del curso,
+    tipo inválido o igual al original]
+    <b>Sistema</b> indica qué corregir
+    <b>Sistema</b> mantiene la lista pendiente
+    end note
+
+    Edicion -[#green]-> Revision
+    note on link
+    [hay cambios pendientes]
+    <b>Admin</b> solicita revisar los cambios
+    <b>Sistema</b> muestra todas las fechas modificadas
+    <b>Sistema</b> muestra el tipo anterior y el nuevo de cada fecha
+    end note
+
+    Edicion -[#blue]-> [*]
+    note on link
+    <b>Admin</b> solicita cancelar la edición
+    <b>Sistema</b> descarta todos los cambios pendientes
+    end note
+
+    Revision -[#green]-> [*]
+    note on link
+    <b>Admin</b> confirma la lista completa
+    <b>Sistema</b> aplica todos los cambios en una sola operación
+    end note
+
+    Revision -[#blue]-> [*]
+    note on link
+    <b>Admin</b> solicita descartar los cambios en revisión
+    <b>Sistema</b> descarta todos los cambios pendientes
+    end note
+}
+actualizarCalendarioAcademico -[#green]-> Salida
+note on link
+Calendario actualizado
+end note
+actualizarCalendarioAcademico -[#blue]-> Salida
+note on link
+Calendario sin cambios
+end note
+@enduml

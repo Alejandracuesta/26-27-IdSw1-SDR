@@ -1,0 +1,38 @@
+@startsalt actualizarCalendarioAcademico-wireframe
+{
+    {+ Vista de Admin · Actualizar calendario académico }
+    ====
+    {<b>Curso 2026/2027</b> | ^Diciembre de 2026^}
+    {#
+        <b>Lun</b> | <b>Mar</b> | <b>Mié</b> | <b>Jue</b> | <b>Vie</b> | <b>Sáb</b> | <b>Dom</b>
+        . | 1 L | 2 L | 3 L | 4 L | 5 NL | 6 NL
+        7 L | 8 F | 9 L | 10 L | 11 L | 12 NL | 13 NL
+        14 L | <b>15 NL</b> | <b>16 F</b> | 17 L | 18 L | 19 NL | 20 NL
+        21 L | 22 L | 23 L | 24 L | 25 F | 26 NL | 27 NL
+        28 L | 29 L | 30 L | 31 L | . | . | .
+    }
+    L = Lectivo · NL = No lectivo · F = Festivo
+    <b>Negrita</b> = cambio pendiente
+    ====
+    {Fecha | ^16/12/2026^ | Nuevo tipo | ^Festivo^}
+    [Añadir o actualizar cambio]
+    --
+    {[Revisar cambios (2)] | [Cancelar]}
+}
+@endsalt
+
+@startsalt actualizarCalendarioAcademico-wireframe-revision
+{
+    {+ Vista de Admin · Revisar cambios }
+    ====
+    <b>Calendario académico · Curso 2026/2027</b>
+    {#
+        <b>Fecha</b> | <b>Tipo anterior</b> | <b>Tipo nuevo</b>
+        15/12/2026 | Lectivo | No lectivo
+        16/12/2026 | Lectivo | Festivo
+    }
+    --
+    <i>Al descartar se pierden los dos cambios pendientes.</i>
+    {[Confirmar cambios (2)] | [Descartar cambios]}
+}
+@endsalt
