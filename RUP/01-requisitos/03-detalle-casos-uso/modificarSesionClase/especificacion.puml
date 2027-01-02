@@ -1,0 +1,73 @@
+@startuml modificarSesionClase
+
+skinparam linetype polyline
+
+state SESION_CLASE_ABIERTA
+state SESION_CLASE_ABIERTA_SALIDA as "SESION_CLASE_ABIERTA"
+
+SESION_CLASE_ABIERTA -[#green]-> modificarSesionClase
+note on link
+<b>Docente</b> solicita modificar sesión de clase
+end note
+
+state modificarSesionClase as "modificarSesionClase()" {
+
+    state " " as SolicitandoDatos
+    state datosValidos <<choice>>
+
+    [*] -[#green]-> SolicitandoDatos
+    note on link
+    <b>Sistema</b> presenta el estado (solo lectura)
+    <b>Sistema</b> presenta la hora de inicio de esta sesión
+    <b>Sistema</b> presenta la hora de fin de esta sesión
+    <b>Sistema</b> presenta tipo actual
+    <b>Sistema</b> presenta tipo de aula actual
+    <b>Sistema</b> permite introducir hora de inicio
+    <b>Sistema</b> permite introducir hora de fin
+    <b>Sistema</b> presenta selección de tipo (teórica, práctica, examen)
+    <b>Sistema</b> presenta selección de tipo de aula (proyector, ordenadores, laboratorio)
+    <b>Sistema</b> permite solicitar guardar
+    <b>Sistema</b> permite solicitar cancelar
+    end note
+
+    SolicitandoDatos -[#green]-> datosValidos
+    note on link
+    <b>Docente</b> introduce hora de inicio
+    <b>Docente</b> introduce hora de fin
+    <b>Docente</b> selecciona tipo de sesión
+    <b>Docente</b> selecciona tipo de aula
+    <b>Docente</b> solicita guardar
+    end note
+
+    datosValidos -[#green]-> [*]
+    note on link
+    [ambas horas presentes y válidas, fin posterior al inicio,
+    tipo y tipo de aula válidos]
+    <b>Sistema</b> presenta la Sesión actualizada
+    end note
+
+    datosValidos -[#red]-> SolicitandoDatos
+    note on link
+    [falta una hora, alguna hora es inválida,
+    el fin no es posterior al inicio,
+    tipo o tipo de aula ausente o inválido]
+    <b>Sistema</b> presenta el motivo del error
+    end note
+
+    SolicitandoDatos -[#blue]-> [*]
+    note on link
+    <b>Docente</b> solicita cancelar
+    end note
+}
+
+modificarSesionClase -[#green]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Sesión de clase modificada
+end note
+
+modificarSesionClase -[#blue]-> SESION_CLASE_ABIERTA_SALIDA
+note on link
+Modificación cancelada, sin cambios
+end note
+
+@enduml

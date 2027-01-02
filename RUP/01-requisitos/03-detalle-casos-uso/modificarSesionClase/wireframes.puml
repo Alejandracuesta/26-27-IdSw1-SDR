@@ -1,0 +1,41 @@
+@startsalt modificarSesionClase-wireframe
+{
+    {+ Vista de Docente · modificar sesión }
+    ====
+    <b>Modificar sesión de clase</b>
+    ====
+    {
+        <b>Estado:</b>          | PROGRAMADA
+        <b>Hora de inicio (*):</b> | "09:00   "
+        <b>Hora de fin (*):</b> | "11:00   "
+        <b>Tipo de sesión (*):</b> | ^Teórica^
+        <b>Tipo de aula (*):</b>   | ^Proyector^
+    }
+    <i>(*) Campo obligatorio</i>
+    <i>Los cambios de horario solo afectan a esta sesión.</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
+
+@startsalt modificarSesionClase-wireframe-error
+{
+    {+ Vista de Docente · dato no válido }
+    ====
+    <b>Modificar sesión de clase</b>
+    ====
+    <color:red><b>La hora de fin debe ser posterior a las 09:00.</b></color>
+    ====
+    {
+        <b>Estado:</b>          | PROGRAMADA
+        <b>Hora de inicio (*):</b> | "09:00   "
+        <b>Hora de fin (*):</b> | "08:45   "
+        <b>Tipo de sesión (*):</b> | ^Práctica^
+        <b>Tipo de aula (*):</b>   | ^Proyector^
+    }
+    <i>(*) Campo obligatorio</i>
+    <i>Los cambios de horario solo afectan a esta sesión.</i>
+    --
+    {[Guardar] | [Cancelar]}
+}
+@endsalt
