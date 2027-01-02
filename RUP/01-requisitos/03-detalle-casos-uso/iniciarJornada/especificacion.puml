@@ -1,0 +1,43 @@
+@startuml iniciarJornada
+
+skinparam linetype polyline
+
+state JORNADA_ABIERTA
+state JORNADA_ABIERTA_SALIDA as "JORNADA_ABIERTA"
+
+JORNADA_ABIERTA -[#green]-> iniciarJornada
+note on link
+<b>Docente</b> solicita iniciar jornada
+end note
+
+state iniciarJornada as "iniciarJornada()" {
+    state hayTareas <<choice>>
+
+    [*] -[#green]-> hayTareas
+    note on link
+    <b>Sistema</b> muestra la fecha
+    <b>Sistema</b> identifica el tipo de día
+    <b>Sistema</b> comprueba las tareas previstas para hoy
+    end note
+
+    hayTareas -[#green]-> [*]
+    note on link
+    [hay tareas previstas]
+    <b>Sistema</b> muestra el tipo de día
+    <b>Sistema</b> recuerda las tareas de hoy en la jornada abierta
+    end note
+
+    hayTareas -[#green]-> [*]
+    note on link
+    [sin tareas previstas, incluida la jornada sin actividades]
+    <b>Sistema</b> muestra el tipo de día
+    <b>Sistema</b> indica que no hay tareas previstas para hoy
+    end note
+}
+
+iniciarJornada -[#green]-> JORNADA_ABIERTA_SALIDA
+note on link
+La jornada permanece abierta, sin registrar un fichaje
+end note
+
+@enduml

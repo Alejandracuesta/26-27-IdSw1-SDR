@@ -1,0 +1,28 @@
+@startsalt iniciarJornada-wireframe
+{
+    {+ Vista de Docente · Jornada abierta }
+    ====
+    <b>Martes, 15 de diciembre de 2026</b> · Lectivo
+    ====
+    {+
+        <b>Recordatorio de tareas de hoy</b>
+        ..
+        • Preparar la práctica de casos de uso
+        • Revisar los diagramas de estados
+    }
+}
+@endsalt
+
+@startsalt iniciarJornada-wireframe-sin-actividades
+{
+    {+ Vista de Docente · Jornada abierta }
+    ====
+    <b>Martes, 15 de diciembre de 2026</b> · Lectivo
+    ====
+    {+
+        <b>Recordatorio de tareas de hoy</b>
+        ..
+        No hay tareas previstas para hoy.
+    }
+}
+@endsalt
